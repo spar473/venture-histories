@@ -1,0 +1,61 @@
+{
+  "id": "winely",
+  "name": "Winely",
+  "country": "NZ",
+  "city": "Dunedin",
+  "founded": 2018,
+  "founded_sources": [
+    "wine-3"
+  ],
+  "group": "stopped",
+  "what": "Sensors that track wine as it ferments.",
+  "industry": "Agritech",
+  "status": "Entered liquidation",
+  "rounds": [
+    {
+      "id": "winely-r1",
+      "date": "2020-10-29",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2,
+      "currency": "NZD",
+      "usd_m": 1.33,
+      "usd_basis": "converted",
+      "usd_rate": 0.6649,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "wine-1",
+        "wine-2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "winely-e1",
+      "date": "2025-11-17",
+      "date_precision": "day",
+      "types": [
+        "liquidation"
+      ],
+      "text": "Shareholders appointed liquidators by special resolution. The Otago Daily Times reported liabilities of over $2.2m.",
+      "sources": [
+        "wine-g",
+        "wine-2",
+        "wine-3"
+      ],
+      "human_checked": true
+    }
+  ],
+  "conflicts": [],
+  "unknown": [],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": "2025-11-17"
+}

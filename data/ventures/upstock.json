@@ -1,0 +1,106 @@
+{
+  "id": "upstock",
+  "name": "Upstock",
+  "country": "NZ",
+  "city": "Wellington",
+  "founded": 2019,
+  "founded_sources": [
+    "upst-nzh22"
+  ],
+  "group": "seeded-2024-26",
+  "what": "An app that cafes and shops use to order from their suppliers.",
+  "industry": "Hospitality software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "upstock-r1",
+      "date": "2020-09-15",
+      "date_precision": "day",
+      "label": "First capital raise",
+      "amount_m": 3.5,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "upst-scoop20",
+        "upst-nbr20"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "upstock-r2",
+      "date": "2022-06-08",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 6,
+      "currency": "NZD",
+      "usd_m": 3.87,
+      "usd_basis": "converted",
+      "usd_rate": 0.64522,
+      "usd_rate_from": "European Central Bank",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "First reported as over $5m and still open. A year later Startup Daily gave NZ$6m, which is used here.",
+      "sources": [
+        "upst-scoop22",
+        "upst-nzh22",
+        "upst-ups1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "upstock-r3",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "label": "Seed extension",
+      "amount_m": 3.4,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Possible Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "upst-nzh24"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "upstock-e1",
+      "date": null,
+      "date_precision": "unknown",
+      "types": [
+        "funding"
+      ],
+      "text": "Enterprise Angels, an investor, says Upstock is raising money. The page doesn’t show a date.",
+      "sources": [
+        "upst-ea"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "A 2024 NZ Herald story puts the second raise at $5m, not NZ$6m.",
+    "NZ Herald placed the first raise in 2021. Reports at the time are from September 2020, which is used here."
+  ],
+  "unknown": [
+    "Whether the money it is now seeking has been raised"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

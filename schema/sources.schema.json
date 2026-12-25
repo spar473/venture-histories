@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Every source, by id",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "url", "publisher", "title", "published", "retrieved", "access", "supports"],
+    "properties": {
+      "id": { "type": "string" },
+      "url": { "type": "string", "pattern": "^https?://" },
+      "publisher": { "type": "string", "minLength": 1 },
+      "title": { "type": "string", "minLength": 1 },
+      "published": { "type": ["string", "null"] },
+      "retrieved": { "type": "string" },
+      "access": { "enum": ["page read", "search result title only", "already in VEE's evidence"] },
+      "supports": { "type": "array", "items": { "type": "string" } }
+    }
+  }
+}

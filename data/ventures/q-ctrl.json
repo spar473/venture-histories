@@ -1,0 +1,172 @@
+{
+  "id": "q-ctrl",
+  "name": "Q-CTRL",
+  "country": "AU",
+  "city": "Sydney",
+  "founded": 2017,
+  "founded_sources": [
+    "qctrl-a"
+  ],
+  "group": "series-c-plus",
+  "what": "Software that makes quantum computers and sensors more stable.",
+  "industry": "Quantum",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "q-ctrl-r1",
+      "date": "2018-07-10",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Described only as multimillion-dollar. Main Sequence started the round in 2017, and Sequoia China, DCVC and Horizons Ventures completed it. No lead is named.",
+      "sources": [
+        "qctrl-seed"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "q-ctrl-r2",
+      "date": "2019-09-10",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 15,
+      "currency": "USD",
+      "usd_m": 15,
+      "usd_basis": "stated",
+      "lead": "Square Peg",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "qctrl-a",
+        "qctrl-a2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "q-ctrl-r3",
+      "date": "2021-11-30",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 25,
+      "currency": "USD",
+      "usd_m": 25,
+      "usd_basis": "stated",
+      "lead": "Airbus Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "qctrl-b2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "q-ctrl-r4",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "label": "Series B extension",
+      "amount_m": 27.4,
+      "currency": "USD",
+      "usd_m": 27.4,
+      "usd_basis": "stated",
+      "lead": "Salesforce Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "SiliconANGLE and Startup Daily name the lead. TechCrunch lists it only among the investors.",
+      "sources": [
+        "qctrl-b2",
+        "qctrl-sa",
+        "qctrl-sd23"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "q-ctrl-r7",
+      "date": "2023-07-25",
+      "date_precision": "day",
+      "label": "Series B extension",
+      "amount_m": 2.6,
+      "currency": "USD",
+      "usd_m": 2.6,
+      "usd_basis": "stated",
+      "lead": "Morpheus Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "qctrl-b4",
+        "qctrl-ein"
+      ],
+      "human_checked": false,
+      "lead_note": "the only investor named"
+    },
+    {
+      "id": "q-ctrl-r5",
+      "date": "2024-10-08",
+      "date_precision": "day",
+      "label": "Series B final",
+      "amount_m": 59,
+      "currency": "USD",
+      "usd_m": 59,
+      "usd_basis": "stated",
+      "lead": "GP Bullhound",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Brought the whole Series B to US$113m. VentureBeat puts total raised to date at US$133m.",
+      "sources": [
+        "qctrl-b3",
+        "qctrl-b3v"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "q-ctrl-r6",
+      "date": "2026-11-13",
+      "date_precision": "day",
+      "label": "Series C",
+      "amount_m": 290,
+      "currency": "USD",
+      "usd_m": 290,
+      "usd_basis": "stated",
+      "lead": "Salesforce Ventures",
+      "valuation_m": 1000,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": true,
+      "counts_in_total": true,
+      "note": "Valuation stated only as above US$1 billion.",
+      "sources": [
+        "qctrl-c"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "The four Series B parts listed here add up to US$114m. Q-CTRL and VentureBeat give the whole Series B as US$113m."
+  ],
+  "unknown": [
+    "Seed amount"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

@@ -1,0 +1,90 @@
+{
+  "id": "kea-aerospace",
+  "name": "Kea Aerospace",
+  "country": "NZ",
+  "city": "Christchurch",
+  "founded": 2018,
+  "founded_sources": [
+    "kea-own"
+  ],
+  "group": "no-series-found",
+  "what": "Solar-powered aircraft that fly very high without a pilot.",
+  "industry": "Space",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "kea-aerospace-r1",
+      "date": "2026-08-06",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 17.5,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "For just under 20% of the company. Includes $2m from a crowd raise.",
+      "sources": [
+        "kea-nzh26",
+        "kea-bd26",
+        "kea-metropol",
+        "kea-snowoffer"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "kea-aerospace-e1",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "NZ Herald named Austrian businessman Wolfgang Leitner as an early backer. No amount or date was given.",
+      "sources": [
+        "kea-nzh25"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "kea-aerospace-e2",
+      "date": "2025-06-27",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Was reported to be seeking $15m.",
+      "sources": [
+        "kea-nbr15"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "kea-aerospace-e3",
+      "date": "2026-08-04",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Asia Air Survey, a Japanese company, announced an investment. No amount was given.",
+      "sources": [
+        "kea-aas"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "NZ Herald said on 6 August 2026 that the round was complete. BusinessDesk said a day later that it was still being wrapped up. By September, Metropol said it had closed."
+  ],
+  "unknown": [
+    "How much it raised before 2026",
+    "Who led the 2026 round"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

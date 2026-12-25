@@ -1,0 +1,84 @@
+{
+  "id": "carepatron",
+  "name": "Carepatron",
+  "country": "NZ",
+  "city": "Tauranga",
+  "founded": 2021,
+  "founded_sources": [
+    "care-care3"
+  ],
+  "group": "no-series-found",
+  "what": "Software that health workers use to run their practice.",
+  "industry": "Health tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "carepatron-r1",
+      "date": "2022-07-13",
+      "date_precision": "day",
+      "label": "Pre-seed",
+      "amount_m": 1.6,
+      "currency": "NZD",
+      "usd_m": 0.98,
+      "usd_basis": "stated",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "care-tc22",
+        "care-care1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "carepatron-r2",
+      "date": "2023-08-30",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 4,
+      "currency": "USD",
+      "usd_m": 4,
+      "usd_basis": "stated",
+      "lead": "Blackbird and TQ Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "care-care2",
+        "care-care3",
+        "care-sd23"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "carepatron-e1",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "The Government said it had put $250,000 into one of Carepatron’s tools. This was public money for a project, not a round.",
+      "sources": [
+        "care-ig"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "The seed is US$4m in Blackbird’s own note, A$6m in Startup Daily and $7m in Caffeine. This looks like one round in three currencies, so it is listed once.",
+    "The pre-seed is NZ$1.6m, or US$980,000, in reports from 2022. Caffeine later gave it as $4m."
+  ],
+  "unknown": [
+    "Any raise after 2023"
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

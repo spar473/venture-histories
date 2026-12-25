@@ -1,0 +1,48 @@
+{
+  "id": "seascape",
+  "name": "Seascape Intelligence",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2025,
+  "founded_sources": [
+    "sea-ice"
+  ],
+  "group": "seeded-2024-26",
+  "what": "A foldable reflector that lets satellites find boats in distress.",
+  "industry": "Space",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "seascape-r1",
+      "date": "2026-07",
+      "date_precision": "month",
+      "label": "Seed",
+      "amount_m": 3.5,
+      "currency": "NZD",
+      "usd_m": 2.02,
+      "usd_basis": "converted",
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Completed in July 2026 and reported in November. Cap Table NZ calls it a seed round.",
+      "sources": [
+        "sea-bd",
+        "sea-1",
+        "captable"
+      ],
+      "human_checked": true
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "BusinessDesk says Icehouse Ventures led the round, which is used here. Cap Table NZ names Andrew Steel, the chief executive, who also invested."
+  ],
+  "unknown": [
+    "Revenue"
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

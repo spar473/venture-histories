@@ -1,0 +1,111 @@
+{
+  "id": "partly",
+  "name": "Partly",
+  "country": "NZ",
+  "city": "Christchurch",
+  "founded": 2020,
+  "founded_sources": [
+    "partly-ice"
+  ],
+  "group": "growing",
+  "what": "A database that matches car parts to vehicles.",
+  "industry": "Automotive data",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "partly-r1",
+      "date": "2020-10-08",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 1.7,
+      "currency": "NZD",
+      "usd_m": 1.11,
+      "usd_basis": "converted",
+      "usd_rate": 0.65505,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "partly-s"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "partly-r2",
+      "date": "2021-10-12",
+      "date_precision": "day",
+      "label": "Pre-Series A",
+      "amount_m": 3.7,
+      "currency": "NZD",
+      "usd_m": 2.56,
+      "usd_basis": "converted",
+      "usd_rate": 0.6927,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": "Blackbird",
+      "valuation_m": 46,
+      "valuation_currency": "NZD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "partly-p"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "partly-r3",
+      "date": "2022-12-13",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 37,
+      "currency": "NZD",
+      "usd_m": 21,
+      "usd_basis": "stated",
+      "lead": "Octopus Ventures",
+      "valuation_m": 180,
+      "valuation_currency": "NZD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "partly-a",
+        "partly-tc"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "partly-r4",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 50,
+      "currency": "USD",
+      "usd_m": 50,
+      "usd_basis": "stated",
+      "lead": "DST Global",
+      "valuation_m": 500,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "partly-cb",
+        "partly-b"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "Newswire NZ prints the Series A as US$37m. NZ Herald (NZ$37m) and TechCrunch (US$21m) agree with each other, so they are used.",
+    "Newswire’s total of US$92.4m is higher than these rounds add up to. It equals the four amounts added as printed, without converting the NZ dollars."
+  ],
+  "unknown": [],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

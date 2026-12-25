@@ -1,0 +1,122 @@
+{
+  "id": "scentian-bio",
+  "name": "Scentian Bio",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2020,
+  "founded_sources": [
+    "sce-nzx",
+    "sce-toyota"
+  ],
+  "group": "no-series-found",
+  "what": "Smell sensors based on how insects detect scents.",
+  "industry": "Food tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "scentian-bio-r1",
+      "date": "2021-04-09",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 1,
+      "currency": "NZD",
+      "usd_m": 0.71,
+      "usd_basis": "converted",
+      "usd_rate": 0.7051,
+      "usd_rate_from": "European Central Bank",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Three quarters of it came from Callaghan Innovation, a government agency.",
+      "sources": [
+        "sce-sprout",
+        "sce-nze"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "scentian-bio-r2",
+      "date": "2023-09-27",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2.1,
+      "currency": "USD",
+      "usd_m": 2.1,
+      "usd_basis": "stated",
+      "lead": "Finistere Ventures and Toyota Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "sce-food",
+        "sce-gai",
+        "sce-toyota",
+        "sce-agf"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "scentian-bio-r3",
+      "date": "2026-04-08",
+      "date_precision": "day",
+      "label": "Pre-Series A",
+      "amount_m": 7,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "sce-scoop",
+        "sce-herald"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "scentian-bio-e1",
+      "date": "2022-11-17",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Won a US$1.7m grant from the Bill & Melinda Gates Foundation. A grant is not a round, so it is not counted.",
+      "sources": [
+        "sce-nze"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "scentian-bio-e2",
+      "date": "2023-08-18",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Booster Innovation Fund said it would invest $200,000.",
+      "sources": [
+        "sce-nzx"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "The 2023 seed is US$2.1m in Food Ingredients First and $3.5m in a Callaghan Innovation story. This looks like one round in two currencies, so it is listed once.",
+    "IT Brief’s headline gives the 2026 round as £5.5m, but its story says $7m, as the company does."
+  ],
+  "unknown": [
+    "Who led the 2021 round"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

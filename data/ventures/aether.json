@@ -1,0 +1,63 @@
+{
+  "id": "aether",
+  "name": "Aether",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2025,
+  "founded_sources": [
+    "aeth-1"
+  ],
+  "group": "stopped",
+  "what": "Makes presentations with AI.",
+  "industry": "Workplace AI",
+  "status": "Sold to Ideally",
+  "rounds": [
+    {
+      "id": "aether-r1",
+      "date": "2025-08-22",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 3.8,
+      "currency": "NZD",
+      "usd_m": 2.21,
+      "usd_basis": "converted",
+      "usd_rate": 0.58165,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "aeth-1",
+        "aeth-pr"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "aether-e1",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "types": [
+        "sale"
+      ],
+      "text": "Sale to Ideally reported. No price was given.",
+      "sources": [
+        "aeth-sale",
+        "aeth-ideally"
+      ],
+      "human_checked": true
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "Revenue",
+    "What Ideally paid"
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": "2026-05-14"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "first-aml",
+  "name": "First AML",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2017,
+  "founded_sources": [
+    "faml-a"
+  ],
+  "group": "growing",
+  "what": "Anti-money-laundering checks for law and accounting firms.",
+  "industry": "Regtech",
+  "status": "Active when last checked",
+  "rounds": [
+    {
+      "id": "first-aml-r1",
+      "date": "2019-03",
+      "date_precision": "month",
+      "label": "Seed",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Seed money through the Flux accelerator.",
+      "sources": [
+        "faml-1"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "first-aml-r2",
+      "date": "2019-10-07",
+      "date_precision": "day",
+      "label": "Angel round",
+      "amount_m": 2.5,
+      "currency": "NZD",
+      "usd_m": 1.58,
+      "usd_basis": "converted",
+      "usd_rate": 0.63195,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": "Chris Heaslip and Eliot Crowther",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "faml-1",
+        "faml-2019",
+        "faml-nzh20"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "first-aml-r3",
+      "date": "2020-09-16",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 5.4,
+      "currency": "USD",
+      "usd_m": 5.4,
+      "usd_basis": "stated",
+      "lead": "Bedrock Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "faml-a"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "first-aml-r4",
+      "date": "2021-11-02",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 30,
+      "currency": "NZD",
+      "usd_m": 21,
+      "usd_basis": "stated",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "faml-b",
+        "faml-a",
+        "faml-b2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "first-aml-e1",
+      "date": "2026-10-20",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Dealroom News reported that Five V Capital was set to buy a majority of the company. Whether the sale is complete is not known.",
+      "sources": [
+        "faml-sale"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "A TechStartups headline names Bedrock Capital as the Series B lead. The company’s own page names Blackbird as lead and Bedrock as an existing investor, so Blackbird is used.",
+    "The company’s own history says it raised $200k in September 2018. The seed listed here is dated March 2019, and may be a different round.",
+    "A 2019 release calls the March 2019 money a seed investment and the October round an angel round. The company’s own 2019 review calls them pre-seed and seed, and NZ Herald also calls the second one a seed round."
+  ],
+  "unknown": [
+    "Whether the majority sale is complete, and at what price"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

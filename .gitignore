@@ -1,0 +1,16 @@
+# The original hand-over package. It names its author, so it never goes into history.
+/handoff/
+
+# Made by Python for the site (python -m histories.build)
+/site/src/generated/
+
+/site/node_modules/
+/site/dist/
+/site/screens/
+*.tsbuildinfo
+# Made by python -m histories.spot_check list
+/checks/checklist.md
+
+__pycache__/
+.pytest_cache/
+.claude/

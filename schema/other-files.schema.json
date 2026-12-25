@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Every data file except the ventures and the sources",
+  "type": "object",
+  "required": [
+    "facts_as_of",
+    "collection",
+    "currency_rates",
+    "industries",
+    "venture_firms",
+    "corrections"
+  ],
+  "properties": {
+    "facts_as_of": {
+      "type": "string"
+    },
+    "collection": {
+      "type": "object",
+      "required": [
+        "gathered_on",
+        "caveats",
+        "groups",
+        "venture_order"
+      ],
+      "properties": {
+        "gathered_on": {
+          "type": "string"
+        },
+        "caveats": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "groups": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "venture_order": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "currency_rates": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "required": [
+            "rate",
+            "basis"
+          ],
+          "properties": {
+            "rate": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "basis": {
+              "enum": [
+                "average of the year",
+                "average of the year so far"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "industries": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "venture_firms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "firm",
+          "url",
+          "note",
+          "read"
+        ],
+        "properties": {
+          "firm": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^(https?://|$)"
+          },
+          "note": {
+            "type": "string"
+          },
+          "read": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "corrections": {
+      "type": "object",
+      "required": [
+        "address"
+      ],
+      "properties": {
+        "address": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

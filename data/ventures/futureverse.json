@@ -1,0 +1,88 @@
+{
+  "id": "futureverse",
+  "name": "Futureverse",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": null,
+  "founded_sources": [],
+  "group": "stopped",
+  "what": "Tools for building metaverse games and collectibles.",
+  "industry": "Gaming and Web3",
+  "status": "Entered liquidation",
+  "rounds": [
+    {
+      "id": "futureverse-r1",
+      "date": "2023-07-18",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 54,
+      "currency": "USD",
+      "usd_m": 54,
+      "usd_basis": "stated",
+      "lead": "10T Holdings",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "fut-1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "futureverse-e1",
+      "date": "2025-09-30",
+      "date_precision": "day",
+      "types": [
+        "receivership",
+        "administration"
+      ],
+      "text": "Receivers and administrators appointed.",
+      "sources": [
+        "fut-2",
+        "fut-ga"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "futureverse-e3",
+      "date": "2025-11",
+      "date_precision": "month",
+      "types": [
+        "sale"
+      ],
+      "text": "The receivers sold its business assets for US$4.35m. This was set off against its debt to the lender, 50T Holdings, so no cash was paid.",
+      "sources": [
+        "fut-rec"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "futureverse-e2",
+      "date": "2025-12-16",
+      "date_precision": "day",
+      "types": [
+        "liquidation"
+      ],
+      "text": "Liquidators appointed by creditors at the watershed meeting.",
+      "sources": [
+        "fut-g",
+        "fut-3"
+      ],
+      "human_checked": true
+    }
+  ],
+  "conflicts": [
+    "BusinessDesk dates the company to 2023, which is not used here. The Companies Register shows that the legal company was set up in July 2016 as Centrality Limited, and renamed in December 2022."
+  ],
+  "unknown": [
+    "Whether it raised any money outside the 2023 Series A",
+    "Founding year"
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": "2025-09-30"
+}

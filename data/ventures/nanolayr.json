@@ -1,0 +1,86 @@
+{
+  "id": "nanolayr",
+  "name": "nanoLayr",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2009,
+  "founded_sources": [
+    "nano-1"
+  ],
+  "group": "stopped",
+  "what": "Nanofibre material for filters, textiles and skincare.",
+  "industry": "Advanced materials",
+  "status": "Assets sold, returned to its directors",
+  "rounds": [
+    {
+      "id": "nanolayr-r1",
+      "date": "2020-04-08",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 6,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Movac",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Announced under the name Revolution Fibres.",
+      "sources": [
+        "nano-2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "nanolayr-e1",
+      "date": "2025-10-02",
+      "date_precision": "day",
+      "types": [
+        "administration"
+      ],
+      "text": "Voluntary administration reported.",
+      "sources": [
+        "nano-3"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "nanolayr-e2",
+      "date": "2025-11-11",
+      "date_precision": "day",
+      "types": [
+        "administration"
+      ],
+      "text": "Administrators had several offers and expected to conclude a sale.",
+      "sources": [
+        "nano-1"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "nanolayr-e3",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "types": [
+        "sale",
+        "administration"
+      ],
+      "text": "The administration ended. The assets had been sold to two buyers for enough to pay its creditors, and its directors took the company back.",
+      "sources": [
+        "nano-adm"
+      ],
+      "human_checked": true
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "Amounts raised outside the 2020 Series A",
+    "Who the two buyers were"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": "2025-10-02"
+}

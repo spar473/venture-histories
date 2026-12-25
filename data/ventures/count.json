@@ -1,0 +1,63 @@
+{
+  "id": "count",
+  "name": "COUNT",
+  "country": "NZ",
+  "city": "Wellington and Seattle",
+  "place": "Wellington, New Zealand, and Seattle, US",
+  "founded": 2025,
+  "founded_sources": [
+    "count-1"
+  ],
+  "group": "seeded-2024-26",
+  "what": "Accounting software built around AI.",
+  "industry": "Fintech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "count-r1",
+      "date": "2026-11-16",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 6.5,
+      "currency": "USD",
+      "usd_m": 6.5,
+      "usd_basis": "stated",
+      "lead": "KBF",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "count-1",
+        "captable",
+        "count-us",
+        "count-nz"
+      ],
+      "human_checked": true
+    }
+  ],
+  "events": [
+    {
+      "id": "count-e1",
+      "date": "2025-08-01",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Closed a pre-seed round. Its investors included Morgan Stanley’s startup programme and Data Tech Fund. Amount not found.",
+      "sources": [
+        "count-pre"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "Revenue",
+    "Amount of the 2025 pre-seed round"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

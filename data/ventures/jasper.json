@@ -1,0 +1,74 @@
+{
+  "id": "jasper",
+  "name": "Jasper",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2019,
+  "founded_sources": [
+    "jas-home"
+  ],
+  "group": "no-series-found",
+  "what": "Manages commercial property funds. It began as a website for investing in them.",
+  "industry": "Property funds",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "jasper-r1",
+      "date": "2019-09-10",
+      "date_precision": "day",
+      "label": "SAFE note",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "M7 Real Estate",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company says it brought its seed money to NZ$2.3m in all. It gives no amount for the note itself.",
+      "sources": [
+        "jas-jas1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "jasper-e1",
+      "date": "2019-06-06",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Said it had raised NZ$1.025m so far.",
+      "sources": [
+        "jas-scoop"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "jasper-e2",
+      "date": "2023-02-24",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Moved its software into a new company, Caruso, and carried on as a property fund manager.",
+      "sources": [
+        "jas-caruso"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "News sites reported the NZ$2.3m as one round. The company’s release says it is everything raised so far, so it is not listed as a round."
+  ],
+  "unknown": [
+    "Size of the note"
+  ],
+  "total_is_minimum": true,
+  "total_note": "The company said it had raised NZ$2.3m by September 2019.",
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

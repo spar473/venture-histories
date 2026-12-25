@@ -1,0 +1,88 @@
+{
+  "id": "captivate",
+  "name": "Captivate Technology",
+  "country": "NZ",
+  "city": "Palmerston North",
+  "founded": 2022,
+  "founded_sources": [
+    "cap-nzx",
+    "cap-kiwinet"
+  ],
+  "group": "seeded-2024-26",
+  "what": "A reusable material that captures carbon dioxide from factories.",
+  "industry": "Climate tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "captivate-r1",
+      "date": "2023-02-10",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 0.75,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Matū Karihi",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The date is the day one investor, Booster, announced its part.",
+      "sources": [
+        "cap-first",
+        "cap-nzx",
+        "cap-kiwinet"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "captivate-r2",
+      "date": "2025-08-08",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 3,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "WNT Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "First reported as closed in August 2025. The amount was reported in February 2026.",
+      "sources": [
+        "cap-monash",
+        "cap-nbr26",
+        "cap-kiwinet",
+        "cap-massey26"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "captivate-e1",
+      "date": "2023-11-10",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Announced a seed raise of $4m. No report says it reached that amount.",
+      "sources": [
+        "cap-mv23",
+        "cap-nbr24"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "The first round is a seed for Massey Ventures and a pre-seed for KiwiNet.",
+    "The second round had closed by August 2025 in a Monash Business School report. KiwiNet puts it in early 2026."
+  ],
+  "unknown": [
+    "Whether the $3m seed is the $4m raise that opened in 2023"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

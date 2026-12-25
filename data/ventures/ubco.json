@@ -1,0 +1,283 @@
+{
+  "id": "ubco",
+  "name": "Ubco",
+  "country": "NZ",
+  "city": "Tauranga",
+  "founded": 2015,
+  "founded_sources": [
+    "ubco-1"
+  ],
+  "group": "stopped",
+  "what": "Electric utility motorbikes.",
+  "industry": "Electric vehicles",
+  "status": "Receivership, then sold",
+  "rounds": [
+    {
+      "id": "ubco-r1",
+      "date": "2015",
+      "date_precision": "year",
+      "label": "Angel round",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Snowball Effect says it backed Ubco from its angel round in 2015. No amount given.",
+      "sources": [
+        "ubco-snow"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ubco-r7",
+      "date": "2016-07",
+      "date_precision": "month",
+      "label": "Series A",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Enterprise Angels",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Reports disagree on the amount, so none is listed.",
+      "sources": [
+        "ubco-nbr17",
+        "ubco-bop16"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ubco-r2",
+      "date": "2017-05-19",
+      "date_precision": "day",
+      "label": "Early round",
+      "amount_m": 3.95,
+      "currency": "NZD",
+      "usd_m": 2.72,
+      "usd_basis": "converted",
+      "usd_rate": 0.6889,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Reports print only $. The two parts BusinessDesk gives, US$1m and $2.5m, only add up to $3.95m in NZ dollars.",
+      "sources": [
+        "ubco-wh19",
+        "ubco-nbr17",
+        "ubco-s17"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ubco-r3",
+      "date": "2019-11-08",
+      "date_precision": "day",
+      "label": "Growth round",
+      "amount_m": 5.51,
+      "currency": "NZD",
+      "usd_m": 3.51,
+      "usd_basis": "stated",
+      "lead": "GD1",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "NBR calls it a Series B and gives $5.51m. The company gives US$3.51m, so NBR’s figure is in NZ dollars.",
+      "sources": [
+        "ubco-nbr19",
+        "ubco-wh19",
+        "ubco-s20",
+        "ubco-s19"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ubco-r4",
+      "date": "2021-06-21",
+      "date_precision": "day",
+      "label": "Growth round",
+      "amount_m": 10,
+      "currency": "USD",
+      "usd_m": 10,
+      "usd_basis": "stated",
+      "lead": "Seven Peak Ventures, Nuance Capital and TPK Holdings",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "may_be_in_a_later_round": true,
+      "note": "A convertible note, described as a step towards a US$20m Series B. Whether it later converted into the Series B is not stated.",
+      "sources": [
+        "ubco-1",
+        "ubco-tc",
+        "ubco-nzh21"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ubco-r5",
+      "date": "2021-09-23",
+      "date_precision": "day",
+      "label": "Series B first money",
+      "amount_m": 10,
+      "currency": "USD",
+      "usd_m": 10,
+      "usd_basis": "stated",
+      "lead": "Jubilee Glory (TPK)",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": false,
+      "note": "Announced as the anchor of the coming Series B, so it is very likely part of the NZ$35m round of January 2023. Not added to the total, to avoid counting it twice. Not confirmed.",
+      "sources": [
+        "ubco-1",
+        "ubco-s21"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ubco-r6",
+      "date": "2023-01-25",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 35,
+      "currency": "NZD",
+      "usd_m": 20,
+      "usd_basis": "stated",
+      "lead": null,
+      "valuation_m": 88,
+      "valuation_currency": "NZD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The minimum NZ$35m (about US$20m) of a Series B with a NZ$53m upper target. Existing shareholders, chiefly TPK Holdings, led with the first NZ$17m. Farmers Weekly says the round had not closed. The valuation is before the new money.",
+      "sources": [
+        "ubco-2",
+        "ubco-fw"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "ubco-e1",
+      "date": "2020-02-25",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Opened a crowd raise of up to NZ$2m. NZ$1.04m came in through Snowball Effect by March 2020.",
+      "sources": [
+        "ubco-s20",
+        "ubco-se20"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ubco-e2",
+      "date": "2021-03-23",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "A fourth crowd raise. Over NZ$3.5m came in through Snowball Effect. It may be part of the June 2021 round, so it isn’t added to the total.",
+      "sources": [
+        "ubco-snow",
+        "ubco-se100"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ubco-e5",
+      "date": "2021-03-31",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "The Carbn Group agreed to finance bikes for people who subscribe. This was not money for shares.",
+      "sources": [
+        "ubco-s21m",
+        "ubco-nzh21"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ubco-e7",
+      "date": "2022-08-09",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Began raising a convertible note of up to US$15m. NZ$3.08m came in through Snowball Effect by October 2022. It may have become part of the Series B, so it isn’t added to the total.",
+      "sources": [
+        "ubco-fw22",
+        "ubco-se22"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ubco-e3",
+      "date": "2025-01-17",
+      "date_precision": "day",
+      "types": [
+        "receivership"
+      ],
+      "text": "Receivers appointed.",
+      "sources": [
+        "ubco-g",
+        "ubco-2"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "ubco-e4",
+      "date": "2025-07-17",
+      "date_precision": "day",
+      "types": [
+        "sale"
+      ],
+      "text": "The receivers sold its assets for $5m to a group of NZ investors.",
+      "sources": [
+        "ubco-rec",
+        "ubco-3"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "ubco-e6",
+      "date": "2025-11-06",
+      "date_precision": "day",
+      "types": [
+        "liquidation"
+      ],
+      "text": "Liquidators were appointed to the old company, UBCO Limited. Its parent, UBCO Holdings, had entered liquidation on 16 October.",
+      "sources": [
+        "ubco-liq"
+      ],
+      "human_checked": true
+    }
+  ],
+  "conflicts": [
+    "Founded 2015 (TechCrunch, Snowball Effect) or 2014 (a 2019 company release, Weekend Herald). 2015 is used here.",
+    "The November 2019 round is NZ$5.51m in NBR, about NZ$5.2m in the Weekend Herald (US$2.2m from GD1 and NZ$2.5m from 237 crowd investors), and US$3.51m in the company’s release at the time. A 2020 release says NZ$5.6m. NBR’s figure and the release’s US dollars are used.",
+    "The 2016 Series A is NZ$0.86m in NBR, which may be only one investor group’s part, and NZ$1.8m in the Bay of Plenty Times.",
+    "UBCO Holdings entered liquidation on 16 October 2025 in the liquidators’ own report, which is used here, and on 13 October in their notice in the New Zealand Gazette."
+  ],
+  "unknown": [
+    "Amount of the 2015 angel round",
+    "Amount of the 2016 Series A",
+    "Whether the June 2021 note converted into the Series B",
+    "Final size of the Series B"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": "2025-01-17"
+}

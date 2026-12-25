@@ -1,0 +1,105 @@
+{
+  "id": "ideally",
+  "name": "Ideally",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2023,
+  "founded_sources": [
+    "idea-ua",
+    "idea-sd"
+  ],
+  "group": "growing",
+  "what": "Tests new product ideas with consumers quickly.",
+  "industry": "Marketing software",
+  "status": "Active when last checked",
+  "rounds": [
+    {
+      "id": "ideally-r1",
+      "date": "2023-11-09",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2.15,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Brand Fund 1 and Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "NZ Herald names only Icehouse Ventures as lead.",
+      "sources": [
+        "idea-1",
+        "idea-mu",
+        "idea-nzh"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ideally-r2",
+      "date": "2024-10-01",
+      "date_precision": "day",
+      "label": "Seed extension",
+      "amount_m": 5.5,
+      "currency": "AUD",
+      "usd_m": 3.81,
+      "usd_basis": "converted",
+      "usd_rate": 0.6928,
+      "usd_rate_from": "Reserve Bank of Australia",
+      "lead": "Icehouse Ventures and OIF Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "NZ Herald also gives it as NZ$6m.",
+      "sources": [
+        "idea-sc",
+        "idea-nzh"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ideally-r3",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 10,
+      "currency": "USD",
+      "usd_m": 10,
+      "usd_basis": "stated",
+      "lead": "Shearwater Capital",
+      "valuation_m": 59,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": true,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "idea-bw",
+        "idea-sd",
+        "idea-aij"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "ideally-e1",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Bought Aether, which is also on this site.",
+      "sources": [
+        "aeth-sale",
+        "aeth-ideally"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

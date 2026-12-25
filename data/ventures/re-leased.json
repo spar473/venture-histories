@@ -1,0 +1,133 @@
+{
+  "id": "re-leased",
+  "name": "Re-Leased",
+  "country": "NZ",
+  "city": "Napier",
+  "founded": 2013,
+  "founded_sources": [
+    "rel-2026",
+    "rel-2018"
+  ],
+  "group": "series-c-plus",
+  "what": "Software for managing commercial property leases.",
+  "industry": "Property software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "re-leased-r1",
+      "date": "2018-07-18",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2.3,
+      "currency": "NZD",
+      "usd_m": 1.56,
+      "usd_basis": "converted",
+      "usd_rate": 0.6778,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Called its first external capital round.",
+      "sources": [
+        "rel-2022",
+        "rel-rnz",
+        "rel-2018",
+        "rel-hbt18"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "re-leased-r2",
+      "date": "2022-04-28",
+      "date_precision": "day",
+      "label": "Growth round",
+      "amount_m": 15,
+      "currency": "USD",
+      "usd_m": 15,
+      "usd_basis": "stated",
+      "lead": "JLL Spark",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Called its first institutional raise.",
+      "sources": [
+        "rel-2022",
+        "rel-rnz"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "re-leased-r3",
+      "date": "2024-09-04",
+      "date_precision": "day",
+      "label": "Growth round",
+      "amount_m": 12.5,
+      "currency": "USD",
+      "usd_m": 12.5,
+      "usd_basis": "stated",
+      "lead": "Movac",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "NBR says about half went to early investors who sold shares, so not all of it was new money for the company.",
+      "sources": [
+        "rel-2024",
+        "rel-nbr24"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "re-leased-r4",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "label": "Series C",
+      "amount_m": 220,
+      "currency": "NZD",
+      "usd_m": 122,
+      "usd_basis": "stated",
+      "lead": "FTV Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "rel-2026",
+        "rel-sd"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "re-leased-e1",
+      "date": "2022-04-28",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Had raised about NZ$12m in private rounds before the JLL deal, including the NZ$2.3m in 2018.",
+      "sources": [
+        "rel-rnz",
+        "rel-2022"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Founded 2013 (company releases, 2018 and 2026) or 2012 (Icehouse Ventures). The company’s own year is used.",
+    "US$ value of the Series C is US$122m in the company release and US$120m in Startup Daily."
+  ],
+  "unknown": [
+    "About NZ$10m of private rounds between 2018 and 2022 that have no dates",
+    "Valuations"
+  ],
+  "total_is_minimum": true,
+  "total_note": "Leaves out about NZ$10m of private rounds with no dates.",
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

@@ -1,0 +1,84 @@
+{
+  "id": "sunfed",
+  "name": "Sunfed Meats",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2015,
+  "founded_sources": [
+    "sun-1"
+  ],
+  "group": "stopped",
+  "what": "Plant-based chicken, beef and bacon.",
+  "industry": "Food tech",
+  "status": "Closure reported",
+  "rounds": [
+    {
+      "id": "sunfed-r1",
+      "date": "2016",
+      "date_precision": "year",
+      "label": "Early round",
+      "amount_m": 1.2,
+      "currency": "NZD",
+      "usd_m": 0.84,
+      "usd_basis": "converted",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "sun-1",
+        "sun-4"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "sunfed-r2",
+      "date": "2018-11-15",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 10,
+      "currency": "NZD",
+      "usd_m": 6.9,
+      "usd_basis": "stated",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "sun-2",
+        "sun-3",
+        "sun-1",
+        "sun-fn"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "sunfed-e1",
+      "date": "2024-04-08",
+      "date_precision": "day",
+      "types": [
+        "closure"
+      ],
+      "text": "Its founder announced that it was closing. NZ stock was expected to run out by June.",
+      "sources": [
+        "sun-jf",
+        "sun-1",
+        "sun-4"
+      ],
+      "human_checked": true
+    }
+  ],
+  "conflicts": [
+    "The 2016 round is NZ$1.2m in the founder’s later account, which is used here, and about $1.5m in RNZ."
+  ],
+  "unknown": [],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": "2024-04-08"
+}

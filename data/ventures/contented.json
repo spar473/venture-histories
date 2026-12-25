@@ -1,0 +1,64 @@
+{
+  "id": "contented",
+  "name": "Contented",
+  "country": "NZ",
+  "city": "Christchurch",
+  "founded": 2023,
+  "founded_sources": [
+    "cont-ice"
+  ],
+  "group": "seeded-2024-26",
+  "what": "Turns meetings and recordings into finished documents with AI.",
+  "industry": "Workplace AI",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "contented-r1",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 4.1,
+      "currency": "NZD",
+      "usd_m": 2.48,
+      "usd_basis": "converted",
+      "usd_rate": 0.60465,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": "Altered Capital",
+      "valuation_m": 16,
+      "valuation_currency": "not stated",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "cont-1",
+        "cont-2",
+        "cont-3",
+        "cont-odt"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "contented-e1",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "More than 200 customers and NZ$1.4m in yearly recurring revenue before outside money. The company’s own figures.",
+      "sources": [
+        "cont-1",
+        "cont-2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "IT Brief ran the story twice on 12 February 2026, once in Australian dollars and once in NZ dollars. Capital Brief and the other IT Brief version agree on NZ dollars, so they are used."
+  ],
+  "unknown": [],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

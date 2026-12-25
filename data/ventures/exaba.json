@@ -1,0 +1,49 @@
+{
+  "id": "exaba",
+  "name": "Exaba",
+  "country": "NZ",
+  "city": "Hamilton",
+  "founded": 2024,
+  "founded_sources": [
+    "exa-1"
+  ],
+  "group": "seeded-2024-26",
+  "what": "Data storage software that local cloud providers can host themselves.",
+  "industry": "Data storage",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "exaba-r1",
+      "date": "2026-06-08",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 12,
+      "currency": "NZD",
+      "usd_m": 7.0,
+      "usd_basis": "converted",
+      "usd_rate": 0.58306,
+      "usd_rate_from": "European Central Bank",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "No report found names a lead investor.",
+      "sources": [
+        "exa-rn",
+        "exa-1",
+        "exa-itb",
+        "exa-dr"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [],
+  "unknown": [
+    "Revenue"
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

@@ -1,0 +1,81 @@
+{
+  "id": "argo-navis",
+  "name": "Argo Navis Aerospace",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2019,
+  "founded_sources": [
+    "argo-2"
+  ],
+  "group": "stopped",
+  "what": "A new type of rocket engine.",
+  "industry": "Space",
+  "status": "Entered liquidation",
+  "rounds": [
+    {
+      "id": "argo-navis-r2",
+      "date": "2020-06-05",
+      "date_precision": "day",
+      "label": "Pre-seed",
+      "amount_m": 1,
+      "currency": "NZD",
+      "usd_m": 0.65,
+      "usd_basis": "converted",
+      "usd_rate": 0.65145,
+      "usd_rate_from": "European Central Bank",
+      "lead": "WNT Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Part of it may have been a repayable loan from Callaghan Innovation.",
+      "sources": [
+        "argo-wnt20",
+        "argo-wnt23"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "argo-navis-r1",
+      "date": "2023-03-02",
+      "date_precision": "day",
+      "label": "Convertible note",
+      "amount_m": 1.07,
+      "currency": "NZD",
+      "usd_m": 0.67,
+      "usd_basis": "converted",
+      "usd_rate": 0.6243,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": "WNT Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "argo-1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "argo-navis-e1",
+      "date": "2023-12-05",
+      "date_precision": "day",
+      "types": [
+        "liquidation"
+      ],
+      "text": "Shareholders appointed a liquidator. NBR said it had raised more than $2m so far.",
+      "sources": [
+        "argo-2"
+      ],
+      "human_checked": true
+    }
+  ],
+  "conflicts": [],
+  "unknown": [],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": "2023-12-05"
+}

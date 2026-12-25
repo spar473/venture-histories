@@ -1,0 +1,91 @@
+{
+  "id": "harrison-ai",
+  "name": "Harrison.ai",
+  "country": "AU",
+  "city": "Sydney",
+  "founded": 2018,
+  "founded_sources": [
+    "har-c",
+    "har-1"
+  ],
+  "group": "series-c-plus",
+  "what": "AI that helps radiologists read scans.",
+  "industry": "Health tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "harrison-ai-r1",
+      "date": "2019-12-09",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 29,
+      "currency": "AUD",
+      "usd_m": 19.81,
+      "usd_basis": "converted",
+      "usd_rate": 0.6832,
+      "usd_rate_from": "Reserve Bank of Australia",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The article calls it a debut raise and gives no series label.",
+      "sources": [
+        "har-1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "harrison-ai-r2",
+      "date": "2021-12-01",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 129,
+      "currency": "AUD",
+      "usd_m": 92.3,
+      "usd_basis": "stated",
+      "lead": "Horizons Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "har-b",
+        "har-sd21"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "harrison-ai-r3",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "label": "Series C",
+      "amount_m": 179,
+      "currency": "AUD",
+      "usd_m": 112,
+      "usd_basis": "stated",
+      "lead": "Aware Super, ECP and Horizons Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "har-c",
+        "har-inno"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "The Series B of A$129m is US$92.3m in TechCrunch, which is used here, and US$97m in Startup Daily."
+  ],
+  "unknown": [
+    "Valuations"
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

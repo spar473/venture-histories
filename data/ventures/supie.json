@@ -1,0 +1,107 @@
+{
+  "id": "supie",
+  "name": "Supie",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2021,
+  "founded_sources": [
+    "sup-2"
+  ],
+  "group": "stopped",
+  "what": "An online supermarket.",
+  "industry": "Consumer retail",
+  "status": "Entered liquidation",
+  "rounds": [
+    {
+      "id": "supie-r1",
+      "date": "2021-11-04",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2.5,
+      "currency": "NZD",
+      "usd_m": 1.79,
+      "usd_basis": "converted",
+      "usd_rate": 0.7167,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "sup-1",
+        "sup-s21"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "supie-r2",
+      "date": "2022-08-16",
+      "date_precision": "day",
+      "label": "Crowd round",
+      "amount_m": 3.9,
+      "currency": "NZD",
+      "usd_m": 2.48,
+      "usd_basis": "converted",
+      "usd_rate": 0.63585,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Raised from the public through Snowball Effect.",
+      "sources": [
+        "sup-2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "supie-e1",
+      "date": "2023-10-30",
+      "date_precision": "day",
+      "types": [
+        "closure"
+      ],
+      "text": "Stopped trading.",
+      "sources": [
+        "sup-3"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "supie-e2",
+      "date": "2023-11-09",
+      "date_precision": "day",
+      "types": [
+        "liquidation"
+      ],
+      "text": "Liquidation began.",
+      "sources": [
+        "sup-3"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "supie-e3",
+      "date": "2024-01-18",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "The Meat Box, an online butcher, said it had bought Supie’s brand name and web addresses.",
+      "sources": [
+        "sup-mb"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": "2023-10-30"
+}

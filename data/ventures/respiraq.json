@@ -1,0 +1,82 @@
+{
+  "id": "respiraq",
+  "name": "RespirAq",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2021,
+  "founded_sources": [
+    "res-nzx"
+  ],
+  "group": "no-series-found",
+  "what": "A humidifier for hospital patients on ventilators.",
+  "industry": "Health tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "respiraq-r1",
+      "date": "2022-01-26",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 1.5,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Outset Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "KiwiNet dates the raise to December 2021.",
+      "sources": [
+        "res-aut",
+        "res-resp1"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "respiraq-r2",
+      "date": "2024-04-23",
+      "date_precision": "day",
+      "label": "Post-seed",
+      "amount_m": 3,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Movac",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The first part of a larger round. No later part was found.",
+      "sources": [
+        "res-nbr",
+        "res-resp1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "respiraq-e1",
+      "date": "2026-11-16",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Booster Innovation Fund said it had invested $250,000. The notice doesn’t say whether this was part of a larger round.",
+      "sources": [
+        "res-nzx"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "AUT Ventures says it was spun out in 2022 on one page, and launched in 2021 on another. 2021 is used here."
+  ],
+  "unknown": [
+    "Final size of the 2024 round"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "drumbeat",
+  "name": "Drumbeat",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2026,
+  "founded_sources": [
+    "drum-it"
+  ],
+  "group": "seeded-2024-26",
+  "what": "Helps founders plan and write their company’s communications.",
+  "industry": "Marketing software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "drumbeat-r1",
+      "date": "2026-09-01",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2,
+      "currency": "NZD",
+      "usd_m": 1.18,
+      "usd_basis": "converted",
+      "usd_rate": 0.5891,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "drum-itb",
+        "drum-1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [],
+  "unknown": [
+    "Revenue"
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

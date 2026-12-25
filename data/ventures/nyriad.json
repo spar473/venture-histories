@@ -1,0 +1,119 @@
+{
+  "id": "nyriad",
+  "name": "Nyriad",
+  "country": "NZ",
+  "city": "Cambridge, then California",
+  "place": "Cambridge, New Zealand, then California, US",
+  "founded": 2014,
+  "founded_sources": [
+    "nyr-a"
+  ],
+  "group": "stopped",
+  "what": "Very fast data storage using graphics chips.",
+  "industry": "Data storage",
+  "status": "Winding down reported",
+  "rounds": [
+    {
+      "id": "nyriad-r1",
+      "date": "2018-02-06",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 8.5,
+      "currency": "USD",
+      "usd_m": 8.5,
+      "usd_basis": "stated",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "No lead named. The release says Nyriad had raised more than US$11m in all by then.",
+      "sources": [
+        "nyr-a"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "nyriad-r2",
+      "date": "2020-10-29",
+      "date_precision": "day",
+      "label": "Growth round",
+      "amount_m": 8.3,
+      "currency": "USD",
+      "usd_m": 8.3,
+      "usd_basis": "stated",
+      "lead": "Guy Haddleton",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company’s 2020 release calls it a Series B and gives NZ$11m. Its 2021 release gives US$8.3m, which is used here.",
+      "sources": [
+        "nyr-1",
+        "nyr-s20",
+        "nyr-nzh22"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "nyriad-r3",
+      "date": "2021-11-15",
+      "date_precision": "day",
+      "label": "Growth round",
+      "amount_m": 28,
+      "currency": "USD",
+      "usd_m": 28,
+      "usd_basis": "stated",
+      "lead": "Guy Haddleton",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "nyr-1"
+      ],
+      "human_checked": true
+    }
+  ],
+  "events": [
+    {
+      "id": "nyriad-e2",
+      "date": "2023",
+      "date_precision": "year",
+      "types": [
+        "funding"
+      ],
+      "text": "Closed a Series B with existing investors, according to a sale document quoted by NZ Herald. The exact date and the amount were not given.",
+      "sources": [
+        "nyr-nzh24"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "nyriad-e1",
+      "date": "2024-07-09",
+      "date_precision": "day",
+      "types": [
+        "closure"
+      ],
+      "text": "Winding down reported. It had sold most of its assets.",
+      "sources": [
+        "nyr-2"
+      ],
+      "human_checked": true
+    }
+  ],
+  "conflicts": [
+    "The November 2021 round is US$28m in the company’s release, which is used here, and $20m in NZ Herald."
+  ],
+  "unknown": [
+    "Money raised before 2018 (at least US$2.5m, going by the 2018 release)",
+    "When a NZ$22m convertible note was raised. A 2020 release says it became shares in October 2020. It isn’t counted here.",
+    "Amount of the Series B reported after 2022"
+  ],
+  "total_is_minimum": true,
+  "total_note": "Leaves out at least US$2.5m raised before 2018.",
+  "early_rounds_missing": true,
+  "stopped_on": "2024-07-09"
+}

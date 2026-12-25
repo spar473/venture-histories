@@ -1,0 +1,110 @@
+{
+  "id": "heartlab",
+  "name": "HeartLab",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2019,
+  "founded_sources": [
+    "hl-about"
+  ],
+  "group": "seeded-2024-26",
+  "what": "Software for storing, measuring and reporting heart scans.",
+  "industry": "Health tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "heartlab-r1",
+      "date": "2020-10-15",
+      "date_precision": "day",
+      "label": "Pre-seed",
+      "amount_m": 1.1,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "TechCrunch gives it as about $800,000, and also doesn’t say which dollars.",
+      "sources": [
+        "hl-nzhitwb",
+        "hl-uoa",
+        "hl-hl1"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "heartlab-r2",
+      "date": "2021-09-16",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 3.5,
+      "currency": "NZD",
+      "usd_m": 2.49,
+      "usd_basis": "converted",
+      "usd_rate": 0.71084,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Founders Fund",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "TechCrunch gives it as $2.45m, without saying which dollars.",
+      "sources": [
+        "hl-hl2",
+        "hl-bs",
+        "hl-hl1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "heartlab-r3",
+      "date": "2025-07-21",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "hl-nbr25"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "heartlab-e1",
+      "date": "2026-12-24",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Echo IQ, an Australian company, signed a conditional term sheet to buy HeartLab for up to NZ$28m. Final agreements have not been signed.",
+      "sources": [
+        "hl-bna",
+        "hl-swx2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "NBR put the money raised by July 2025 at around $8m. The rounds found here add up to less.",
+    "Founded 2019 (its own site) or 2018 (University of Auckland). 2019 is used here.",
+    "The October 2020 round is a pre-seed for TechCrunch. The University of Auckland calls it the first round of seed funding."
+  ],
+  "unknown": [
+    "What makes up the rest of the $8m",
+    "Whether the sale to Echo IQ goes ahead"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

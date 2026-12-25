@@ -1,0 +1,66 @@
+{
+  "id": "vidapp",
+  "name": "VidApp",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2013,
+  "founded_sources": [
+    "vid-ea"
+  ],
+  "group": "no-series-found",
+  "what": "Makes video apps for fitness trainers.",
+  "industry": "Creator software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "vidapp-r1",
+      "date": "2017-10",
+      "date_precision": "month",
+      "label": "Funding round",
+      "amount_m": 0.545,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Aidan Kenealy",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "vid-flux",
+        "vid-ea"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "vidapp-r2",
+      "date": "2021-08-26",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 1.88,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "vid-vid1",
+        "vid-nbr"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [],
+  "unknown": [
+    "Whether there were raises between 2017 and 2021. Enterprise Angels mentions later rounds, with no details"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

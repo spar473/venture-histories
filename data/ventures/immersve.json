@@ -1,0 +1,88 @@
+{
+  "id": "immersve",
+  "name": "Immersve",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2022,
+  "founded_sources": [
+    "imm-about"
+  ],
+  "group": "no-series-found",
+  "what": "Cards that let people spend cryptocurrency.",
+  "industry": "Fintech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "immersve-r1",
+      "date": "2022-06-20",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 17,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Outlier Ventures",
+      "valuation_m": 70,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company announced the round without an amount. NZ Herald gave the amount and valuation in 2023.",
+      "sources": [
+        "imm-med",
+        "imm-nzh"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "immersve-e1",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Futureverse, which is also on this site, bought 16.94% of its shares.",
+      "sources": [
+        "imm-linz"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "immersve-e2",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "GD1 said it had invested in a pre-seed round. No amount or date was given for it.",
+      "sources": [
+        "imm-gd1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "immersve-e3",
+      "date": "2026-09-10",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "IOSG Ventures announced an investment. No amount was given.",
+      "sources": [
+        "imm-pan"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Hub71 said in April 2024 that Immersve had raised $9m. NZ Herald gives $17m for the seed alone. Neither says which dollars."
+  ],
+  "unknown": [
+    "Size and date of the pre-seed round",
+    "Size of the 2026 investment"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

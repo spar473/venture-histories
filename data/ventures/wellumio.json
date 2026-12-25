@@ -1,0 +1,100 @@
+{
+  "id": "wellumio",
+  "name": "Wellumio",
+  "country": "NZ",
+  "city": "Wellington",
+  "founded": 2019,
+  "founded_sources": [
+    "wel-nzx",
+    "wel-herald"
+  ],
+  "group": "no-series-found",
+  "what": "A portable scanner that detects strokes.",
+  "industry": "Health tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "wellumio-r1",
+      "date": "2023-08-24",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2.75,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Outset Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "wel-nbr23"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "wellumio-r2",
+      "date": "2026-07-24",
+      "date_precision": "day",
+      "label": "Pre-Series A",
+      "amount_m": 9.75,
+      "currency": "NZD",
+      "usd_m": 5.64,
+      "usd_basis": "converted",
+      "usd_rate": 0.57881,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Nuance Connected Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The full round. It includes the first part, announced in February 2026.",
+      "sources": [
+        "wel-scoop",
+        "wel-pulse",
+        "wel-neuro"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "wellumio-e1",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Booster Innovation Fund said it would invest $300,000.",
+      "sources": [
+        "wel-nzx"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "wellumio-e2",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "First NZ$7.28m of the pre-Series A reported.",
+      "sources": [
+        "wel-sd",
+        "wel-bd26"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "The seed is $2.75m in NBR at the time, and $4.25m in NZ Herald and Radiology Business in 2025. The first report is used here.",
+    "NeuroNews gives the pre-Series A as US$9.75m. Pulse+IT gives it as NZ$9.75m, which fits the NZ$7.28m first part, so NZ dollars are used here."
+  ],
+  "unknown": [
+    "Why the later reports of the seed are higher"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

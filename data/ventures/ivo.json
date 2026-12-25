@@ -1,0 +1,108 @@
+{
+  "id": "ivo",
+  "name": "Ivo",
+  "country": "NZ",
+  "city": "Founded in NZ, San Francisco since 2023",
+  "founded": 2021,
+  "founded_sources": [
+    "ivo"
+  ],
+  "group": "growing",
+  "what": "AI that reviews contracts for in-house lawyers.",
+  "industry": "Legal tech",
+  "status": "Active, moved to the US",
+  "rounds": [
+    {
+      "id": "ivo-r4",
+      "date": "2022-09-16",
+      "date_precision": "day",
+      "label": "Pre-seed",
+      "amount_m": 1.4,
+      "currency": "USD",
+      "usd_m": 1.4,
+      "usd_basis": "stated",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company was then called Latch.",
+      "sources": [
+        "ivo-nbr22"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ivo-r1",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 4.8,
+      "currency": "USD",
+      "usd_m": 4.8,
+      "usd_basis": "stated",
+      "lead": "Fika Ventures and Uncork Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "ivo",
+        "ivo-s"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ivo-r2",
+      "date": "2025-02-05",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 16,
+      "currency": "USD",
+      "usd_m": 16,
+      "usd_basis": "stated",
+      "lead": "Costanoa Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "ivo",
+        "ivo-al"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ivo-r3",
+      "date": "2026-01-20",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 55,
+      "currency": "USD",
+      "usd_m": 55,
+      "usd_basis": "stated",
+      "lead": "Blackbird",
+      "valuation_m": 355,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "ivo",
+        "captable",
+        "ivo-nbr26"
+      ],
+      "human_checked": true
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "Startup Daily gives the Series A as A$24m in one article and $25.5m in another headline."
+  ],
+  "unknown": [],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

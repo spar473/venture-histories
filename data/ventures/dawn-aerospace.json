@@ -1,0 +1,126 @@
+{
+  "id": "dawn-aerospace",
+  "name": "Dawn Aerospace",
+  "country": "NZ",
+  "city": "Christchurch",
+  "founded": 2017,
+  "founded_sources": [
+    "dawn-b"
+  ],
+  "group": "growing",
+  "what": "Satellite thrusters and a reusable spaceplane.",
+  "industry": "Space",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "dawn-aerospace-r1",
+      "date": "2018-12-20",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 3.35,
+      "currency": "NZD",
+      "usd_m": 2.27,
+      "usd_basis": "converted",
+      "usd_rate": 0.67775,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": "Tuhua Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Tuhua Ventures is part of Icehouse Ventures.",
+      "sources": [
+        "dawn-s18",
+        "dawn-sd18"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "dawn-aerospace-r2",
+      "date": "2021-05-27",
+      "date_precision": "day",
+      "label": "Undisclosed round",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Movac took part, and no lead is named. The amount was not disclosed.",
+      "sources": [
+        "dawn-w",
+        "dawn-s21"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "dawn-aerospace-r3",
+      "date": "2022-12-07",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 20,
+      "currency": "NZD",
+      "usd_m": 12.7,
+      "usd_basis": "stated",
+      "lead": "Icehouse Ventures",
+      "valuation_m": 170,
+      "valuation_currency": "NZD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "dawn-a",
+        "dawn-sn"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "dawn-aerospace-r4",
+      "date": "2026-06-16",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 25,
+      "currency": "USD",
+      "usd_m": 25,
+      "usd_basis": "stated",
+      "lead": "Balerion Space Ventures",
+      "valuation_m": 195,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "dawn-b"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "dawn-aerospace-e1",
+      "date": "2026-06-16",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Cash-flow positive, with revenue well over US$15m. The company’s own figures.",
+      "sources": [
+        "dawn-b"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Some headlines print the Series A as US$20m. The company says NZ$20m, or US$12.7m.",
+    "Wikipedia gives the 2018 seed as $3.5m. The company’s release says NZ$3.35m, which is used here."
+  ],
+  "unknown": [
+    "Amount of the 2021 round"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

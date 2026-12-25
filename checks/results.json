@@ -1,0 +1,296 @@
+[
+  {
+    "fact": "nyriad-r3",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "06787efb580d9215"
+  },
+  {
+    "fact": "seascape-r1",
+    "result": "wrong",
+    "on": "2026-12-25",
+    "note": "BusinessDesk 25 Nov 2026 says Icehouse Ventures led and the raise was completed in July 2026. The University page only calls Andrew Steel a leading investor.",
+    "fingerprint": "acf1a5c0bbe45161"
+  },
+  {
+    "fact": "first-aml-r1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "93c2296048a08edb"
+  },
+  {
+    "fact": "ivo-r3",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "c5b44e618050c5c9"
+  },
+  {
+    "fact": "count-r1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "682c24056a83ddcc"
+  },
+  {
+    "fact": "airwallex-r5",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "73f6ebcd62f449b2"
+  },
+  {
+    "fact": "airwallex-r8",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "7930e6dd01d22c41"
+  },
+  {
+    "fact": "nyriad-r2",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "8de69bb21cbd8165"
+  },
+  {
+    "fact": "supie-r1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "d9c1bacd579d4e06"
+  },
+  {
+    "fact": "re-leased-r2",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "be2103031c3b0fe2"
+  },
+  {
+    "fact": "upstock-r1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "982aeaa0315a7c70"
+  },
+  {
+    "fact": "marloo-r3",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "93885ab4e8750391"
+  },
+  {
+    "fact": "captivate-r1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "f22ee8b971740358"
+  },
+  {
+    "fact": "wellumio-r1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "2a7e7ecdec01a3bf"
+  },
+  {
+    "fact": "hnry-r1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "a9ac58441da59c33"
+  },
+  {
+    "fact": "hnry-r3",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "d628517a339897bd"
+  },
+  {
+    "fact": "heartlab-r1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "c2c6e2df2d55b1e8"
+  },
+  {
+    "fact": "hnry-r6",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "cb5989dc254517ea"
+  },
+  {
+    "fact": "nyriad-r2",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "0992d7dbc7d82df6"
+  },
+  {
+    "fact": "seascape-r1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "b64c6e766994ca83"
+  },
+  {
+    "fact": "crimson-r8",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "96d9689b85936320"
+  },
+  {
+    "fact": "respiraq-r1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "8ecc9e0648f8d54c"
+  },
+  {
+    "fact": "supie-e1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "1754ccb8bf1bf4ef"
+  },
+  {
+    "fact": "supie-e2",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "0f7df7b8526827cf"
+  },
+  {
+    "fact": "sunfed-e1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "b814173f6225ca1c"
+  },
+  {
+    "fact": "ubco-e3",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "83ac9e5acd342c5e"
+  },
+  {
+    "fact": "ubco-e4",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "32df2a0d81bf3741"
+  },
+  {
+    "fact": "ubco-e6",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "40c7dfab42fa727e"
+  },
+  {
+    "fact": "winely-e1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "b5c34585ef7b033d"
+  },
+  {
+    "fact": "opum-e1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "0de53ca5dbafea89"
+  },
+  {
+    "fact": "opum-e2",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "77047566d2173a90"
+  },
+  {
+    "fact": "opum-e3",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "c6c65ac4e94b1900"
+  },
+  {
+    "fact": "futureverse-e1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "ffb43c7954e7e9fa"
+  },
+  {
+    "fact": "futureverse-e2",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "ddb3f7eab6f57eaf"
+  },
+  {
+    "fact": "futureverse-e3",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "73116fc0ecd173a2"
+  },
+  {
+    "fact": "nyriad-e1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "55235edbdc180ef2"
+  },
+  {
+    "fact": "argo-navis-e1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "62e9b2e92b094192"
+  },
+  {
+    "fact": "upstream-e1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "bd151831c629106c"
+  },
+  {
+    "fact": "nanolayr-e1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "e6036691cd0c0d27"
+  },
+  {
+    "fact": "nanolayr-e2",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "9f6149fb3d6e5c4e"
+  },
+  {
+    "fact": "nanolayr-e3",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "29dd06f03e0b95e0"
+  },
+  {
+    "fact": "aether-e1",
+    "result": "confirmed",
+    "on": "2026-12-25",
+    "note": null,
+    "fingerprint": "61d7441ba4e35e98"
+  }
+]

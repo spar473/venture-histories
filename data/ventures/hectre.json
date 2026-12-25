@@ -1,0 +1,136 @@
+{
+  "id": "hectre",
+  "name": "Hectre",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2017,
+  "founded_sources": [
+    "hec-release",
+    "hec-uoa24"
+  ],
+  "group": "growing",
+  "what": "Orchard software and cameras that measure the size and colour of fruit.",
+  "industry": "Agritech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "hectre-r1",
+      "date": "2019-12-05",
+      "date_precision": "day",
+      "label": "Early-stage round",
+      "amount_m": 0.855,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "No single investor led it.",
+      "sources": [
+        "hec-nbr19"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "hectre-r2",
+      "date": "2021-10-13",
+      "date_precision": "day",
+      "label": "Pre-Series A",
+      "amount_m": 3.5,
+      "currency": "NZD",
+      "usd_m": 2.43,
+      "usd_basis": "converted",
+      "usd_rate": 0.69454,
+      "usd_rate_from": "European Central Bank",
+      "lead": null,
+      "valuation_m": 18.5,
+      "valuation_currency": "NZD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The valuation is before the new money.",
+      "sources": [
+        "hec-packer",
+        "hec-fp21"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "hectre-r3",
+      "date": "2023-10-06",
+      "date_precision": "day",
+      "label": "Convertible notes",
+      "amount_m": 5,
+      "currency": "NZD",
+      "usd_m": 3,
+      "usd_basis": "stated",
+      "lead": "Nuance Connected Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "hec-note",
+        "hec-fn23",
+        "hec-uoa24"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "hectre-r4",
+      "date": "2024-08-16",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2.5,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": 33.4,
+      "valuation_currency": "not stated",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The round was still open, so the final amount may be higher. The valuation is before the new money.",
+      "sources": [
+        "hec-nbr24"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "hectre-r5",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 12,
+      "currency": "NZD",
+      "usd_m": 7.27,
+      "usd_basis": "converted",
+      "usd_rate": 0.60619,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Punakaiki Fund",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Reported as just over NZ$12m.",
+      "sources": [
+        "hec-punakaiki",
+        "hec-release"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "The 2021 round is a pre-Series A in reports at the time and a seed in a 2026 NZ Herald story."
+  ],
+  "unknown": [
+    "Final size of the 2024 round",
+    "Whether the 2023 convertible notes have turned into shares"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

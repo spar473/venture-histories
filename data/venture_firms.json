@@ -1,0 +1,164 @@
+[
+  {
+    "firm": "Icehouse Ventures",
+    "url": "https://www.icehouseventures.co.nz/portfolio",
+    "note": "About 90 names. Company pages carry extra detail.",
+    "read": true
+  },
+  {
+    "firm": "GD1",
+    "url": "https://www.gd1.vc/portfolio",
+    "note": "42 names. Lists exits: Easy Crypto, Level, Rollfi.",
+    "read": true
+  },
+  {
+    "firm": "Punakaiki Fund",
+    "url": "https://punakaikifund.co.nz/portfolio/",
+    "note": "Active holdings and exits (Quantifi Photonics, Timely, Vend, Moxion, Linewize).",
+    "read": true
+  },
+  {
+    "firm": "Outset Ventures",
+    "url": "https://www.outset.ventures/portfolio",
+    "note": "33 names.",
+    "read": true
+  },
+  {
+    "firm": "Pacific Channel",
+    "url": "https://www.pacificchannel.com/portfolio",
+    "note": "About 67 names.",
+    "read": true
+  },
+  {
+    "firm": "NZVC",
+    "url": "https://nzvc.co.nz",
+    "note": "Includes Syos, Dawn Aerospace, Bovonic.",
+    "read": true
+  },
+  {
+    "firm": "NZ Growth Capital Partners (Aspire)",
+    "url": "https://www.nzgcp.co.nz/portfolio",
+    "note": "100+ names, with a filter for exits.",
+    "read": true
+  },
+  {
+    "firm": "Matū",
+    "url": "https://www.matu.co.nz/portfolio",
+    "note": "17 names.",
+    "read": true
+  },
+  {
+    "firm": "WNT Ventures",
+    "url": "https://www.wntventures.co.nz/portfolio",
+    "note": "Six case studies.",
+    "read": true
+  },
+  {
+    "firm": "Blackbird",
+    "url": "https://www.blackbird.vc/portfolio",
+    "note": "Only Halter could be identified as NZ from the page text.",
+    "read": true
+  },
+  {
+    "firm": "Movac",
+    "url": "https://movac.co.nz",
+    "note": "Page text names no companies. Says 60+ companies and 14+ exits.",
+    "read": true
+  },
+  {
+    "firm": "Phase One Ventures",
+    "url": "https://www.phaseone.ventures/",
+    "note": "No names on the page.",
+    "read": true
+  },
+  {
+    "firm": "Angel HQ",
+    "url": "https://www.angelhq.co.nz/portfolio.html",
+    "note": "About 62 names as logos, no status.",
+    "read": true
+  },
+  {
+    "firm": "Nuance Connected Capital",
+    "url": "https://www.nuance.vc/",
+    "note": "Names Wellumio, Zenno; exits Quantifi Photonics and Easy Crypto.",
+    "read": true
+  },
+  {
+    "firm": "K1W1",
+    "url": "https://www.icehouseventures.co.nz/whos-who/k1w1",
+    "note": "No site of its own found.",
+    "read": true
+  },
+  {
+    "firm": "Quidnet Ventures",
+    "url": "https://quidnet-ventures.squarespace.com/portfolio",
+    "note": "16 entries, five described without a name. Includes Dawn Aerospace, Dotterel, Marama Labs.",
+    "read": true
+  },
+  {
+    "firm": "Enterprise Angels",
+    "url": "https://seedtable.com/investors/enterprise-angels/portfolio",
+    "note": "Only five names, from a third-party list.",
+    "read": true
+  },
+  {
+    "firm": "Altered Capital",
+    "url": "https://www.alteredcapital.com/portfolio",
+    "note": "Eight names: Crimson Education, Starboard Maritime, Oritain, Macroactive and Emerge Bank (venture fund), Abe’s Bagels (acquired) and Echo Tech (private equity), Starling Bank (international). Many logos have no name.",
+    "read": true
+  },
+  {
+    "firm": "Bridgewest Ventures",
+    "url": "https://bridgewest.ventures/",
+    "note": "13 names, no status: Aegros AI, pharmAgent, Entropeak, Compostify, Luminoma, Zealafoam, Avasa, TheiaNova, Nanophage, Precision Chroma, BioOra, Macso, The TestMart.",
+    "read": true
+  },
+  {
+    "firm": "Motion Capital",
+    "url": "https://www.motioncapital.co.nz/portfolio",
+    "note": "14 climate names, no status: Kura Dynamics, Enagain, CullBeck, Linca, Dot Ingredients, Zethos, Factor, Hachiko, Maestro, Aplenty, Ternary Kinetics, Supa Energy, Miruku, Aspiring Materials.",
+    "read": true
+  },
+  {
+    "firm": "Sprout Agritech",
+    "url": "https://www.sproutagritech.com/portfolio/",
+    "note": "13 names, no status: Scentian Bio, ProTag, Appetise, 28toZero, Aimer Farming, Sapro-Tech, Jooules, Metrovate, POP, DNAiTECH, Bontia Bio, Forever Harvest, Scanabull.",
+    "read": true
+  },
+  {
+    "firm": "Cultivate Ventures",
+    "url": "https://f4.fund/firms/cultivate-ventures/portfolio",
+    "note": "No site of its own found. A third-party list gives eight: Ruminant Biotech, Leaft Foods, Miruku, Scentian Bio, Mindhive Global, Aimer Development, Bovonic, Hectre.",
+    "read": true
+  },
+  {
+    "firm": "Brand Fund 1 (Previously Unavailable and Icehouse Ventures)",
+    "url": "https://nzherald.co.nz/business/nzs-first-brand-led-venture-capital-fund-raises-double-its-target/KESRVFKYFFAP3PYO4KJB2LENFM",
+    "note": "No portfolio page found. An undated NZ Herald article names seven: Tracksuit, Aglow, AF Drinks, Calocurb, Ideally, MenuAid, Compostic. Tracksuit and Ideally are already in this data.",
+    "read": true
+  },
+  {
+    "firm": "Hillfarrance",
+    "url": "https://hillfarrance.com/",
+    "note": "Checked again on 23 Dec 2026. The page listed no companies.",
+    "read": false
+  },
+  {
+    "firm": "Sparkbox Ventures",
+    "url": "https://sparkboxventures.com/",
+    "note": "Checked again on 23 Dec 2026. The site returned an error, and a third-party list showed no companies.",
+    "read": false
+  },
+  {
+    "firm": "Even Capital",
+    "url": "",
+    "note": "No site or portfolio page found on 23 Dec 2026. Only paid database profiles.",
+    "read": false
+  },
+  {
+    "firm": "Flying Kiwi Angels",
+    "url": "",
+    "note": "No site of its own found on 23 Dec 2026. Only third-party database profiles.",
+    "read": false
+  }
+]

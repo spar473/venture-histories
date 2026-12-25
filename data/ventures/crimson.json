@@ -1,0 +1,236 @@
+{
+  "id": "crimson",
+  "name": "Crimson Education",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2013,
+  "founded_sources": [
+    "crimson-wiki"
+  ],
+  "group": "series-c-plus",
+  "what": "Tutoring and admissions coaching for students applying to top universities.",
+  "industry": "Education",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "crimson-r1",
+      "date": "2014-11-21",
+      "date_precision": "day",
+      "label": "Early round",
+      "amount_m": 1.4,
+      "currency": "NZD",
+      "usd_m": 1.11,
+      "usd_basis": "converted",
+      "usd_rate": 0.79217,
+      "usd_rate_from": "European Central Bank",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Raised after pitching at the Icehouse’s Ice Angel Showcase. No report names a lead. Dated by a report from when the raise was still open. The amount comes from a 2015 company release.",
+      "sources": [
+        "crimson-gv",
+        "crimson-nzh14",
+        "crimson-s15"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "crimson-r2",
+      "date": "2015-08-27",
+      "date_precision": "day",
+      "label": "Early round",
+      "amount_m": 5,
+      "currency": "USD",
+      "usd_m": 5,
+      "usd_basis": "stated",
+      "lead": null,
+      "valuation_m": 50,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company release names no lead. It names Julian Robertson among the investors. The valuation is before the new money.",
+      "sources": [
+        "crimson-gv",
+        "crimson-s15"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "crimson-r3",
+      "date": "2016-09-29",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 30,
+      "currency": "USD",
+      "usd_m": 30,
+      "usd_basis": "stated",
+      "lead": "Julian Robertson",
+      "valuation_m": 160,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "NZ Herald says Julian Robertson’s fund led. NBR says he and Tiger Global Private Investment Partners put in nearly all of it.",
+      "sources": [
+        "crimson-tc",
+        "crimson-gv",
+        "crimson-nzh",
+        "crimson-nzh16",
+        "crimson-nbr16"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "crimson-r4",
+      "date": "2019-08-22",
+      "date_precision": "day",
+      "label": "Strategic round",
+      "amount_m": 5,
+      "currency": "USD",
+      "usd_m": 5,
+      "usd_basis": "stated",
+      "lead": "Solborn Investment",
+      "valuation_m": 245,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "crimson-tc"
+      ],
+      "human_checked": false,
+      "lead_note": "the only investor named"
+    },
+    {
+      "id": "crimson-r5",
+      "date": "2019-10-13",
+      "date_precision": "day",
+      "label": "Series C",
+      "amount_m": 15,
+      "currency": "USD",
+      "usd_m": 15,
+      "usd_basis": "stated",
+      "lead": "Chow Tai Fook Education",
+      "valuation_m": 260,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Reported as US$20m, which includes Solborn’s US$5m, so only US$15m is added here.",
+      "sources": [
+        "crimson-gv",
+        "crimson-nzh",
+        "crimson-heal"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "crimson-r7",
+      "date": "2021-08-10",
+      "date_precision": "day",
+      "label": "Growth round",
+      "amount_m": 10,
+      "currency": "USD",
+      "usd_m": 10,
+      "usd_basis": "stated",
+      "lead": "HEAL Partners",
+      "valuation_m": 460,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "First reported in August 2021. The lead investor’s release followed on 22 September.",
+      "sources": [
+        "crimson-heal",
+        "crimson-nbr21"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "crimson-r8",
+      "date": "2022-10-16",
+      "date_precision": "day",
+      "label": "Growth round",
+      "amount_m": 19,
+      "currency": "NZD",
+      "usd_m": 10.67,
+      "usd_basis": "converted",
+      "usd_rate": 0.56161,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Icehouse Ventures",
+      "valuation_m": 550,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Printed only as $. The same article puts a 26.5% stake at $265m beside a US$550m valuation, which only fits NZ dollars.",
+      "sources": [
+        "crimson-nzh22",
+        "crimson-cga"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "crimson-r6",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "label": "Series D",
+      "amount_m": 40,
+      "currency": "USD",
+      "usd_m": 40,
+      "usd_basis": "stated",
+      "lead": "Movac",
+      "valuation_m": 640,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "First reported in July 2024.",
+      "sources": [
+        "crimson-sd",
+        "crimson-nzh24"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "crimson-e1",
+      "date": "2021-06-23",
+      "date_precision": "day",
+      "types": [
+        "valuation"
+      ],
+      "text": "Valued at US$458m, or NZ$656m.",
+      "sources": [
+        "crimson-wiki",
+        "crimson-st21"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "crimson-e2",
+      "date": "2022-10-16",
+      "date_precision": "day",
+      "types": [
+        "valuation"
+      ],
+      "text": "Valued at US$550m.",
+      "sources": [
+        "crimson-wiki",
+        "crimson-nzh22"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "The 2021 round is US$10m in the lead investor’s release, which is used here. NBR put it at $25m, with no currency named.",
+    "NZ Herald reported the $19m round in October 2022. In 2024 it placed the same round in late 2023. The 2022 report can’t describe a later round, so 2022 is used.",
+    "Wikipedia quotes US$75m raised over five rounds by 2022. The rounds listed here come to a little more by then.",
+    "TechCrunch later said that Tiger Global invested the US$30m in 2016. NBR’s report at the time says it came largely from Julian Robertson, and NZ Herald says his fund led.",
+    "Stuff reported a raise of US$8m in June 2021. It may be part of the round reported in August, so it isn’t counted here."
+  ],
+  "unknown": [
+    "The full size of the 2021 round"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

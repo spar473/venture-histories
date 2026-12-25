@@ -1,0 +1,220 @@
+{
+  "id": "hnry",
+  "name": "Hnry",
+  "country": "NZ",
+  "city": "Wellington",
+  "founded": 2017,
+  "founded_sources": [
+    "hnry-rnz25",
+    "hnry-smart19"
+  ],
+  "group": "series-c-plus",
+  "what": "Handles tax and invoices for people who work for themselves.",
+  "industry": "Fintech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "hnry-r1",
+      "date": "2018-04",
+      "date_precision": "month",
+      "label": "Convertible notes",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Mentioned in an October 2018 report, with no amount.",
+      "sources": [
+        "hnry-preseed"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "hnry-r2",
+      "date": "2018-10-08",
+      "date_precision": "day",
+      "label": "Pre-seed",
+      "amount_m": 0.65,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The amount reached so far. Hnry was still raising, up to $850,000. The final amount was not found.",
+      "sources": [
+        "hnry-preseed"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "hnry-r3",
+      "date": "2019-09-17",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2.15,
+      "currency": "NZD",
+      "usd_m": 1.36,
+      "usd_basis": "converted",
+      "usd_rate": 0.63273,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Equity Venture Partners",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "hnry-scoop19",
+        "hnry-smart19",
+        "hnry-nbr19",
+        "hnry-smart21"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "hnry-r4",
+      "date": "2021-05-19",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 4.1,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Equity Venture Partners",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "hnry-smart21",
+        "hnry-sd22",
+        "hnry-pulse"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "hnry-r5",
+      "date": "2022-02-01",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 16,
+      "currency": "NZD",
+      "usd_m": 10.58,
+      "usd_basis": "converted",
+      "usd_rate": 0.66111,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Left Lane Capital",
+      "valuation_m": 100,
+      "valuation_currency": "not stated",
+      "valuation_is_minimum": true,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "hnry-scoop22",
+        "hnry-bd22",
+        "hnry-nzh22a",
+        "hnry-nzh23"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "hnry-r6",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 35,
+      "currency": "NZD",
+      "usd_m": 22.49,
+      "usd_basis": "converted",
+      "usd_rate": 0.6426,
+      "usd_rate_from": "European Central Bank",
+      "lead": "AirTree Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The money was raised in the second half of 2022.",
+      "sources": [
+        "hnry-law",
+        "hnry-avcj",
+        "hnry-rnz",
+        "hnry-nzh23",
+        "hnry-sd"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "hnry-r7",
+      "date": "2025-12-10",
+      "date_precision": "day",
+      "label": "Series C",
+      "amount_m": 30,
+      "currency": "NZD",
+      "usd_m": 17.34,
+      "usd_basis": "converted",
+      "usd_rate": 0.57806,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Movac",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Reported as just over NZ$30m.",
+      "sources": [
+        "hnry-medianet",
+        "hnry-hn3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "hnry-e1",
+      "date": "2018-09-13",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Said it had closed its first round of investment in mid-August. No amount was given.",
+      "sources": [
+        "hnry-kitchen"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "hnry-e2",
+      "date": "2025-12-12",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Fund manager Generate said it had put $10m into Hnry. Reports don’t say whether that is part of the Series C, so it is not counted.",
+      "sources": [
+        "hnry-generate",
+        "hnry-genscoop"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "The Series B is NZ$35m in AVCJ and Lawyers Weekly, and A$35m in Startup Daily. NZ dollars are used here. AVCJ also gives it as US$25m, which fits Australian dollars better.",
+    "The money raised by January 2023 is nearly $60m in RNZ and $53m in Startup Daily.",
+    "Founded 2017 (RNZ, SmartCompany) or 2016 (Hnry’s Australian site). 2017 is used here."
+  ],
+  "unknown": [
+    "Size of the April 2018 convertible notes",
+    "Whether Generate’s $10m was part of the Series C",
+    "Currency of the 2021 round"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

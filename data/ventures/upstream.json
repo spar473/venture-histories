@@ -1,0 +1,118 @@
+{
+  "id": "upstream",
+  "name": "Upstream Medical Technologies",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2015,
+  "founded_sources": [
+    "ups-15"
+  ],
+  "group": "stopped",
+  "what": "A blood test for heart conditions.",
+  "industry": "Health tech",
+  "status": "Entered liquidation",
+  "rounds": [
+    {
+      "id": "upstream-r1",
+      "date": "2017-11-15",
+      "date_precision": "day",
+      "label": "Early round",
+      "amount_m": 0.75,
+      "currency": "NZD",
+      "usd_m": 0.52,
+      "usd_basis": "converted",
+      "usd_rate": 0.6881,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Raised with the help of Pacific Channel. The University of Otago held 51% of the company at the time.",
+      "sources": [
+        "ups-3"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "upstream-r2",
+      "date": "2019-05-13",
+      "date_precision": "day",
+      "label": "Convertible notes",
+      "amount_m": 2.243,
+      "currency": "NZD",
+      "usd_m": 1.48,
+      "usd_basis": "converted",
+      "usd_rate": 0.6584,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": "Pacific Channel",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Reported at NZ$1.9m in May 2019. The company says it closed at NZ$2.243m in July.",
+      "sources": [
+        "ups-2",
+        "ups-19"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "upstream-r3",
+      "date": "2023-05-18",
+      "date_precision": "day",
+      "label": "Growth round",
+      "amount_m": 2,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Pacific Channel",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "ups-23",
+        "ups-nbr23"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "upstream-e2",
+      "date": "2015-10-29",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Formed by the University of Otago and Powerhouse Ventures, which invested. Amount not found.",
+      "sources": [
+        "ups-15"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "upstream-e1",
+      "date": "2025-08-28",
+      "date_precision": "day",
+      "types": [
+        "liquidation"
+      ],
+      "text": "Shareholders appointed liquidators.",
+      "sources": [
+        "ups-1",
+        "ups-nzh25"
+      ],
+      "human_checked": true
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "Amount Powerhouse Ventures invested in 2015"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": "2025-08-28"
+}

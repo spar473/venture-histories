@@ -1,0 +1,92 @@
+{
+  "id": "tracksuit",
+  "name": "Tracksuit",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2021,
+  "founded_sources": [
+    "track-b"
+  ],
+  "group": "growing",
+  "what": "Always-on brand tracking for consumer companies.",
+  "industry": "Marketing software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "tracksuit-r1",
+      "date": "2023-02-13",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 6.8,
+      "currency": "AUD",
+      "usd_m": 4.7,
+      "usd_basis": "converted",
+      "usd_rate": 0.6908,
+      "usd_rate_from": "Reserve Bank of Australia",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "track-s",
+        "track-b",
+        "track-bt",
+        "track-nzh"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "tracksuit-r2",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 20.5,
+      "currency": "AUD",
+      "usd_m": 13.5,
+      "usd_basis": "stated",
+      "lead": "Altos Ventures and Footwork",
+      "valuation_m": 151,
+      "valuation_currency": "NZD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The valuation is after the new money. Some early investors sold shares at the same time.",
+      "sources": [
+        "track-a",
+        "track-b",
+        "track-pr24",
+        "track-nzh24"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "tracksuit-r3",
+      "date": "2025-06-11",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 25,
+      "currency": "USD",
+      "usd_m": 25,
+      "usd_basis": "stated",
+      "lead": "VMG Partners",
+      "valuation_m": 400,
+      "valuation_currency": "AUD",
+      "valuation_currency_assumed": true,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Valuation printed as $400 million by an Australian publisher, so Australian dollars are assumed.",
+      "sources": [
+        "track-b",
+        "track-b2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [],
+  "unknown": [],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

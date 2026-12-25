@@ -1,0 +1,5995 @@
+{
+ "facts_as_of": "2026-12-23",
+ "medians": {
+  "Seed to A": {
+   "median": 16,
+   "n": 10
+  },
+  "Series A to B": {
+   "median": 24,
+   "n": 13
+  },
+  "Series B to C": {
+   "median": 37,
+   "n": 9
+  }
+ },
+ "groups": [
+  {
+   "id": "series-c-plus",
+   "name": "Reached Series C or later"
+  },
+  {
+   "id": "growing",
+   "name": "Raised a Series A or B"
+  },
+  {
+   "id": "seeded-2024-26",
+   "name": "NZ seed rounds, 2024 to 2026"
+  },
+  {
+   "id": "stopped",
+   "name": "Closed, sold off or in administration"
+  }
+ ],
+ "pages": [
+  {
+   "firm": "Icehouse Ventures",
+   "url": "https://www.icehouseventures.co.nz/portfolio",
+   "note": "About 90 names. Company pages carry extra detail.",
+   "read": true
+  },
+  {
+   "firm": "GD1",
+   "url": "https://www.gd1.vc/portfolio",
+   "note": "42 names. Lists exits: Easy Crypto, Level, Rollfi.",
+   "read": true
+  },
+  {
+   "firm": "Punakaiki Fund",
+   "url": "https://punakaikifund.co.nz/portfolio/",
+   "note": "Active holdings and exits (Quantifi Photonics, Timely, Vend, Moxion, Linewize).",
+   "read": true
+  },
+  {
+   "firm": "Outset Ventures",
+   "url": "https://www.outset.ventures/portfolio",
+   "note": "33 names.",
+   "read": true
+  },
+  {
+   "firm": "Pacific Channel",
+   "url": "https://www.pacificchannel.com/portfolio",
+   "note": "About 67 names. Status text on the page is unreliable.",
+   "read": true
+  },
+  {
+   "firm": "NZVC",
+   "url": "https://nzvc.co.nz",
+   "note": "Includes Syos, Dawn Aerospace, Bovonic.",
+   "read": true
+  },
+  {
+   "firm": "NZ Growth Capital Partners (Aspire)",
+   "url": "https://www.nzgcp.co.nz/portfolio",
+   "note": "100+ names, with a filter for exits.",
+   "read": true
+  },
+  {
+   "firm": "Matū",
+   "url": "https://www.matu.co.nz/portfolio",
+   "note": "17 names.",
+   "read": true
+  },
+  {
+   "firm": "WNT Ventures",
+   "url": "https://www.wntventures.co.nz/portfolio",
+   "note": "Six case studies.",
+   "read": true
+  },
+  {
+   "firm": "Blackbird",
+   "url": "https://www.blackbird.vc/portfolio",
+   "note": "Only Halter could be identified as NZ from the page text.",
+   "read": true
+  },
+  {
+   "firm": "Movac",
+   "url": "https://movac.co.nz",
+   "note": "Page text names no companies. Says 60+ companies and 14+ exits.",
+   "read": true
+  },
+  {
+   "firm": "Phase One Ventures",
+   "url": "https://www.phaseone.ventures/",
+   "note": "No names on the page.",
+   "read": true
+  },
+  {
+   "firm": "Angel HQ",
+   "url": "https://www.angelhq.co.nz/portfolio.html",
+   "note": "About 62 names as logos, no status.",
+   "read": true
+  },
+  {
+   "firm": "Nuance Connected Capital",
+   "url": "https://www.nuance.vc/",
+   "note": "Names Wellumio, Zenno; exits Quantifi Photonics and Easy Crypto.",
+   "read": true
+  },
+  {
+   "firm": "K1W1",
+   "url": "https://www.icehouseventures.co.nz/whos-who/k1w1",
+   "note": "No site of its own found.",
+   "read": true
+  },
+  {
+   "firm": "Quidnet Ventures",
+   "url": "https://quidnet-ventures.squarespace.com/portfolio",
+   "note": "16 entries, five described without a name. Includes Dawn Aerospace, Dotterel, Marama Labs.",
+   "read": true
+  },
+  {
+   "firm": "Enterprise Angels",
+   "url": "https://seedtable.com/investors/enterprise-angels/portfolio",
+   "note": "Only five names, from a third-party list.",
+   "read": true
+  },
+  {
+   "firm": "Altered Capital",
+   "url": "https://www.alteredcapital.com/portfolio",
+   "note": "Eight names: Crimson Education, Starboard Maritime, Oritain, Macroactive and Emerge Bank (venture fund), Abe’s Bagels (acquired) and Echo Tech (private equity), Starling Bank (international). Many logos have no name. Contented, whose seed Altered led, is not named.",
+   "read": true
+  },
+  {
+   "firm": "Bridgewest Ventures",
+   "url": "https://bridgewest.ventures/",
+   "note": "13 names, no status: Aegros AI, pharmAgent, Entropeak, Compostify, Luminoma, Zealafoam, Avasa, TheiaNova, Nanophage, Precision Chroma, BioOra, Macso, The TestMart.",
+   "read": true
+  },
+  {
+   "firm": "Motion Capital",
+   "url": "https://www.motioncapital.co.nz/portfolio",
+   "note": "14 climate names, no status: Kura Dynamics, Enagain, CullBeck, Linca, Dot Ingredients, Zethos, Factor, Hachiko, Maestro, Aplenty, Ternary Kinetics, Supa Energy, Miruku, Aspiring Materials.",
+   "read": true
+  },
+  {
+   "firm": "Sprout Agritech",
+   "url": "https://www.sproutagritech.com/portfolio/",
+   "note": "13 names, no status: Scentian Bio, ProTag, Appetise, 28toZero, Aimer Farming, Sapro-Tech, Jooules, Metrovate, POP, DNAiTECH, Bontia Bio, Forever Harvest, Scanabull.",
+   "read": true
+  },
+  {
+   "firm": "Cultivate Ventures",
+   "url": "https://f4.fund/firms/cultivate-ventures/portfolio",
+   "note": "No site of its own found. A third-party list gives eight: Ruminant Biotech, Leaft Foods, Miruku, Scentian Bio, Mindhive Global, Aimer Development, Bovonic, Hectre.",
+   "read": true
+  },
+  {
+   "firm": "Brand Fund 1 (Previously Unavailable and Icehouse Ventures)",
+   "url": "https://nzherald.co.nz/business/nzs-first-brand-led-venture-capital-fund-raises-double-its-target/KESRVFKYFFAP3PYO4KJB2LENFM",
+   "note": "No portfolio page found. An undated NZ Herald article names seven: Tracksuit, Aglow, AF Drinks, Calocurb, Ideally, MenuAid, Compostic. Tracksuit and Ideally are already in this data.",
+   "read": true
+  },
+  {
+   "firm": "Hillfarrance",
+   "url": "https://hillfarrance.com/",
+   "note": "Checked again 2026-12-23. The page still shows no companies.",
+   "read": false
+  },
+  {
+   "firm": "Sparkbox Ventures",
+   "url": "https://sparkboxventures.com/",
+   "note": "Checked again 2026-12-23. The site returned an error, and a third-party list showed no companies.",
+   "read": false
+  },
+  {
+   "firm": "Even Capital",
+   "url": "",
+   "note": "No site or portfolio page found on 2026-12-23. Only paid database profiles.",
+   "read": false
+  },
+  {
+   "firm": "Flying Kiwi Angels",
+   "url": "",
+   "note": "No site of its own found on 2026-12-23. Only third-party database profiles.",
+   "read": false
+  }
+ ],
+ "ventures": [
+  {
+   "id": "halter",
+   "name": "Halter",
+   "country": "NZ",
+   "city": "Auckland",
+   "founded": 2016,
+   "group": "series-c-plus",
+   "industry": "Agritech",
+   "what": "Solar collars and an app that let farmers move and monitor cattle.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2017-10-26",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": null,
+     "currency": null,
+     "usd_m": null,
+     "usd_basis": null,
+     "lead": "Promus Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "halter-promus"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2018-07-05",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 8,
+     "currency": "NZD",
+     "usd_m": 5.52,
+     "usd_basis": "converted",
+     "lead": "Data Collective",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Idealog says the Series A closed in January 2018. The amount and lead were reported in July 2018.",
+     "sources": [
+      "halter-dcvc",
+      "halter-b",
+      "halter-idealog"
+     ],
+     "human_checked": false,
+     "months": 8.3
+    },
+    {
+     "date": "2021-04-26",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 32,
+     "currency": "NZD",
+     "usd_m": 22.4,
+     "usd_basis": "converted",
+     "lead": "Blackbird",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "halter-b"
+     ],
+     "human_checked": false,
+     "months": 42.0
+    },
+    {
+     "date": "2023-03-30",
+     "date_precision": "day",
+     "label": "Series C",
+     "amount_m": 85,
+     "currency": "NZD",
+     "usd_m": 52.27,
+     "usd_basis": "converted",
+     "lead": "Bessemer Venture Partners",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "halter-c"
+     ],
+     "human_checked": false,
+     "months": 65.1
+    },
+    {
+     "date": "2025-06-24",
+     "date_precision": "day",
+     "label": "Series D",
+     "amount_m": 165,
+     "currency": "NZD",
+     "usd_m": 98.17,
+     "usd_basis": "converted",
+     "lead": "BOND",
+     "valuation_m": 1650,
+     "valuation_currency": "NZD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "halter-d",
+      "halter-wiki"
+     ],
+     "human_checked": false,
+     "months": 91.9
+    },
+    {
+     "date": "2026-03-24",
+     "date_precision": "day",
+     "label": "Series E",
+     "amount_m": 220,
+     "currency": "USD",
+     "usd_m": 220,
+     "usd_basis": "stated",
+     "lead": "Founders Fund",
+     "valuation_m": 2000,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "captable",
+      "halter-e"
+     ],
+     "human_checked": false,
+     "months": 100.9
+    },
+    {
+     "date": "2026-12-16",
+     "date_precision": "day",
+     "label": "Series F",
+     "amount_m": 470,
+     "currency": "NZD",
+     "usd_m": 260.85,
+     "usd_basis": "converted",
+     "lead": "Blackbird",
+     "valuation_m": 9700,
+     "valuation_currency": "NZD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "halter-f"
+     ],
+     "human_checked": false,
+     "months": 109.7
+    }
+   ],
+   "events": [
+    {
+     "date": "2016",
+     "date_precision": "year",
+     "text": "First money from Icehouse, Peter Beck and Sir Stephen Tindall. Amount not found.",
+     "sources": [
+      "halter-icehouse"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [
+    "Whether the NZ$8m reported in July 2018 is the Series A itself or money after it. NZ Herald treats it as the Series A, and this file follows that."
+   ],
+   "unknown": [
+    "Seed amount",
+    "Valuations before 2025"
+   ],
+   "curve": [
+    [
+     0.0,
+     0
+    ],
+    [
+     8.3,
+     5.52
+    ],
+    [
+     42.0,
+     27.92
+    ],
+    [
+     65.1,
+     80.19
+    ],
+    [
+     91.9,
+     178.36
+    ],
+    [
+     100.9,
+     398.36
+    ],
+    [
+     109.7,
+     659.21
+    ]
+   ],
+   "stop": null,
+   "end": 109.9,
+   "gaps": {
+    "Seed to A": 8.3,
+    "Series A to B": 33.7,
+    "Series B to C": 23.1
+   },
+   "partial": false,
+   "value": {
+    "m": 9700,
+    "c": "NZD",
+    "min": false,
+    "date": "2026-12-16"
+   },
+   "similar": [
+    {
+     "id": "first-aml",
+     "usd": 7.0,
+     "industry": "Regtech"
+    },
+    {
+     "id": "supie",
+     "usd": 4.2,
+     "industry": "Consumer retail"
+    },
+    {
+     "id": "partly",
+     "usd": 3.7,
+     "industry": "Automotive data"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 5.5,
+   "total_usd_m": 659.21,
+   "total_is_minimum": true
+  },
+  {
+   "id": "crimson",
+   "name": "Crimson Education",
+   "country": "NZ",
+   "city": "Auckland",
+   "founded": 2013,
+   "group": "series-c-plus",
+   "industry": "Education",
+   "what": "Tutoring and admissions coaching for students applying to top universities.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2014",
+     "date_precision": "year",
+     "label": "Early round",
+     "amount_m": 1.1,
+     "currency": "USD",
+     "usd_m": 1.1,
+     "usd_basis": "stated",
+     "lead": "Ice Angels",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Currency printed only as $.",
+     "sources": [
+      "crimson-gv"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2015",
+     "date_precision": "year",
+     "label": "Early round",
+     "amount_m": 5,
+     "currency": "USD",
+     "usd_m": 5,
+     "usd_basis": "stated",
+     "lead": "Tiger Global",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "The source names Tiger among the investors, not as lead.",
+     "sources": [
+      "crimson-gv"
+     ],
+     "human_checked": false,
+     "months": 12.0
+    },
+    {
+     "date": "2016",
+     "date_precision": "year",
+     "label": "Series B",
+     "amount_m": 30,
+     "currency": "USD",
+     "usd_m": 30,
+     "usd_basis": "stated",
+     "lead": "Tiger",
+     "valuation_m": 160,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "crimson-tc",
+      "crimson-gv",
+      "crimson-nzh"
+     ],
+     "human_checked": false,
+     "months": 24.0
+    },
+    {
+     "date": "2019-08-22",
+     "date_precision": "day",
+     "label": "Strategic round",
+     "amount_m": 5,
+     "currency": "USD",
+     "usd_m": 5,
+     "usd_basis": "stated",
+     "lead": "Solborn Investment",
+     "valuation_m": 245,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "crimson-tc"
+     ],
+     "human_checked": false,
+     "months": 61.7
+    },
+    {
+     "date": "2019-10-17",
+     "date_precision": "day",
+     "label": "Series C",
+     "amount_m": 15,
+     "currency": "USD",
+     "usd_m": 15,
+     "usd_basis": "stated",
+     "lead": "Chow Tai Fook Education",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Reported as US$20m. That figure appears to include Solborn’s US$5m, so only US$15m is added here. The totals printed in both articles agree with this.",
+     "sources": [
+      "crimson-gv",
+      "crimson-nzh"
+     ],
+     "human_checked": false,
+     "months": 63.5
+    },
+    {
+     "date": "2024-11-05",
+     "date_precision": "day",
+     "label": "Series D",
+     "amount_m": 67,
+     "currency": "NZD",
+     "usd_m": 40.53,
+     "usd_basis": "converted",
+     "lead": "Movac",
+     "valuation_m": 1000,
+     "valuation_currency": "NZD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "First reported in July 2024.",
+     "sources": [
+      "crimson-sd"
+     ],
+     "human_checked": false,
+     "months": 124.2
+    }
+   ],
+   "events": [
+    {
+     "date": "2021",
+     "date_precision": "year",
+     "text": "Valued at NZ$656m.",
+     "sources": [
+      "crimson-wiki"
+     ],
+     "human_checked": false
+    },
+    {
+     "date": "2022",
+     "date_precision": "year",
+     "text": "Valued at US$550m.",
+     "sources": [
+      "crimson-wiki"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [
+    "Wikipedia quotes US$75m raised over five rounds by 2022, more than the rounds listed here up to then.",
+    "The lead in 2016 is called Tiger Global by one source and Julian Robertson’s Tiger fund by another."
+   ],
+   "unknown": [
+    "Whether money raised in 2021 and 2022 is missing from this list"
+   ],
+   "curve": [
+    [
+     0.0,
+     1.1
+    ],
+    [
+     12.0,
+     6.1
+    ],
+    [
+     24.0,
+     36.1
+    ],
+    [
+     61.7,
+     41.1
+    ],
+    [
+     63.5,
+     56.1
+    ],
+    [
+     124.2,
+     96.63
+    ]
+   ],
+   "stop": null,
+   "end": 149.7,
+   "gaps": {
+    "Series B to C": 39.5
+   },
+   "partial": false,
+   "value": {
+    "m": 1000,
+    "c": "NZD",
+    "min": false,
+    "date": "2024-11-05"
+   },
+   "similar": [
+    {
+     "id": "futureverse",
+     "usd": 54,
+     "industry": "Gaming and Web3"
+    },
+    {
+     "id": "morse-micro",
+     "usd": 19.8,
+     "industry": "Semiconductors"
+    },
+    {
+     "id": "neara",
+     "usd": 19.2,
+     "industry": "Energy software"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 36.1,
+   "total_usd_m": 96.63,
+   "total_is_minimum": true
+  },
+  {
+   "id": "re-leased",
+   "name": "Re-Leased",
+   "country": "NZ",
+   "city": "Napier",
+   "founded": 2012,
+   "group": "series-c-plus",
+   "industry": "Property software",
+   "what": "Software for managing commercial property leases.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2018-07",
+     "date_precision": "month",
+     "label": "Seed",
+     "amount_m": 2.3,
+     "currency": "NZD",
+     "usd_m": 1.59,
+     "usd_basis": "converted",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Called its first external capital round.",
+     "sources": [
+      "rel-2022",
+      "rel-rnz",
+      "rel-2018",
+      "rel-hbt18"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2022-04-28",
+     "date_precision": "day",
+     "label": "Growth round",
+     "amount_m": 15,
+     "currency": "USD",
+     "usd_m": 15,
+     "usd_basis": "stated",
+     "lead": "JLL Spark",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Called its first institutional raise.",
+     "sources": [
+      "rel-2022",
+      "rel-rnz"
+     ],
+     "human_checked": false,
+     "months": 45.4
+    },
+    {
+     "date": "2024-09-06",
+     "date_precision": "day",
+     "label": "Growth round",
+     "amount_m": 12.5,
+     "currency": "USD",
+     "usd_m": 12.5,
+     "usd_basis": "stated",
+     "lead": "Movac",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "rel-2024"
+     ],
+     "human_checked": false,
+     "months": 73.8
+    },
+    {
+     "date": "2026-12-02",
+     "date_precision": "day",
+     "label": "Series C",
+     "amount_m": 220,
+     "currency": "NZD",
+     "usd_m": 122,
+     "usd_basis": "stated",
+     "lead": "FTV Capital",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "rel-2026",
+      "rel-sd"
+     ],
+     "human_checked": false,
+     "months": 100.6
+    }
+   ],
+   "events": [
+    {
+     "date": "2022",
+     "date_precision": "year",
+     "text": "Had raised about NZ$12m in private rounds before the JLL deal, including the NZ$2.3m in 2018.",
+     "sources": [
+      "rel-rnz",
+      "rel-2022"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [
+    "Founded 2012 (Icehouse) or 2013 (company release). A 2018 Hawke’s Bay Today article says it was founded five years earlier, which fits 2013.",
+    "US$ value of the Series C is US$122m in the company release and US$120m in Startup Daily."
+   ],
+   "unknown": [
+    "About NZ$10m of private rounds between 2018 and 2022 that have no dates",
+    "Valuations"
+   ],
+   "curve": [
+    [
+     0.0,
+     1.59
+    ],
+    [
+     45.4,
+     16.59
+    ],
+    [
+     73.8,
+     29.09
+    ],
+    [
+     100.6,
+     151.09
+    ]
+   ],
+   "stop": null,
+   "end": 101.3,
+   "gaps": {},
+   "partial": true,
+   "value": null,
+   "similar": [],
+   "similar_months": 24,
+   "total_usd_m": 151.09,
+   "total_is_minimum": true
+  },
+  {
+   "id": "heidi",
+   "name": "Heidi",
+   "country": "AU",
+   "city": "Melbourne",
+   "founded": 2021,
+   "group": "series-c-plus",
+   "industry": "Health tech",
+   "what": "An AI scribe that writes clinical notes for doctors.",
+   "status": "Active, cut staff",
+   "rounds": [
+    {
+     "date": "2021",
+     "date_precision": "year",
+     "label": "Seed",
+     "amount_m": 5,
+     "currency": "AUD",
+     "usd_m": 3.57,
+     "usd_basis": "converted",
+     "lead": "Blackbird",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "heidi-c"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2023-10",
+     "date_precision": "month",
+     "label": "Series A",
+     "amount_m": 10,
+     "currency": "AUD",
+     "usd_m": 6.7,
+     "usd_basis": "converted",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "heidi-b",
+      "heidi-c"
+     ],
+     "human_checked": false,
+     "months": 27.5
+    },
+    {
+     "date": "2025-03",
+     "date_precision": "month",
+     "label": "Series A top-up",
+     "amount_m": 27,
+     "currency": "AUD",
+     "usd_m": 16.6,
+     "usd_basis": "stated",
+     "lead": "Headline",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "heidi-b",
+      "heidi-c"
+     ],
+     "human_checked": false,
+     "months": 44.5
+    },
+    {
+     "date": "2025-10-06",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 98,
+     "currency": "AUD",
+     "usd_m": 65,
+     "usd_basis": "stated",
+     "lead": "Point72",
+     "valuation_m": 703,
+     "valuation_currency": "AUD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "heidi-b",
+      "heidi-c",
+      "heidi-b2"
+     ],
+     "human_checked": false,
+     "months": 51.2
+    },
+    {
+     "date": "2026-09-22",
+     "date_precision": "day",
+     "label": "Series C",
+     "amount_m": 140,
+     "currency": "AUD",
+     "usd_m": 100,
+     "usd_basis": "stated",
+     "lead": "Blackbird",
+     "valuation_m": 1260,
+     "valuation_currency": "AUD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "A US$240m growth facility from General Catalyst was announced with it and isn’t counted here.",
+     "sources": [
+      "heidi-c"
+     ],
+     "human_checked": false,
+     "months": 62.7
+    }
+   ],
+   "events": [
+    {
+     "date": "2026",
+     "date_precision": "year",
+     "text": "Cut headcount by 18% and two cofounders left, weeks after the Series C.",
+     "sources": [
+      "heidi-cut"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [
+    "Founded 2021 (Startup Daily) or 2019 (Wikipedia)."
+   ],
+   "unknown": [
+    "Lead of the 2023 Series A"
+   ],
+   "curve": [
+    [
+     0.0,
+     3.57
+    ],
+    [
+     27.5,
+     10.27
+    ],
+    [
+     44.5,
+     26.87
+    ],
+    [
+     51.2,
+     91.87
+    ],
+    [
+     62.7,
+     191.87
+    ]
+   ],
+   "stop": null,
+   "end": 65.7,
+   "gaps": {
+    "Seed to A": 27.5,
+    "Series A to B": 23.7,
+    "Series B to C": 11.5
+   },
+   "partial": false,
+   "value": {
+    "m": 1260,
+    "c": "AUD",
+    "min": false,
+    "date": "2026-09-22"
+   },
+   "similar": [
+    {
+     "id": "partly",
+     "usd": 3.7,
+     "industry": "Automotive data"
+    },
+    {
+     "id": "supie",
+     "usd": 4.2,
+     "industry": "Consumer retail"
+    },
+    {
+     "id": "dawn-aerospace",
+     "usd": 2.4,
+     "industry": "Space"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 3.6,
+   "total_usd_m": 191.87,
+   "total_is_minimum": false
+  },
+  {
+   "id": "q-ctrl",
+   "name": "Q-CTRL",
+   "country": "AU",
+   "city": "Sydney",
+   "founded": 2017,
+   "group": "series-c-plus",
+   "industry": "Quantum",
+   "what": "Software that makes quantum computers and sensors more stable.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2018-07-10",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": null,
+     "currency": null,
+     "usd_m": null,
+     "usd_basis": null,
+     "lead": "Sequoia China and DCVC",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Described only as multimillion-dollar. Main Sequence started the round in 2017.",
+     "sources": [
+      "qctrl-seed"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2019-09-10",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 15,
+     "currency": "USD",
+     "usd_m": 15,
+     "usd_basis": "stated",
+     "lead": "Square Peg",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "qctrl-a",
+      "qctrl-a2"
+     ],
+     "human_checked": false,
+     "months": 14.0
+    },
+    {
+     "date": "2021-11-30",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 25,
+     "currency": "USD",
+     "usd_m": 25,
+     "usd_basis": "stated",
+     "lead": "Airbus Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "qctrl-b2"
+     ],
+     "human_checked": false,
+     "months": 40.7
+    },
+    {
+     "date": "2023-01-31",
+     "date_precision": "day",
+     "label": "Series B extension",
+     "amount_m": 27.4,
+     "currency": "USD",
+     "usd_m": 27.4,
+     "usd_basis": "stated",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "qctrl-b2"
+     ],
+     "human_checked": false,
+     "months": 54.7
+    },
+    {
+     "date": "2024-10-08",
+     "date_precision": "day",
+     "label": "Series B final",
+     "amount_m": 59,
+     "currency": "USD",
+     "usd_m": 59,
+     "usd_basis": "stated",
+     "lead": "GP Bullhound",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Brought the whole Series B to US$113m. VentureBeat puts total raised to date at US$133m.",
+     "sources": [
+      "qctrl-b3",
+      "qctrl-b3v"
+     ],
+     "human_checked": false,
+     "months": 75.0
+    },
+    {
+     "date": "2026-11-13",
+     "date_precision": "day",
+     "label": "Series C",
+     "amount_m": 290,
+     "currency": "USD",
+     "usd_m": 290,
+     "usd_basis": "stated",
+     "lead": "Salesforce Ventures",
+     "valuation_m": 1000,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": true,
+     "counts_in_total": true,
+     "note": "Valuation stated only as above US$1 billion.",
+     "sources": [
+      "qctrl-c"
+     ],
+     "human_checked": false,
+     "months": 100.1
+    }
+   ],
+   "events": [],
+   "conflicts": [
+    "The three Series B parts listed here add up to US$111.4m. Q-CTRL and VentureBeat give the whole Series B as US$113m."
+   ],
+   "unknown": [
+    "Seed amount"
+   ],
+   "curve": [
+    [
+     0.0,
+     0
+    ],
+    [
+     14.0,
+     15
+    ],
+    [
+     40.7,
+     40
+    ],
+    [
+     54.7,
+     67.4
+    ],
+    [
+     75.0,
+     126.4
+    ],
+    [
+     100.1,
+     416.4
+    ]
+   ],
+   "stop": null,
+   "end": 101.5,
+   "gaps": {
+    "Seed to A": 14.0,
+    "Series A to B": 26.7,
+    "Series B to C": 59.4
+   },
+   "partial": false,
+   "value": {
+    "m": 1000,
+    "c": "USD",
+    "min": true,
+    "date": "2026-11-13"
+   },
+   "similar": [
+    {
+     "id": "tracksuit",
+     "usd": 18.7,
+     "industry": "Marketing software"
+    },
+    {
+     "id": "neara",
+     "usd": 19.2,
+     "industry": "Energy software"
+    },
+    {
+     "id": "morse-micro",
+     "usd": 19.8,
+     "industry": "Semiconductors"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 15,
+   "total_usd_m": 416.4,
+   "total_is_minimum": true
+  },
+  {
+   "id": "neara",
+   "name": "Neara",
+   "country": "AU",
+   "city": "Sydney",
+   "founded": 2016,
+   "group": "series-c-plus",
+   "industry": "Energy software",
+   "what": "3D models of power networks that help utilities plan for storms and fires.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2021",
+     "date_precision": "year",
+     "label": "Series A",
+     "amount_m": 7.25,
+     "currency": "AUD",
+     "usd_m": 5.18,
+     "usd_basis": "converted",
+     "lead": "Square Peg",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Square Peg is named as a Series A backer, not as lead.",
+     "sources": [
+      "neara-b"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2022-05-24",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 20,
+     "currency": "AUD",
+     "usd_m": 14,
+     "usd_basis": "stated",
+     "lead": "Skip Capital",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "neara-b"
+     ],
+     "human_checked": false,
+     "months": 10.7
+    },
+    {
+     "date": "2023-10-02",
+     "date_precision": "day",
+     "label": "Series B extension",
+     "amount_m": 15.25,
+     "currency": "AUD",
+     "usd_m": 10.22,
+     "usd_basis": "converted",
+     "lead": "Prosus Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "neara-b2"
+     ],
+     "human_checked": false,
+     "months": 27.0
+    },
+    {
+     "date": "2024-10-30",
+     "date_precision": "day",
+     "label": "Series C",
+     "amount_m": 45,
+     "currency": "AUD",
+     "usd_m": 31,
+     "usd_basis": "stated",
+     "lead": "EQT",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "neara-c",
+      "neara-d"
+     ],
+     "human_checked": false,
+     "months": 40.0
+    },
+    {
+     "date": "2026-02-10",
+     "date_precision": "day",
+     "label": "Series D",
+     "amount_m": 90,
+     "currency": "AUD",
+     "usd_m": 63.9,
+     "usd_basis": "converted",
+     "lead": "TCV",
+     "valuation_m": 1100,
+     "valuation_currency": "AUD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "neara-d",
+      "neara-dv"
+     ],
+     "human_checked": false,
+     "months": 55.4
+    }
+   ],
+   "events": [],
+   "conflicts": [
+    "Seedtable lists the Series C as US$45m and the valuation as 11.0B. Both look like errors, and the company’s own figures are used."
+   ],
+   "unknown": [
+    "Money raised before 2021"
+   ],
+   "curve": [
+    [
+     0.0,
+     5.18
+    ],
+    [
+     10.7,
+     19.18
+    ],
+    [
+     27.0,
+     29.4
+    ],
+    [
+     40.0,
+     60.4
+    ],
+    [
+     55.4,
+     124.3
+    ]
+   ],
+   "stop": null,
+   "end": 65.7,
+   "gaps": {
+    "Series A to B": 10.7,
+    "Series B to C": 29.2
+   },
+   "partial": false,
+   "value": {
+    "m": 1100,
+    "c": "AUD",
+    "min": false,
+    "date": "2026-02-10"
+   },
+   "similar": [
+    {
+     "id": "tracksuit",
+     "usd": 18.7,
+     "industry": "Marketing software"
+    },
+    {
+     "id": "morse-micro",
+     "usd": 19.8,
+     "industry": "Semiconductors"
+    },
+    {
+     "id": "q-ctrl",
+     "usd": 15,
+     "industry": "Quantum"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 19.2,
+   "total_usd_m": 124.3,
+   "total_is_minimum": true
+  },
+  {
+   "id": "airwallex",
+   "name": "Airwallex",
+   "country": "AU",
+   "city": "Melbourne",
+   "founded": 2015,
+   "group": "series-c-plus",
+   "industry": "Fintech",
+   "what": "Business accounts, cards and payments across borders.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2016-07",
+     "date_precision": "month",
+     "label": "Seed",
+     "amount_m": 3,
+     "currency": "USD",
+     "usd_m": 3,
+     "usd_basis": "stated",
+     "lead": "Gobi Partners",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "TechCrunch (May 2017) says US$3m was raised the summer before and does not call it a seed. The lead comes from the aggregator only.",
+     "sources": [
+      "awx-m",
+      "awx-a"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2017-05-01",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 13,
+     "currency": "USD",
+     "usd_m": 13,
+     "usd_basis": "stated",
+     "lead": "Tencent",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "awx-a",
+      "awx-m"
+     ],
+     "human_checked": false,
+     "months": 9.5
+    },
+    {
+     "date": "2017-12",
+     "date_precision": "month",
+     "label": "Series A extension",
+     "amount_m": 6,
+     "currency": "USD",
+     "usd_m": 6,
+     "usd_basis": "stated",
+     "lead": "Square Peg",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "The Series B release says Square Peg put in US$6m in December.",
+     "sources": [
+      "awx-b",
+      "awx-m"
+     ],
+     "human_checked": false,
+     "months": 17.0
+    },
+    {
+     "date": "2018-07-03",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 80,
+     "currency": "USD",
+     "usd_m": 80,
+     "usd_basis": "stated",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "The company release names no lead. The aggregator names HSG and Tencent.",
+     "sources": [
+      "awx-b",
+      "awx-m",
+      "awx-w"
+     ],
+     "human_checked": false,
+     "months": 23.6
+    },
+    {
+     "date": "2019-03-26",
+     "date_precision": "day",
+     "label": "Series C",
+     "amount_m": 100,
+     "currency": "USD",
+     "usd_m": 100,
+     "usd_basis": "stated",
+     "lead": "DST Global",
+     "valuation_m": 1000,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": true,
+     "counts_in_total": true,
+     "note": "Valuation stated only as over US$1 billion.",
+     "sources": [
+      "awx-c",
+      "awx-m",
+      "awx-w"
+     ],
+     "human_checked": false,
+     "months": 32.3
+    },
+    {
+     "date": "2020-04-16",
+     "date_precision": "day",
+     "label": "Series D",
+     "amount_m": 160,
+     "currency": "USD",
+     "usd_m": 160,
+     "usd_basis": "stated",
+     "lead": "ANZi Ventures and Salesforce Ventures",
+     "valuation_m": 1800,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "The release names no lead. ANZi Ventures and Salesforce Ventures put in most of the money. The valuation comes from the aggregator only.",
+     "sources": [
+      "awx-d",
+      "awx-m"
+     ],
+     "human_checked": false,
+     "months": 45.0
+    },
+    {
+     "date": "2020-09-29",
+     "date_precision": "day",
+     "label": "Series D extension",
+     "amount_m": 40,
+     "currency": "USD",
+     "usd_m": 40,
+     "usd_basis": "stated",
+     "lead": null,
+     "valuation_m": 1800,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "The release names no lead. The aggregator names Hedosophia and Skip Capital. The valuation comes from the aggregator only.",
+     "sources": [
+      "awx-d2",
+      "awx-m"
+     ],
+     "human_checked": false,
+     "months": 50.5
+    },
+    {
+     "date": "2021-03-24",
+     "date_precision": "day",
+     "label": "Series D extension",
+     "amount_m": 100,
+     "currency": "USD",
+     "usd_m": 100,
+     "usd_basis": "stated",
+     "lead": "Greenoaks",
+     "valuation_m": 2600,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "awx-d3",
+      "awx-m"
+     ],
+     "human_checked": false,
+     "months": 56.3
+    },
+    {
+     "date": "2021-09-20",
+     "date_precision": "day",
+     "label": "Series E",
+     "amount_m": 200,
+     "currency": "USD",
+     "usd_m": 200,
+     "usd_basis": "stated",
+     "lead": "Lone Pine Capital",
+     "valuation_m": 4000,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "awx-e",
+      "awx-m"
+     ],
+     "human_checked": false,
+     "months": 62.2
+    },
+    {
+     "date": "2021-11-18",
+     "date_precision": "day",
+     "label": "Series E extension",
+     "amount_m": 100,
+     "currency": "USD",
+     "usd_m": 100,
+     "usd_basis": "stated",
+     "lead": "Lone Pine Capital",
+     "valuation_m": 5500,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "awx-e1",
+      "awx-m",
+      "awx-w"
+     ],
+     "human_checked": false,
+     "months": 64.1
+    },
+    {
+     "date": "2022-10-11",
+     "date_precision": "day",
+     "label": "Series E extension",
+     "amount_m": 100,
+     "currency": "USD",
+     "usd_m": 100,
+     "usd_basis": "stated",
+     "lead": null,
+     "valuation_m": 5500,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "The release names no lead. The aggregator names HSG and Square Peg.",
+     "sources": [
+      "awx-e2",
+      "awx-m",
+      "awx-w"
+     ],
+     "human_checked": false,
+     "months": 74.9
+    },
+    {
+     "date": "2025-05-21",
+     "date_precision": "day",
+     "label": "Series F",
+     "amount_m": 150,
+     "currency": "USD",
+     "usd_m": 150,
+     "usd_basis": "stated",
+     "lead": null,
+     "valuation_m": 6200,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Announced as US$300m, of which US$150m was existing shareholders selling, which brings the company no money, so US$150m is added here. The release names no lead. The aggregator names Square Peg.",
+     "sources": [
+      "awx-f",
+      "awx-m"
+     ],
+     "human_checked": false,
+     "months": 106.2
+    },
+    {
+     "date": "2025-12-08",
+     "date_precision": "day",
+     "label": "Series G",
+     "amount_m": 330,
+     "currency": "USD",
+     "usd_m": 330,
+     "usd_basis": "stated",
+     "lead": "Addition",
+     "valuation_m": 8000,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "awx-g",
+      "awx-m",
+      "awx-w"
+     ],
+     "human_checked": false,
+     "months": 112.8
+    },
+    {
+     "date": "2026-06-25",
+     "date_precision": "day",
+     "label": "Series H",
+     "amount_m": 320,
+     "currency": "USD",
+     "usd_m": 320,
+     "usd_basis": "stated",
+     "lead": "Addition",
+     "valuation_m": 11000,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "awx-h"
+     ],
+     "human_checked": false,
+     "months": 119.3
+    }
+   ],
+   "events": [
+    {
+     "date": "2022-10-11",
+     "date_precision": "day",
+     "text": "Running totals in the company’s own releases match the rounds listed here: US$102m after the Series B, over US$200m after the Series C, over US$400m after September 2020, US$802m after November 2021 and over US$900m after October 2022.",
+     "sources": [
+      "awx-b",
+      "awx-c",
+      "awx-d2",
+      "awx-e1",
+      "awx-e2"
+     ],
+     "human_checked": false
+    },
+    {
+     "date": "2026-03",
+     "date_precision": "month",
+     "text": "US$1.3 billion in annualised revenue, up 74% in a year. The company’s own figure.",
+     "sources": [
+      "awx-h"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [
+    "Company releases name no lead for the 2018 Series B, the September 2020 and October 2022 extensions, or the Series F. Leads for those rounds are left blank here, and the aggregator’s names are kept in the notes.",
+    "The October 2022 release gives the valuation as US$5.5 billion in its title and US$5.6 billion in its text. US$5.5 billion is kept.",
+    "Valuations for April and September 2020 come from the aggregator only."
+   ],
+   "unknown": [],
+   "curve": [
+    [
+     0.0,
+     3
+    ],
+    [
+     9.5,
+     16
+    ],
+    [
+     17.0,
+     22
+    ],
+    [
+     23.6,
+     102
+    ],
+    [
+     32.3,
+     202
+    ],
+    [
+     45.0,
+     362
+    ],
+    [
+     50.5,
+     402
+    ],
+    [
+     56.3,
+     502
+    ],
+    [
+     62.2,
+     702
+    ],
+    [
+     64.1,
+     802
+    ],
+    [
+     74.9,
+     902
+    ],
+    [
+     106.2,
+     1052
+    ],
+    [
+     112.8,
+     1382
+    ],
+    [
+     119.3,
+     1702
+    ]
+   ],
+   "stop": null,
+   "end": 125.3,
+   "gaps": {
+    "Seed to A": 9.5,
+    "Series A to B": 14.1,
+    "Series B to C": 8.7
+   },
+   "partial": false,
+   "value": {
+    "m": 11000,
+    "c": "USD",
+    "min": false,
+    "date": "2026-06-25"
+   },
+   "similar": [
+    {
+     "id": "harrison-ai",
+     "usd": 112.3,
+     "industry": "Health tech"
+    },
+    {
+     "id": "futureverse",
+     "usd": 54,
+     "industry": "Gaming and Web3"
+    },
+    {
+     "id": "crimson",
+     "usd": 36.1,
+     "industry": "Education"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 102,
+   "total_usd_m": 1702,
+   "total_is_minimum": false
+  },
+  {
+   "id": "harrison-ai",
+   "name": "Harrison.ai",
+   "country": "AU",
+   "city": "Sydney",
+   "founded": 2018,
+   "group": "series-c-plus",
+   "industry": "Health tech",
+   "what": "AI that helps radiologists read scans.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2019-12-09",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 29,
+     "currency": "AUD",
+     "usd_m": 20.01,
+     "usd_basis": "converted",
+     "lead": "Blackbird",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "The article calls it a debut raise and gives no series label.",
+     "sources": [
+      "har-1"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2021-11-30",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 129,
+     "currency": "AUD",
+     "usd_m": 92.3,
+     "usd_basis": "stated",
+     "lead": "Horizons Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "har-b"
+     ],
+     "human_checked": false,
+     "months": 23.7
+    },
+    {
+     "date": "2025-02-11",
+     "date_precision": "day",
+     "label": "Series C",
+     "amount_m": 179,
+     "currency": "AUD",
+     "usd_m": 112,
+     "usd_basis": "stated",
+     "lead": "Aware Super, ECP and Horizons Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "har-c"
+     ],
+     "human_checked": false,
+     "months": 62.1
+    }
+   ],
+   "events": [],
+   "conflicts": [],
+   "unknown": [
+    "Valuations"
+   ],
+   "curve": [
+    [
+     0.0,
+     20.01
+    ],
+    [
+     23.7,
+     112.31
+    ],
+    [
+     62.1,
+     224.31
+    ]
+   ],
+   "stop": null,
+   "end": 84.5,
+   "gaps": {
+    "Series A to B": 23.7,
+    "Series B to C": 38.4
+   },
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "airwallex",
+     "usd": 102,
+     "industry": "Fintech"
+    },
+    {
+     "id": "futureverse",
+     "usd": 54,
+     "industry": "Gaming and Web3"
+    },
+    {
+     "id": "crimson",
+     "usd": 36.1,
+     "industry": "Education"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 112.3,
+   "total_usd_m": 224.31,
+   "total_is_minimum": false
+  },
+  {
+   "id": "morse-micro",
+   "name": "Morse Micro",
+   "country": "AU",
+   "city": "Sydney",
+   "founded": 2016,
+   "group": "series-c-plus",
+   "industry": "Semiconductors",
+   "what": "Long-range, low-power Wi-Fi chips for connected devices.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2017",
+     "date_precision": "year",
+     "label": "Seed",
+     "amount_m": 4.5,
+     "currency": "AUD",
+     "usd_m": 3.38,
+     "usd_basis": "converted",
+     "lead": "Main Sequence",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "The CEFC says Main Sequence co-led it.",
+     "sources": [
+      "morse-b2",
+      "morse-a"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2019-05-28",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 23.8,
+     "currency": "AUD",
+     "usd_m": 16.42,
+     "usd_basis": "converted",
+     "lead": "Main Sequence and Ray Stata",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "morse-a",
+      "morse-b2"
+     ],
+     "human_checked": false,
+     "months": 22.9
+    },
+    {
+     "date": "2020-11",
+     "date_precision": "month",
+     "label": "Series A top-up",
+     "amount_m": 18,
+     "currency": "AUD",
+     "usd_m": 12.6,
+     "usd_basis": "converted",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "morse-b2"
+     ],
+     "human_checked": false,
+     "months": 40.5
+    },
+    {
+     "date": "2022-09-06",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 140,
+     "currency": "AUD",
+     "usd_m": 98.0,
+     "usd_basis": "converted",
+     "lead": "MegaChips",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "morse-b",
+      "morse-b2",
+      "morse-w"
+     ],
+     "human_checked": false,
+     "months": 62.2
+    },
+    {
+     "date": "2022-11",
+     "date_precision": "month",
+     "label": "Series B top-up",
+     "amount_m": 30,
+     "currency": "AUD",
+     "usd_m": 21.0,
+     "usd_basis": "converted",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "morse-b2"
+     ],
+     "human_checked": false,
+     "months": 64.5
+    },
+    {
+     "date": "2025-09-23",
+     "date_precision": "day",
+     "label": "Series C",
+     "amount_m": 88,
+     "currency": "AUD",
+     "usd_m": 55.09,
+     "usd_basis": "converted",
+     "lead": "MegaChips",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "morse-c"
+     ],
+     "human_checked": false,
+     "months": 98.8
+    }
+   ],
+   "events": [],
+   "conflicts": [],
+   "unknown": [
+    "Valuations"
+   ],
+   "curve": [
+    [
+     0.0,
+     3.38
+    ],
+    [
+     22.9,
+     19.8
+    ],
+    [
+     40.5,
+     32.4
+    ],
+    [
+     62.2,
+     130.4
+    ],
+    [
+     64.5,
+     151.4
+    ],
+    [
+     98.8,
+     206.49
+    ]
+   ],
+   "stop": null,
+   "end": 113.7,
+   "gaps": {
+    "Seed to A": 22.9,
+    "Series A to B": 39.3,
+    "Series B to C": 36.6
+   },
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "neara",
+     "usd": 19.2,
+     "industry": "Energy software"
+    },
+    {
+     "id": "tracksuit",
+     "usd": 18.7,
+     "industry": "Marketing software"
+    },
+    {
+     "id": "q-ctrl",
+     "usd": 15,
+     "industry": "Quantum"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 19.8,
+   "total_usd_m": 206.49,
+   "total_is_minimum": false
+  },
+  {
+   "id": "advanced-navigation",
+   "name": "Advanced Navigation",
+   "country": "AU",
+   "city": "Sydney",
+   "founded": null,
+   "group": "series-c-plus",
+   "industry": "Aerospace and defence",
+   "what": "Navigation systems that work without GPS.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2019-11-26",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 20,
+     "currency": "AUD",
+     "usd_m": 13.8,
+     "usd_basis": "converted",
+     "lead": "Main Sequence (CSIRO Innovation Fund)",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Currency not printed in the release, so Australian dollars are assumed. Brick & Mortar Ventures and In-Q-Tel also took part.",
+     "sources": [
+      "adv-a"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2022-11-16",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 68,
+     "currency": "USD",
+     "usd_m": 68,
+     "usd_basis": "stated",
+     "lead": "KKR",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "The release says total funding passed US$85m with this round.",
+     "sources": [
+      "adv-b"
+     ],
+     "human_checked": false,
+     "months": 35.7
+    },
+    {
+     "date": "2026-03-18",
+     "date_precision": "day",
+     "label": "Series C",
+     "amount_m": 158,
+     "currency": "AUD",
+     "usd_m": 103,
+     "usd_basis": "stated",
+     "lead": "Airtree",
+     "valuation_m": 1000,
+     "valuation_currency": "AUD",
+     "valuation_is_minimum": true,
+     "counts_in_total": true,
+     "note": "US$103m comes from a Dealroom headline.",
+     "sources": [
+      "adv-c",
+      "adv-f"
+     ],
+     "human_checked": false,
+     "months": 75.7
+    }
+   ],
+   "events": [
+    {
+     "date": "",
+     "date_precision": "unknown",
+     "text": "Early investment from Our Innovation Fund, before the Series A. Amount and date not found.",
+     "sources": [
+      "adv-a"
+     ],
+     "human_checked": false
+    },
+    {
+     "date": "2025-06",
+     "date_precision": "month",
+     "text": "Revenue of A$57.7m for the year to June 2025, up from A$33.3m.",
+     "sources": [
+      "adv-f"
+     ],
+     "human_checked": false
+    },
+    {
+     "date": "2026",
+     "date_precision": "year",
+     "text": "Valued above A$1 billion after the Series C.",
+     "sources": [
+      "adv-f",
+      "adv-u"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [],
+   "unknown": [
+    "Amount and date of the early Our Innovation Fund investment",
+    "Exact valuation",
+    "Founding year"
+   ],
+   "curve": [
+    [
+     0.0,
+     13.8
+    ],
+    [
+     35.7,
+     81.8
+    ],
+    [
+     75.7,
+     184.8
+    ]
+   ],
+   "stop": null,
+   "end": 84.9,
+   "gaps": {
+    "Series A to B": 35.7,
+    "Series B to C": 40.0
+   },
+   "partial": true,
+   "value": {
+    "m": 1000,
+    "c": "AUD",
+    "min": true,
+    "date": "2026-03-18"
+   },
+   "similar": [],
+   "similar_months": 24,
+   "total_usd_m": 184.8,
+   "total_is_minimum": true
+  },
+  {
+   "id": "partly",
+   "name": "Partly",
+   "country": "NZ",
+   "city": "Christchurch",
+   "founded": 2020,
+   "group": "growing",
+   "industry": "Automotive data",
+   "what": "A database that matches car parts to vehicles.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2020-10-08",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 1.7,
+     "currency": "NZD",
+     "usd_m": 1.12,
+     "usd_basis": "converted",
+     "lead": "Blackbird",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "partly-s"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2021-10-12",
+     "date_precision": "day",
+     "label": "Pre-Series A",
+     "amount_m": 3.7,
+     "currency": "NZD",
+     "usd_m": 2.59,
+     "usd_basis": "converted",
+     "lead": "Blackbird",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "partly-p"
+     ],
+     "human_checked": false,
+     "months": 12.1
+    },
+    {
+     "date": "2022-12-13",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 37,
+     "currency": "NZD",
+     "usd_m": 21,
+     "usd_basis": "stated",
+     "lead": "Octopus Ventures",
+     "valuation_m": 180,
+     "valuation_currency": "NZD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "partly-a",
+      "partly-tc"
+     ],
+     "human_checked": false,
+     "months": 26.2
+    },
+    {
+     "date": "2026-06-23",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 50,
+     "currency": "USD",
+     "usd_m": 50,
+     "usd_basis": "stated",
+     "lead": "DST Global",
+     "valuation_m": 500,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "partly-b",
+      "captable"
+     ],
+     "human_checked": false,
+     "months": 68.5
+    }
+   ],
+   "events": [],
+   "conflicts": [
+    "Newswire NZ prints the Series A as US$37m. NZ Herald (NZ$37m) and TechCrunch (US$21m) agree with each other, so they are used.",
+    "Newswire’s total of US$92.4m is higher than these rounds add up to."
+   ],
+   "unknown": [],
+   "curve": [
+    [
+     0.0,
+     1.12
+    ],
+    [
+     12.1,
+     3.71
+    ],
+    [
+     26.2,
+     24.71
+    ],
+    [
+     68.5,
+     74.71
+    ]
+   ],
+   "stop": null,
+   "end": 74.5,
+   "gaps": {
+    "Seed to A": 26.2,
+    "Series A to B": 42.3
+   },
+   "partial": false,
+   "value": {
+    "m": 500,
+    "c": "USD",
+    "min": false,
+    "date": "2026-06-23"
+   },
+   "similar": [
+    {
+     "id": "heidi",
+     "usd": 3.6,
+     "industry": "Health tech"
+    },
+    {
+     "id": "supie",
+     "usd": 4.2,
+     "industry": "Consumer retail"
+    },
+    {
+     "id": "halter",
+     "usd": 5.5,
+     "industry": "Agritech"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 3.7,
+   "total_usd_m": 74.71,
+   "total_is_minimum": false
+  },
+  {
+   "id": "tracksuit",
+   "name": "Tracksuit",
+   "country": "NZ",
+   "city": "Auckland",
+   "founded": 2021,
+   "group": "growing",
+   "industry": "Marketing software",
+   "what": "Always-on brand tracking for consumer companies.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2023-02-21",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 6.8,
+     "currency": "AUD",
+     "usd_m": 4.56,
+     "usd_basis": "converted",
+     "lead": "Blackbird",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "track-s",
+      "track-b"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2024-02-28",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 20.5,
+     "currency": "AUD",
+     "usd_m": 14.12,
+     "usd_basis": "converted",
+     "lead": "Altos Ventures and Footwork",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "track-a",
+      "track-b"
+     ],
+     "human_checked": false,
+     "months": 12.2
+    },
+    {
+     "date": "2025-06-11",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 25,
+     "currency": "USD",
+     "usd_m": 25,
+     "usd_basis": "stated",
+     "lead": "VMG Partners",
+     "valuation_m": 400,
+     "valuation_currency": "AUD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Valuation printed as $400 million by an Australian publisher, so Australian dollars are assumed.",
+     "sources": [
+      "track-b",
+      "track-b2"
+     ],
+     "human_checked": false,
+     "months": 27.6
+    }
+   ],
+   "events": [],
+   "conflicts": [],
+   "unknown": [
+    "Money raised before the 2023 seed"
+   ],
+   "curve": [
+    [
+     0.0,
+     4.56
+    ],
+    [
+     12.2,
+     18.68
+    ],
+    [
+     27.6,
+     43.68
+    ]
+   ],
+   "stop": null,
+   "end": 46.0,
+   "gaps": {
+    "Seed to A": 12.2,
+    "Series A to B": 15.4
+   },
+   "partial": false,
+   "value": {
+    "m": 400,
+    "c": "AUD",
+    "min": false,
+    "date": "2025-06-11"
+   },
+   "similar": [
+    {
+     "id": "neara",
+     "usd": 19.2,
+     "industry": "Energy software"
+    },
+    {
+     "id": "morse-micro",
+     "usd": 19.8,
+     "industry": "Semiconductors"
+    },
+    {
+     "id": "q-ctrl",
+     "usd": 15,
+     "industry": "Quantum"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 18.7,
+   "total_usd_m": 43.68,
+   "total_is_minimum": true
+  },
+  {
+   "id": "dawn-aerospace",
+   "name": "Dawn Aerospace",
+   "country": "NZ",
+   "city": "Christchurch",
+   "founded": 2017,
+   "group": "growing",
+   "industry": "Space",
+   "what": "Satellite thrusters and a reusable spaceplane.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2018",
+     "date_precision": "year",
+     "label": "Seed",
+     "amount_m": 3.5,
+     "currency": "NZD",
+     "usd_m": 2.42,
+     "usd_basis": "converted",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Currency printed only as $.",
+     "sources": [
+      "dawn-w"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2021",
+     "date_precision": "year",
+     "label": "Undisclosed round",
+     "amount_m": null,
+     "currency": null,
+     "usd_m": null,
+     "usd_basis": null,
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Movac took part. The amount was not disclosed.",
+     "sources": [
+      "dawn-w"
+     ],
+     "human_checked": false,
+     "months": 36.0
+    },
+    {
+     "date": "2022-12-07",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 20,
+     "currency": "NZD",
+     "usd_m": 12.7,
+     "usd_basis": "stated",
+     "lead": "Icehouse Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "dawn-a"
+     ],
+     "human_checked": false,
+     "months": 53.2
+    },
+    {
+     "date": "2026-06-16",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 25,
+     "currency": "USD",
+     "usd_m": 25,
+     "usd_basis": "stated",
+     "lead": "Balerion Space Ventures",
+     "valuation_m": 195,
+     "valuation_currency": "USD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "dawn-b"
+     ],
+     "human_checked": false,
+     "months": 95.5
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-06-16",
+     "date_precision": "day",
+     "text": "Cash-flow positive, with revenue well over US$15m. The company’s own figures.",
+     "sources": [
+      "dawn-b"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [
+    "Some headlines print the Series A as US$20m. The company says NZ$20m, or US$12.7m."
+   ],
+   "unknown": [
+    "Amount of the 2021 round"
+   ],
+   "curve": [
+    [
+     0.0,
+     2.42
+    ],
+    [
+     36.0,
+     2.42
+    ],
+    [
+     53.2,
+     15.12
+    ],
+    [
+     95.5,
+     40.12
+    ]
+   ],
+   "stop": null,
+   "end": 101.7,
+   "gaps": {
+    "Seed to A": 53.2,
+    "Series A to B": 42.3
+   },
+   "partial": false,
+   "value": {
+    "m": 195,
+    "c": "USD",
+    "min": false,
+    "date": "2026-06-16"
+   },
+   "similar": [
+    {
+     "id": "upstream",
+     "usd": 1.7,
+     "industry": "Health tech"
+    },
+    {
+     "id": "heidi",
+     "usd": 3.6,
+     "industry": "Health tech"
+    },
+    {
+     "id": "partly",
+     "usd": 3.7,
+     "industry": "Automotive data"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 2.4,
+   "total_usd_m": 40.12,
+   "total_is_minimum": true
+  },
+  {
+   "id": "ivo",
+   "name": "Ivo",
+   "country": "NZ",
+   "city": "Founded in NZ, San Francisco since 2023",
+   "founded": 2021,
+   "group": "growing",
+   "industry": "Legal tech",
+   "what": "AI that reviews contracts for in-house lawyers.",
+   "status": "Active, moved to the US",
+   "rounds": [
+    {
+     "date": "2024-04",
+     "date_precision": "month",
+     "label": "Seed",
+     "amount_m": 4.8,
+     "currency": "USD",
+     "usd_m": 4.8,
+     "usd_basis": "stated",
+     "lead": "Fika Ventures and Uncork Capital",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "ivo"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2025-02",
+     "date_precision": "month",
+     "label": "Series A",
+     "amount_m": 16,
+     "currency": "USD",
+     "usd_m": 16,
+     "usd_basis": "stated",
+     "lead": "Costanoa Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "ivo"
+     ],
+     "human_checked": false,
+     "months": 10.1
+    },
+    {
+     "date": "2026-01-20",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 55,
+     "currency": "USD",
+     "usd_m": 55,
+     "usd_basis": "stated",
+     "lead": "Blackbird",
+     "valuation_m": 530,
+     "valuation_currency": "AUD",
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Valuation printed as $530 million by an Australian publisher, so Australian dollars are assumed.",
+     "sources": [
+      "ivo",
+      "captable"
+     ],
+     "human_checked": false,
+     "months": 21.2
+    }
+   ],
+   "events": [],
+   "conflicts": [
+    "Startup Daily gives the Series A as A$24m in one article and $25.5m in another headline."
+   ],
+   "unknown": [
+    "Money raised before 2024"
+   ],
+   "curve": [
+    [
+     0.0,
+     4.8
+    ],
+    [
+     10.1,
+     20.8
+    ],
+    [
+     21.2,
+     75.8
+    ]
+   ],
+   "stop": null,
+   "end": 32.3,
+   "gaps": {
+    "Seed to A": 10.1,
+    "Series A to B": 11.1
+   },
+   "partial": false,
+   "value": {
+    "m": 530,
+    "c": "AUD",
+    "min": false,
+    "date": "2026-01-20"
+   },
+   "similar": [
+    {
+     "id": "airwallex",
+     "usd": 102,
+     "industry": "Fintech"
+    },
+    {
+     "id": "futureverse",
+     "usd": 54,
+     "industry": "Gaming and Web3"
+    },
+    {
+     "id": "harrison-ai",
+     "usd": 112.3,
+     "industry": "Health tech"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 75.8,
+   "total_usd_m": 75.8,
+   "total_is_minimum": true
+  },
+  {
+   "id": "first-aml",
+   "name": "First AML",
+   "country": "NZ",
+   "city": "Auckland",
+   "founded": 2017,
+   "group": "growing",
+   "industry": "Regtech",
+   "what": "Anti-money-laundering checks for law and accounting firms.",
+   "status": "Active when last checked",
+   "rounds": [
+    {
+     "date": "2019-03",
+     "date_precision": "month",
+     "label": "Seed",
+     "amount_m": null,
+     "currency": null,
+     "usd_m": null,
+     "usd_basis": null,
+     "lead": "Icehouse Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Seed money through the Flux accelerator.",
+     "sources": [
+      "faml-1"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2019-10-07",
+     "date_precision": "day",
+     "label": "Angel round",
+     "amount_m": 2.5,
+     "currency": "NZD",
+     "usd_m": 1.59,
+     "usd_basis": "converted",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "faml-1"
+     ],
+     "human_checked": false,
+     "months": 6.8
+    },
+    {
+     "date": "2020-09-16",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 5.4,
+     "currency": "USD",
+     "usd_m": 5.4,
+     "usd_basis": "stated",
+     "lead": "Bedrock Capital",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "faml-a"
+     ],
+     "human_checked": false,
+     "months": 18.1
+    },
+    {
+     "date": "2021-11-02",
+     "date_precision": "day",
+     "label": "Series B",
+     "amount_m": 30,
+     "currency": "NZD",
+     "usd_m": 21,
+     "usd_basis": "stated",
+     "lead": "Blackbird",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "faml-b",
+      "faml-a",
+      "faml-b2"
+     ],
+     "human_checked": false,
+     "months": 31.6
+    }
+   ],
+   "events": [],
+   "conflicts": [
+    "A TechStartups headline names Bedrock Capital as the Series B lead. The company’s own page names Blackbird as lead and Bedrock as an existing investor, so Blackbird is used."
+   ],
+   "unknown": [
+    "Anything after 2021"
+   ],
+   "curve": [
+    [
+     0.0,
+     0
+    ],
+    [
+     6.8,
+     1.59
+    ],
+    [
+     18.1,
+     6.99
+    ],
+    [
+     31.6,
+     27.99
+    ]
+   ],
+   "stop": null,
+   "end": 93.3,
+   "gaps": {
+    "Seed to A": 18.1,
+    "Series A to B": 13.5
+   },
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "halter",
+     "usd": 5.5,
+     "industry": "Agritech"
+    },
+    {
+     "id": "supie",
+     "usd": 4.2,
+     "industry": "Consumer retail"
+    },
+    {
+     "id": "partly",
+     "usd": 3.7,
+     "industry": "Automotive data"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 7.0,
+   "total_usd_m": 27.99,
+   "total_is_minimum": true
+  },
+  {
+   "id": "contented",
+   "name": "Contented",
+   "country": "NZ",
+   "city": "Christchurch",
+   "founded": null,
+   "group": "seeded-2024-26",
+   "industry": "Workplace AI",
+   "what": "Turns meetings and recordings into finished documents with AI.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2026-02-11",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 4.1,
+     "currency": "NZD",
+     "usd_m": 2.28,
+     "usd_basis": "converted",
+     "lead": "Altered Capital",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "cont-1",
+      "cont-2",
+      "cont-3",
+      "captable"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-02",
+     "date_precision": "month",
+     "text": "More than 200 customers and NZ$1.4m in yearly recurring revenue before outside money. The company’s own figures.",
+     "sources": [
+      "cont-1",
+      "cont-2"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [
+    "IT Brief ran the story twice on 12 February 2026, once in Australian dollars and once in NZ dollars. Cap Table NZ and IT Brief’s NZ-dollar version agree on NZ dollars, so they are used."
+   ],
+   "unknown": [
+    "Founding year"
+   ],
+   "curve": [
+    [
+     0.0,
+     2.28
+    ]
+   ],
+   "stop": null,
+   "end": 10.3,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "dawn-aerospace",
+     "usd": 2.4,
+     "industry": "Space"
+    },
+    {
+     "id": "first-aml",
+     "usd": 1.6,
+     "industry": "Regtech"
+    },
+    {
+     "id": "morse-micro",
+     "usd": 3.4,
+     "industry": "Semiconductors"
+    }
+   ],
+   "similar_months": 10,
+   "similar_own": 2.3,
+   "total_usd_m": 2.28,
+   "total_is_minimum": false
+  },
+  {
+   "id": "sterling",
+   "name": "Sterling",
+   "country": "NZ",
+   "city": "Wellington",
+   "founded": null,
+   "group": "seeded-2024-26",
+   "industry": "Fintech",
+   "what": "Automates invoices, reconciliations and month-end for finance teams.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2026-08-13",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 3.8,
+     "currency": "NZD",
+     "usd_m": 2.11,
+     "usd_basis": "converted",
+     "lead": "Blackbird",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "ster-1",
+      "ster-2",
+      "captable"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [],
+   "conflicts": [],
+   "unknown": [
+    "Founding year",
+    "Revenue"
+   ],
+   "curve": [
+    [
+     0.0,
+     2.11
+    ]
+   ],
+   "stop": null,
+   "end": 4.3,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "dawn-aerospace",
+     "usd": 2.4,
+     "industry": "Space"
+    },
+    {
+     "id": "supie",
+     "usd": 1.8,
+     "industry": "Consumer retail"
+    },
+    {
+     "id": "airwallex",
+     "usd": 3,
+     "industry": "Fintech"
+    }
+   ],
+   "similar_months": 4,
+   "similar_own": 2.1,
+   "total_usd_m": 2.11,
+   "total_is_minimum": false
+  },
+  {
+   "id": "exaba",
+   "name": "Exaba",
+   "country": "NZ",
+   "city": "New Zealand",
+   "founded": 2024,
+   "group": "seeded-2024-26",
+   "industry": "Data storage",
+   "what": "Data storage software that local cloud providers can host themselves.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2026-06-07",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 12,
+     "currency": "NZD",
+     "usd_m": 6.66,
+     "usd_basis": "converted",
+     "lead": "Guy Haddleton",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Reported as nearly $12 million. The lead comes from Cap Table NZ.",
+     "sources": [
+      "captable",
+      "exa-1"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [],
+   "conflicts": [],
+   "unknown": [
+    "Revenue"
+   ],
+   "curve": [
+    [
+     0.0,
+     6.66
+    ]
+   ],
+   "stop": null,
+   "end": 6.5,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "neara",
+     "usd": 5.2,
+     "industry": "Energy software"
+    },
+    {
+     "id": "ivo",
+     "usd": 4.8,
+     "industry": "Legal tech"
+    },
+    {
+     "id": "tracksuit",
+     "usd": 4.6,
+     "industry": "Marketing software"
+    }
+   ],
+   "similar_months": 6,
+   "similar_own": 6.7,
+   "total_usd_m": 6.66,
+   "total_is_minimum": false
+  },
+  {
+   "id": "seascape",
+   "name": "Seascape Intelligence",
+   "country": "NZ",
+   "city": "Auckland",
+   "founded": null,
+   "group": "seeded-2024-26",
+   "industry": "Space",
+   "what": "A foldable reflector that lets satellites find boats in distress.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2026-11-30",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 3.5,
+     "currency": "NZD",
+     "usd_m": 1.94,
+     "usd_basis": "converted",
+     "lead": "Andrew Steel",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "sea-1",
+      "captable"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [],
+   "conflicts": [],
+   "unknown": [
+    "Founding year",
+    "Revenue"
+   ],
+   "curve": [
+    [
+     0.0,
+     1.94
+    ]
+   ],
+   "stop": null,
+   "end": 0.8,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "supie",
+     "usd": 1.8,
+     "industry": "Consumer retail"
+    },
+    {
+     "id": "aether",
+     "usd": 2.3,
+     "industry": "Workplace AI"
+    },
+    {
+     "id": "dawn-aerospace",
+     "usd": 2.4,
+     "industry": "Space"
+    }
+   ],
+   "similar_months": 1,
+   "similar_own": 1.9,
+   "total_usd_m": 1.94,
+   "total_is_minimum": false
+  },
+  {
+   "id": "count",
+   "name": "COUNT",
+   "country": "NZ",
+   "city": "Wellington and Seattle",
+   "founded": 2025,
+   "group": "seeded-2024-26",
+   "industry": "Fintech",
+   "what": "Accounting software built around AI.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2026-11-16",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 6.5,
+     "currency": "USD",
+     "usd_m": 6.5,
+     "usd_basis": "stated",
+     "lead": "KBF",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "count-1",
+      "captable"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [],
+   "conflicts": [],
+   "unknown": [
+    "Revenue"
+   ],
+   "curve": [
+    [
+     0.0,
+     6.5
+    ]
+   ],
+   "stop": null,
+   "end": 1.2,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "neara",
+     "usd": 5.2,
+     "industry": "Energy software"
+    },
+    {
+     "id": "ivo",
+     "usd": 4.8,
+     "industry": "Legal tech"
+    },
+    {
+     "id": "tracksuit",
+     "usd": 4.6,
+     "industry": "Marketing software"
+    }
+   ],
+   "similar_months": 1,
+   "similar_own": 6.5,
+   "total_usd_m": 6.5,
+   "total_is_minimum": false
+  },
+  {
+   "id": "marloo",
+   "name": "Marloo",
+   "country": "NZ",
+   "city": "Auckland",
+   "founded": 2024,
+   "group": "seeded-2024-26",
+   "industry": "Fintech",
+   "what": "An AI assistant for financial advisers.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2025-09-09",
+     "date_precision": "day",
+     "label": "Pre-seed",
+     "amount_m": 4.2,
+     "currency": "AUD",
+     "usd_m": 2.7,
+     "usd_basis": "stated",
+     "lead": "Blackbird",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Blackbird calls this US$2.7m round a seed.",
+     "sources": [
+      "marl-0",
+      "marl-b"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2026-04-28",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 10,
+     "currency": "USD",
+     "usd_m": 10,
+     "usd_basis": "stated",
+     "lead": "Blackbird",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "marl-1",
+      "captable"
+     ],
+     "human_checked": false,
+     "months": 7.6
+    }
+   ],
+   "events": [],
+   "conflicts": [
+    "The 2025 round is a pre-seed in Startup Daily and a seed in Blackbird’s own blog."
+   ],
+   "unknown": [
+    "Revenue"
+   ],
+   "curve": [
+    [
+     0.0,
+     2.7
+    ],
+    [
+     7.6,
+     12.7
+    ]
+   ],
+   "stop": null,
+   "end": 15.4,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "q-ctrl",
+     "usd": 15,
+     "industry": "Quantum"
+    },
+    {
+     "id": "airwallex",
+     "usd": 16,
+     "industry": "Fintech"
+    },
+    {
+     "id": "tracksuit",
+     "usd": 18.7,
+     "industry": "Marketing software"
+    }
+   ],
+   "similar_months": 15,
+   "similar_own": 12.7,
+   "total_usd_m": 12.7,
+   "total_is_minimum": false
+  },
+  {
+   "id": "nextwork",
+   "name": "NextWork",
+   "country": "NZ",
+   "city": "Founded in NZ, moving to Austin",
+   "founded": null,
+   "group": "seeded-2024-26",
+   "industry": "Education",
+   "what": "Teaches practical AI skills through real projects.",
+   "status": "Active, moving to the US",
+   "rounds": [
+    {
+     "date": "2024-04-22",
+     "date_precision": "day",
+     "label": "Pre-seed",
+     "amount_m": 2.3,
+     "currency": "NZD",
+     "usd_m": 1.39,
+     "usd_basis": "converted",
+     "lead": "GD1",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Currency printed only as $, so NZ dollars are assumed.",
+     "sources": [
+      "next-0"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2026-03-04",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 4.45,
+     "currency": "USD",
+     "usd_m": 4.45,
+     "usd_basis": "stated",
+     "lead": "Shakti VC",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "next-1",
+      "captable"
+     ],
+     "human_checked": false,
+     "months": 22.4
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-03-04",
+     "date_precision": "day",
+     "text": "More than 190,000 learners since launch in 2024. The company’s own figure.",
+     "sources": [
+      "next-1"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [],
+   "unknown": [
+    "Founding year",
+    "Revenue"
+   ],
+   "curve": [
+    [
+     0.0,
+     1.39
+    ],
+    [
+     22.4,
+     5.84
+    ]
+   ],
+   "stop": null,
+   "end": 32.0,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "halter",
+     "usd": 5.5,
+     "industry": "Agritech"
+    },
+    {
+     "id": "first-aml",
+     "usd": 7.0,
+     "industry": "Regtech"
+    },
+    {
+     "id": "supie",
+     "usd": 4.2,
+     "industry": "Consumer retail"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 5.8,
+   "total_usd_m": 5.84,
+   "total_is_minimum": false
+  },
+  {
+   "id": "drumbeat",
+   "name": "Drumbeat",
+   "country": "NZ",
+   "city": "New Zealand",
+   "founded": null,
+   "group": "seeded-2024-26",
+   "industry": "Marketing software",
+   "what": "Helps founders plan and write their company’s communications.",
+   "status": "Active",
+   "rounds": [
+    {
+     "date": "2026-08-31",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 2,
+     "currency": "NZD",
+     "usd_m": 1.11,
+     "usd_basis": "converted",
+     "lead": "Icehouse Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "drum-1",
+      "captable"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [],
+   "conflicts": [],
+   "unknown": [
+    "Founding year",
+    "Revenue"
+   ],
+   "curve": [
+    [
+     0.0,
+     1.11
+    ]
+   ],
+   "stop": null,
+   "end": 3.7,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "partly",
+     "usd": 1.1,
+     "industry": "Automotive data"
+    },
+    {
+     "id": "crimson",
+     "usd": 1.1,
+     "industry": "Education"
+    },
+    {
+     "id": "ideally",
+     "usd": 1.2,
+     "industry": "Marketing software"
+    }
+   ],
+   "similar_months": 4,
+   "similar_own": 1.1,
+   "total_usd_m": 1.11,
+   "total_is_minimum": false
+  },
+  {
+   "id": "aether",
+   "name": "Aether",
+   "country": "NZ",
+   "city": "New Zealand",
+   "founded": null,
+   "group": "seeded-2024-26",
+   "industry": "Workplace AI",
+   "what": "Makes presentations with AI.",
+   "status": "Active when last checked",
+   "rounds": [
+    {
+     "date": "2025-08-22",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 3.8,
+     "currency": "NZD",
+     "usd_m": 2.26,
+     "usd_basis": "converted",
+     "lead": "Icehouse Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "aeth-1"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [],
+   "conflicts": [],
+   "unknown": [
+    "Founding year",
+    "Revenue"
+   ],
+   "curve": [
+    [
+     0.0,
+     2.26
+    ]
+   ],
+   "stop": null,
+   "end": 16.0,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "dawn-aerospace",
+     "usd": 2.4,
+     "industry": "Space"
+    },
+    {
+     "id": "first-aml",
+     "usd": 1.6,
+     "industry": "Regtech"
+    },
+    {
+     "id": "morse-micro",
+     "usd": 3.4,
+     "industry": "Semiconductors"
+    }
+   ],
+   "similar_months": 16,
+   "similar_own": 2.3,
+   "total_usd_m": 2.26,
+   "total_is_minimum": false
+  },
+  {
+   "id": "ideally",
+   "name": "Ideally",
+   "country": "NZ",
+   "city": "New Zealand",
+   "founded": null,
+   "group": "seeded-2024-26",
+   "industry": "Marketing software",
+   "what": "Tests new product ideas with consumers quickly.",
+   "status": "Active when last checked",
+   "rounds": [
+    {
+     "date": "2024-01-08",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 2,
+     "currency": "NZD",
+     "usd_m": 1.21,
+     "usd_basis": "converted",
+     "lead": "Icehouse Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Currency printed only as $, so NZ dollars are assumed.",
+     "sources": [
+      "idea-1"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [],
+   "conflicts": [],
+   "unknown": [
+    "Founding year",
+    "What has happened since January 2024"
+   ],
+   "curve": [
+    [
+     0.0,
+     1.21
+    ]
+   ],
+   "stop": null,
+   "end": 35.5,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "winely",
+     "usd": 1.3,
+     "industry": "Agritech"
+    },
+    {
+     "id": "sunfed",
+     "usd": 0.9,
+     "industry": "Food tech"
+    },
+    {
+     "id": "upstream",
+     "usd": 1.7,
+     "industry": "Health tech"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 1.2,
+   "total_usd_m": 1.21,
+   "total_is_minimum": false
+  },
+  {
+   "id": "supie",
+   "name": "Supie",
+   "country": "NZ",
+   "city": "Auckland",
+   "founded": 2021,
+   "group": "stopped",
+   "industry": "Consumer retail",
+   "what": "An online supermarket.",
+   "status": "Liquidated",
+   "rounds": [
+    {
+     "date": "2021-11-09",
+     "date_precision": "day",
+     "label": "Seed",
+     "amount_m": 2.5,
+     "currency": "NZD",
+     "usd_m": 1.75,
+     "usd_basis": "converted",
+     "lead": "Icehouse Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "sup-1"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2022-08-16",
+     "date_precision": "day",
+     "label": "Crowd round",
+     "amount_m": 3.9,
+     "currency": "NZD",
+     "usd_m": 2.48,
+     "usd_basis": "converted",
+     "lead": "Public investors through Snowball Effect",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "sup-2"
+     ],
+     "human_checked": false,
+     "months": 9.2
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-10-30",
+     "date_precision": "day",
+     "text": "Stopped trading.",
+     "sources": [
+      "sup-3"
+     ],
+     "human_checked": false
+    },
+    {
+     "date": "2023-11-09",
+     "date_precision": "day",
+     "text": "Liquidation began.",
+     "sources": [
+      "sup-3"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [],
+   "unknown": [],
+   "curve": [
+    [
+     0.0,
+     1.75
+    ],
+    [
+     9.2,
+     4.23
+    ]
+   ],
+   "stop": "2023-10-30",
+   "end": 23.7,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "partly",
+     "usd": 3.7,
+     "industry": "Automotive data"
+    },
+    {
+     "id": "heidi",
+     "usd": 3.6,
+     "industry": "Health tech"
+    },
+    {
+     "id": "halter",
+     "usd": 5.5,
+     "industry": "Agritech"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 4.2,
+   "total_usd_m": 4.23,
+   "total_is_minimum": false
+  },
+  {
+   "id": "sunfed",
+   "name": "Sunfed Meats",
+   "country": "NZ",
+   "city": "Auckland",
+   "founded": 2015,
+   "group": "stopped",
+   "industry": "Food tech",
+   "what": "Plant-based chicken, beef and bacon.",
+   "status": "Closed",
+   "rounds": [
+    {
+     "date": "2016",
+     "date_precision": "year",
+     "label": "Early round",
+     "amount_m": 1.2,
+     "currency": "NZD",
+     "usd_m": 0.87,
+     "usd_basis": "converted",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "sun-1"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2018-11",
+     "date_precision": "month",
+     "label": "Series A",
+     "amount_m": 10,
+     "currency": "NZD",
+     "usd_m": 6.9,
+     "usd_basis": "stated",
+     "lead": "Blackbird",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "sun-2",
+      "sun-3",
+      "sun-1"
+     ],
+     "human_checked": false,
+     "months": 28.5
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-04-09",
+     "date_precision": "day",
+     "text": "Closure reported.",
+     "sources": [
+      "sun-1",
+      "sun-4"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [],
+   "unknown": [],
+   "curve": [
+    [
+     0.0,
+     0.87
+    ],
+    [
+     28.5,
+     7.77
+    ]
+   ],
+   "stop": "2024-04-09",
+   "end": 93.3,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "winely",
+     "usd": 1.3,
+     "industry": "Agritech"
+    },
+    {
+     "id": "upstream",
+     "usd": 1.7,
+     "industry": "Health tech"
+    },
+    {
+     "id": "dawn-aerospace",
+     "usd": 2.4,
+     "industry": "Space"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 0.9,
+   "total_usd_m": 7.77,
+   "total_is_minimum": false
+  },
+  {
+   "id": "ubco",
+   "name": "Ubco",
+   "country": "NZ",
+   "city": "Tauranga",
+   "founded": 2015,
+   "group": "stopped",
+   "industry": "Electric vehicles",
+   "what": "Electric utility motorbikes.",
+   "status": "Receivership, then sold",
+   "rounds": [
+    {
+     "date": "2015",
+     "date_precision": "year",
+     "label": "Angel round",
+     "amount_m": null,
+     "currency": null,
+     "usd_m": null,
+     "usd_basis": null,
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Snowball Effect says it backed Ubco from its angel round in 2015. No amount given.",
+     "sources": [
+      "ubco-snow"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2017",
+     "date_precision": "year",
+     "label": "Early round",
+     "amount_m": 3.95,
+     "currency": "NZD",
+     "usd_m": 2.8,
+     "usd_basis": "converted",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Currency printed only as $, so NZ dollars are assumed.",
+     "sources": [
+      "ubco-wh19"
+     ],
+     "human_checked": false,
+     "months": 24.0
+    },
+    {
+     "date": "2019-11-08",
+     "date_precision": "day",
+     "label": "Growth round",
+     "amount_m": 5.51,
+     "currency": "NZD",
+     "usd_m": 3.5,
+     "usd_basis": "converted",
+     "lead": "GD1",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "NBR calls it a Series B. Currency printed only as $, so NZ dollars are assumed.",
+     "sources": [
+      "ubco-nbr19",
+      "ubco-wh19",
+      "ubco-s20"
+     ],
+     "human_checked": false,
+     "months": 52.3
+    },
+    {
+     "date": "2021-06-21",
+     "date_precision": "day",
+     "label": "Growth round",
+     "amount_m": 10,
+     "currency": "USD",
+     "usd_m": 10,
+     "usd_basis": "stated",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "A convertible note, described as a step towards a US$20m Series B. Whether it later converted into the Series B is not stated.",
+     "sources": [
+      "ubco-1",
+      "ubco-tc",
+      "ubco-nzh21"
+     ],
+     "human_checked": false,
+     "months": 71.7
+    },
+    {
+     "date": "2021-09-23",
+     "date_precision": "day",
+     "label": "Series B first money",
+     "amount_m": 10,
+     "currency": "USD",
+     "usd_m": 10,
+     "usd_basis": "stated",
+     "lead": "Jubilee Glory (TPK)",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": false,
+     "note": "Announced as the anchor of the coming Series B, so it is very likely part of the NZ$35m below. Not added to the total, to avoid counting it twice. Not confirmed.",
+     "sources": [
+      "ubco-1",
+      "ubco-s21"
+     ],
+     "human_checked": false,
+     "months": 74.8
+    },
+    {
+     "date": "2023-01",
+     "date_precision": "month",
+     "label": "Series B",
+     "amount_m": 35,
+     "currency": "NZD",
+     "usd_m": 20,
+     "usd_basis": "stated",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "The minimum NZ$35m (about US$20m) of a Series B with a NZ$53m upper target. Existing shareholders led with the first NZ$17m. Farmers Weekly says the round had not closed.",
+     "sources": [
+      "ubco-2",
+      "ubco-fw"
+     ],
+     "human_checked": false,
+     "months": 90.5
+    }
+   ],
+   "events": [
+    {
+     "date": "2020-02",
+     "date_precision": "month",
+     "text": "Opened a crowd raise of up to NZ$2m. Amount raised not found.",
+     "sources": [
+      "ubco-s20"
+     ],
+     "human_checked": false
+    },
+    {
+     "date": "2021-03",
+     "date_precision": "month",
+     "text": "A fourth crowd raise, and money from The Carbn Group. Amounts not found.",
+     "sources": [
+      "ubco-snow",
+      "ubco-nzh21"
+     ],
+     "human_checked": false
+    },
+    {
+     "date": "2025-01-17",
+     "date_precision": "day",
+     "text": "Receivers appointed.",
+     "sources": [
+      "ubco-g",
+      "ubco-2"
+     ],
+     "human_checked": false
+    },
+    {
+     "date": "2025-07-22",
+     "date_precision": "day",
+     "text": "Bought from the receivers by a group of NZ investors.",
+     "sources": [
+      "ubco-3"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [
+    "The 2015 founding year is the year its first bike was shown, not a registration date. Snowball Effect also dates its angel round to 2015.",
+    "The November 2019 round is NZ$5.51m in NBR, about NZ$5.2m in the Weekend Herald (US$2.2m from GD1 and NZ$2.5m from 237 crowd investors), and NZ$5.6m in a 2020 company release. NBR’s figure is used."
+   ],
+   "unknown": [
+    "Amount of the 2015 angel round",
+    "Whether the June 2021 note converted into the Series B",
+    "Final size of the Series B"
+   ],
+   "curve": [
+    [
+     0.0,
+     0
+    ],
+    [
+     24.0,
+     2.8
+    ],
+    [
+     52.3,
+     6.3
+    ],
+    [
+     71.7,
+     16.3
+    ],
+    [
+     74.8,
+     16.3
+    ],
+    [
+     90.5,
+     36.3
+    ]
+   ],
+   "stop": "2025-01-17",
+   "end": 114.6,
+   "gaps": {},
+   "partial": true,
+   "value": null,
+   "similar": [],
+   "similar_months": 24,
+   "total_usd_m": 36.3,
+   "total_is_minimum": true
+  },
+  {
+   "id": "winely",
+   "name": "Winely",
+   "country": "NZ",
+   "city": "Dunedin",
+   "founded": 2018,
+   "group": "stopped",
+   "industry": "Agritech",
+   "what": "Sensors that track wine as it ferments.",
+   "status": "Liquidated",
+   "rounds": [
+    {
+     "date": "2020-10",
+     "date_precision": "month",
+     "label": "Seed",
+     "amount_m": 2,
+     "currency": "NZD",
+     "usd_m": 1.32,
+     "usd_basis": "converted",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "wine-1",
+      "wine-2"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-11-17",
+     "date_precision": "day",
+     "text": "Liquidators appointed by special shareholder resolution, owing more than NZ$2.2m.",
+     "sources": [
+      "wine-g",
+      "wine-2",
+      "wine-3"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [],
+   "unknown": [],
+   "curve": [
+    [
+     0.0,
+     1.32
+    ]
+   ],
+   "stop": "2025-11-17",
+   "end": 61.1,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "upstream",
+     "usd": 1.7,
+     "industry": "Health tech"
+    },
+    {
+     "id": "sunfed",
+     "usd": 0.9,
+     "industry": "Food tech"
+    },
+    {
+     "id": "dawn-aerospace",
+     "usd": 2.4,
+     "industry": "Space"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 1.3,
+   "total_usd_m": 1.32,
+   "total_is_minimum": false
+  },
+  {
+   "id": "opum",
+   "name": "Opum Technologies",
+   "country": "NZ",
+   "city": "Auckland",
+   "founded": 2016,
+   "group": "stopped",
+   "industry": "Health tech",
+   "what": "A wearable sensor that measures knee movement.",
+   "status": "Liquidated",
+   "rounds": [
+    {
+     "date": "2019",
+     "date_precision": "year",
+     "label": "Seed",
+     "amount_m": null,
+     "currency": null,
+     "usd_m": null,
+     "usd_basis": null,
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "The government-backed Aspire fund first invested in 2019.",
+     "sources": [
+      "opum-1"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2022-12",
+     "date_precision": "month",
+     "label": "Second raise",
+     "amount_m": null,
+     "currency": null,
+     "usd_m": null,
+     "usd_basis": null,
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "WNT Ventures put in just over NZ$1.6m across both raises.",
+     "sources": [
+      "opum-1"
+     ],
+     "human_checked": false,
+     "months": 41.5
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-07-25",
+     "date_precision": "day",
+     "text": "Receivers appointed.",
+     "sources": [
+      "opum-2"
+     ],
+     "human_checked": false
+    },
+    {
+     "date": "2023-12-14",
+     "date_precision": "day",
+     "text": "Liquidators appointed.",
+     "sources": [
+      "opum-2"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [],
+   "unknown": [
+    "Size of both rounds"
+   ],
+   "curve": [
+    [
+     0.0,
+     0
+    ],
+    [
+     41.5,
+     0
+    ]
+   ],
+   "stop": "2023-07-25",
+   "end": 48.8,
+   "gaps": {},
+   "partial": true,
+   "value": null,
+   "similar": [],
+   "similar_months": 24,
+   "total_usd_m": 0,
+   "total_is_minimum": true
+  },
+  {
+   "id": "futureverse",
+   "name": "Futureverse",
+   "country": "NZ",
+   "city": "Auckland",
+   "founded": null,
+   "group": "stopped",
+   "industry": "Gaming and Web3",
+   "what": "Tools for building metaverse games and collectibles.",
+   "status": "Liquidated",
+   "rounds": [
+    {
+     "date": "2023-07-18",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 54,
+     "currency": "USD",
+     "usd_m": 54,
+     "usd_basis": "stated",
+     "lead": "10T Holdings",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "fut-1"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-09-30",
+     "date_precision": "day",
+     "text": "Receivers and administrators appointed.",
+     "sources": [
+      "fut-2",
+      "fut-ga"
+     ],
+     "human_checked": false
+    },
+    {
+     "date": "2025-12-16",
+     "date_precision": "day",
+     "text": "Liquidators appointed by creditors at the watershed meeting.",
+     "sources": [
+      "fut-g",
+      "fut-3"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [
+    "BusinessDesk dates the company to 2023, which is not used here. OpenCorporates shows the legal company, Futureverse Corporation Limited, was formerly named Centrality Limited, which points to an earlier registration. The incorporation date still needs a Companies Office check."
+   ],
+   "unknown": [
+    "Money from token sales",
+    "Founding year"
+   ],
+   "curve": [
+    [
+     0.0,
+     54
+    ]
+   ],
+   "stop": "2025-09-30",
+   "end": 26.4,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "crimson",
+     "usd": 36.1,
+     "industry": "Education"
+    },
+    {
+     "id": "airwallex",
+     "usd": 102,
+     "industry": "Fintech"
+    },
+    {
+     "id": "harrison-ai",
+     "usd": 112.3,
+     "industry": "Health tech"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 54,
+   "total_usd_m": 54,
+   "total_is_minimum": false
+  },
+  {
+   "id": "nyriad",
+   "name": "Nyriad",
+   "country": "NZ",
+   "city": "Cambridge, then California",
+   "founded": 2014,
+   "group": "stopped",
+   "industry": "Data storage",
+   "what": "Very fast data storage using graphics chips.",
+   "status": "Wound down",
+   "rounds": [
+    {
+     "date": "2018-02-06",
+     "date_precision": "day",
+     "label": "Series A",
+     "amount_m": 8.5,
+     "currency": "USD",
+     "usd_m": 8.5,
+     "usd_basis": "stated",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "No lead named. The release says Nyriad had raised more than US$11m in all by then.",
+     "sources": [
+      "nyr-a"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2020-10",
+     "date_precision": "month",
+     "label": "Growth round",
+     "amount_m": 8.3,
+     "currency": "USD",
+     "usd_m": 8.3,
+     "usd_basis": "stated",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "nyr-1"
+     ],
+     "human_checked": false,
+     "months": 32.3
+    },
+    {
+     "date": "2021-11",
+     "date_precision": "month",
+     "label": "Growth round",
+     "amount_m": 28,
+     "currency": "USD",
+     "usd_m": 28,
+     "usd_basis": "stated",
+     "lead": "Guy Haddleton",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "nyr-1"
+     ],
+     "human_checked": false,
+     "months": 45.3
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-07-09",
+     "date_precision": "day",
+     "text": "Winding down after selling most of its assets.",
+     "sources": [
+      "nyr-2"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [],
+   "unknown": [
+    "Money raised before 2018 (at least US$2.5m, going by the 2018 release)"
+   ],
+   "curve": [
+    [
+     0.0,
+     8.5
+    ],
+    [
+     32.3,
+     16.8
+    ],
+    [
+     45.3,
+     44.8
+    ]
+   ],
+   "stop": "2024-07-09",
+   "end": 77.0,
+   "gaps": {},
+   "partial": true,
+   "value": null,
+   "similar": [],
+   "similar_months": 24,
+   "total_usd_m": 44.8,
+   "total_is_minimum": true
+  },
+  {
+   "id": "argo-navis",
+   "name": "Argo Navis Aerospace",
+   "country": "NZ",
+   "city": "New Zealand",
+   "founded": 2019,
+   "group": "stopped",
+   "industry": "Space",
+   "what": "A new type of rocket engine.",
+   "status": "Liquidated",
+   "rounds": [
+    {
+     "date": "2023-03-02",
+     "date_precision": "day",
+     "label": "Convertible note",
+     "amount_m": 1.07,
+     "currency": "NZD",
+     "usd_m": 0.66,
+     "usd_basis": "converted",
+     "lead": "WNT Ventures",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "argo-1"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [
+    {
+     "date": "2023-12-05",
+     "date_precision": "day",
+     "text": "Shareholders appointed a liquidator. It had raised more than NZ$2m in all.",
+     "sources": [
+      "argo-2"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [],
+   "unknown": [
+    "About NZ$1m raised before 2023"
+   ],
+   "curve": [
+    [
+     0.0,
+     0.66
+    ]
+   ],
+   "stop": "2023-12-05",
+   "end": 9.1,
+   "gaps": {},
+   "partial": true,
+   "value": null,
+   "similar": [],
+   "similar_months": 9,
+   "total_usd_m": 0.66,
+   "total_is_minimum": true
+  },
+  {
+   "id": "upstream",
+   "name": "Upstream Medical Technologies",
+   "country": "NZ",
+   "city": "Christchurch",
+   "founded": null,
+   "group": "stopped",
+   "industry": "Health tech",
+   "what": "A blood test for heart conditions.",
+   "status": "Liquidated",
+   "rounds": [
+    {
+     "date": "2017-11-15",
+     "date_precision": "day",
+     "label": "Early round",
+     "amount_m": 0.75,
+     "currency": "NZD",
+     "usd_m": 0.53,
+     "usd_basis": "converted",
+     "lead": null,
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Raised with the help of Pacific Channel. The University of Otago held 51% of the company at the time.",
+     "sources": [
+      "ups-3"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    },
+    {
+     "date": "2019-05-13",
+     "date_precision": "day",
+     "label": "Convertible notes",
+     "amount_m": 1.9,
+     "currency": "NZD",
+     "usd_m": 1.21,
+     "usd_basis": "converted",
+     "lead": "Pacific Channel",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": null,
+     "sources": [
+      "ups-2"
+     ],
+     "human_checked": false,
+     "months": 17.9
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-09-02",
+     "date_precision": "day",
+     "text": "Liquidation reported after a shareholder vote.",
+     "sources": [
+      "ups-1"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [],
+   "unknown": [
+    "Founding year",
+    "Money raised after 2019"
+   ],
+   "curve": [
+    [
+     0.0,
+     0.53
+    ],
+    [
+     17.9,
+     1.74
+    ]
+   ],
+   "stop": "2025-09-02",
+   "end": 93.6,
+   "gaps": {},
+   "partial": false,
+   "value": null,
+   "similar": [
+    {
+     "id": "winely",
+     "usd": 1.3,
+     "industry": "Agritech"
+    },
+    {
+     "id": "dawn-aerospace",
+     "usd": 2.4,
+     "industry": "Space"
+    },
+    {
+     "id": "sunfed",
+     "usd": 0.9,
+     "industry": "Food tech"
+    }
+   ],
+   "similar_months": 24,
+   "similar_own": 1.7,
+   "total_usd_m": 1.74,
+   "total_is_minimum": true
+  },
+  {
+   "id": "nanolayr",
+   "name": "nanoLayr",
+   "country": "NZ",
+   "city": "Auckland",
+   "founded": 2009,
+   "group": "stopped",
+   "industry": "Advanced materials",
+   "what": "Nanofibre material for filters, textiles and skincare.",
+   "status": "Administration, result unknown",
+   "rounds": [
+    {
+     "date": "2020-04",
+     "date_precision": "month",
+     "label": "Series A",
+     "amount_m": 6,
+     "currency": "NZD",
+     "usd_m": 3.96,
+     "usd_basis": "converted",
+     "lead": "Movac",
+     "valuation_m": null,
+     "valuation_currency": null,
+     "valuation_is_minimum": false,
+     "counts_in_total": true,
+     "note": "Announced under the name Revolution Fibres. Currency printed only as $, so NZ dollars are assumed.",
+     "sources": [
+      "nano-2"
+     ],
+     "human_checked": false,
+     "months": 0.0
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-10-02",
+     "date_precision": "day",
+     "text": "Voluntary administration reported.",
+     "sources": [
+      "nano-3"
+     ],
+     "human_checked": false
+    },
+    {
+     "date": "2025-11-11",
+     "date_precision": "day",
+     "text": "Administrators had several offers and expected to conclude a sale.",
+     "sources": [
+      "nano-1"
+     ],
+     "human_checked": false
+    }
+   ],
+   "conflicts": [],
+   "unknown": [
+    "Amounts raised outside the 2020 Series A",
+    "Whether the sale closed, and to whom"
+   ],
+   "curve": [
+    [
+     0.0,
+     3.96
+    ]
+   ],
+   "stop": "2025-10-02",
+   "end": 65.6,
+   "gaps": {},
+   "partial": true,
+   "value": null,
+   "similar": [],
+   "similar_months": 24,
+   "total_usd_m": 3.96,
+   "total_is_minimum": true
+  }
+ ],
+ "sources": {
+  "halter-promus": {
+   "u": "https://promusventures.com/2017/10/26/cowgorithms/",
+   "p": "Promus Ventures",
+   "t": "Cowgorithms",
+   "d": "2017-10-26",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "halter-idealog": {
+   "u": "https://idealog.co.nz/tech/2018/06/meet-young-entrepreneur-helm-halter-nz-agritech-company-backed-peter-beck-and-peter-thiel",
+   "p": "Idealog",
+   "t": "Meet the young entrepreneur at the helm of Halter",
+   "d": "2018-06-22",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "halter-dcvc": {
+   "u": "https://amcham.co.nz/Latest-News/6360908",
+   "p": "AmCham New Zealand (Computerworld NZ)",
+   "t": "Halter raises $8 million",
+   "d": "2018-07-05",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "halter-b": {
+   "u": "https://www.nzherald.co.nz/the-country/news/peter-beck-backed-smart-cow-startup-halter-raises-32m-whats-next/YONPE6K64H67ZTQDTIICZHQXXM/",
+   "p": "NZ Herald",
+   "t": "Peter Beck-backed smart cow startup Halter raises $32m",
+   "d": "2021-04-26",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "halter-c": {
+   "u": "https://www.rnz.co.nz/news/business/486990/efficiency-a-key-priority-in-expansion-of-agri-tech-company-halter",
+   "p": "RNZ",
+   "t": "Efficiency a key priority in expansion of agri-tech company Halter",
+   "d": "2023-03-30",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "halter-d": {
+   "u": "https://www.halterhq.com/en-au/news/halter-raises-165m-in-funding-to-help-farmers-boost-productivity",
+   "p": "Halter",
+   "t": "Halter raises $165m in funding",
+   "d": "2025-06-24",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "halter-wiki": {
+   "u": "https://en.wikipedia.org/wiki/Halter_(company)",
+   "p": "Wikipedia",
+   "t": "Halter (company)",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "halter-icehouse": {
+   "u": "https://www.icehouseventures.co.nz/blog/reflections-and-lessons-from-our-journey-with-halter",
+   "p": "Icehouse Ventures",
+   "t": "Reflections and lessons from our journey with Halter",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "halter-e": {
+   "u": "https://www.halterhq.com/en-nz/news/halter-accelerates-international-expansion-following-seriese-fundraising-round",
+   "p": "Halter",
+   "t": "Halter accelerates international expansion following Series E",
+   "d": "2026-03-25",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "halter-f": {
+   "u": "https://www.halterhq.com/en-nz/news/halter-raises-series-f",
+   "p": "Halter",
+   "t": "Halter raises Series F",
+   "d": "2026-12-16",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "captable": {
+   "u": "https://captable.nz/",
+   "p": "Cap Table NZ (NZVC)",
+   "t": "New Zealand funding rounds, stored copy of 2026-12-22",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "crimson-gv": {
+   "u": "https://globalventuring.com/blog/2019/10/17/crimson-education-cribs-20m/",
+   "p": "Global Venturing",
+   "t": "Crimson Education cribs $20m",
+   "d": "2019-10-17",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "crimson-tc": {
+   "u": "https://techcrunch.com/?p=1872309",
+   "p": "TechCrunch",
+   "t": "Crimson Education raises $5 million",
+   "d": "2019-08-22",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "crimson-nzh": {
+   "u": "https://www.nzherald.co.nz/business/crimson-consulting-secures-315m-from-investors-including-hong-kongs-chow-tai-fook-group/A6ABAUA5JHT4CNCFVH2DBHPDYE",
+   "p": "NZ Herald",
+   "t": "Crimson Consulting secures $31.5m",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "crimson-sd": {
+   "u": "https://www.startupdaily.net/topic/funding/kiwi-scaleup-crimson-education-swots-up-on-nz67-million-series-d/",
+   "p": "Startup Daily",
+   "t": "Kiwi scaleup Crimson Education swots up on NZ$67 million Series D",
+   "d": "2024-11-05",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "crimson-wiki": {
+   "u": "https://en.wikipedia.org/wiki/Crimson_Education",
+   "p": "Wikipedia",
+   "t": "Crimson Education",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "rel-2022": {
+   "u": "https://www.nzherald.co.nz/hawkes-bay-today/news/i-shall-be-re-leased-hawkes-bay-property-management-software-startup-raises-23m/MINO5TGQLKQLA7DTZBGDE2FWYE",
+   "p": "Hawke's Bay Today",
+   "t": "Hawke’s Bay property management software startup raises $23m",
+   "d": "2022-04-28",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "rel-rnz": {
+   "u": "https://www.rnz.co.nz/news/business/466090/jll-invests-in-nz-s-re-leased-cloud-based-commercial-property-software",
+   "p": "RNZ",
+   "t": "JLL invests in NZ’s Re-Leased",
+   "d": "2022-04-28",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "rel-2018": {
+   "u": "https://www.scoop.co.nz/stories/BU1807/S00450/23m-to-expand-commercial-property-management-platform.htm",
+   "p": "Scoop",
+   "t": "$2.3M to expand commercial property management platform",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "search result title only"
+  },
+  "rel-2024": {
+   "u": "https://www.amcham.co.nz/Latest-News/13403188",
+   "p": "AmCham New Zealand",
+   "t": "Re-Leased raises US$12.5m",
+   "d": "2024-09-06",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "rel-2026": {
+   "u": "https://pr.co.nz/re-leased-lands-220m-in-nzs-largest-ever-series-c-raise-02122026/",
+   "p": "pr.co.nz (company release)",
+   "t": "Re-Leased lands $220m in NZ’s largest-ever Series C raise",
+   "d": "2026-12-02",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "rel-sd": {
+   "u": "https://www.startupdaily.net/topic/funding/kiwi-proptech-builds-record-a183-million-series-c/?source=newscura",
+   "p": "Startup Daily",
+   "t": "Kiwi proptech builds record A$183 million Series C",
+   "d": "2026-12-02",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "rel-ice": {
+   "u": "https://www.icehouseventures.co.nz/companies/re-leased",
+   "p": "Icehouse Ventures",
+   "t": "Re-Leased",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "heidi-c": {
+   "u": "https://www.startupdaily.net/topic/funding/best-in-tech-scaleup-of-the-year-turns-unicorn-after-140m-series-c/",
+   "p": "Startup Daily",
+   "t": "Heidi turns unicorn after $140m Series C",
+   "d": "2026-09-22",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "heidi-cut": {
+   "u": "https://www.startupdaily.net/topic/business/heidi-cuts-headcount-by-18-as-two-cofounders-depart-just-weeks-after-banking-475-million/",
+   "p": "Startup Daily",
+   "t": "Heidi cuts headcount by 18%",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "heidi-b": {
+   "u": "https://www.smartcompany.com.au/startupsmart/heidi-health-98-million-raise-valuation-703-million/",
+   "p": "SmartCompany",
+   "t": "Heidi Health raises $98 million at $703 million valuation",
+   "d": "2025-10-06",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "heidi-b2": {
+   "u": "https://builtin.com/articles/heidi-health-closes-65-million-series-b-to-scale-ai-care-globally-20251006",
+   "p": "Built In",
+   "t": "Heidi Health Raises $65M Series B",
+   "d": "2025-10-06",
+   "r": "2026-12-23",
+   "a": "search result title only"
+  },
+  "qctrl-seed": {
+   "u": "https://sydney.edu.au/news-opinion/news/2018/07/10/sydney-s-q-ctrl-wins-backing-from-global-technology-funds.html",
+   "p": "University of Sydney",
+   "t": "Sydney’s Q-CTRL wins backing from global technology funds",
+   "d": "2018-07-10",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "qctrl-a": {
+   "u": "https://techcrunch.com/2019/09/10/q-ctrl-quantum-computing/amp/",
+   "p": "TechCrunch",
+   "t": "Q-CTRL raises $15M",
+   "d": "2019-09-10",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "qctrl-a2": {
+   "u": "https://thequantuminsider.com/2019/10/01/aussie-qc-startups-cash-booster/",
+   "p": "The Quantum Insider",
+   "t": "Q-CTRL raises $15 million after Series A funding round",
+   "d": "2019-10-01",
+   "r": "2026-12-23",
+   "a": "search result title only"
+  },
+  "qctrl-b2": {
+   "u": "https://techcrunch.com/2023/01/31/quantum-sensing-startup-q-ctrl-raises-another-27-4m",
+   "p": "TechCrunch",
+   "t": "Quantum sensing startup Q-CTRL raises another $27.4M",
+   "d": "2023-01-31",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "qctrl-b3": {
+   "u": "https://q-ctrl.com/blog/q-ctrl-sets-global-quantum-technology-fundraising-record-increasing-series-b-to-usd-113m-led-by-gp-bullhound",
+   "p": "Q-CTRL",
+   "t": "Increasing Series B to USD $113M, led by GP Bullhound",
+   "d": "2024-10-08",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "qctrl-b3v": {
+   "u": "https://venturebeat.com/ai/q-ctrl-raises-59m-for-quantum-computing-software",
+   "p": "VentureBeat",
+   "t": "Q-CTRL raises $59M for quantum computing software",
+   "d": "2024-10-08",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "qctrl-c": {
+   "u": "https://quantumcomputingreport.com/q-ctrl-raises-290-million-in-series-c-funding-led-by-salesforce-ventures-to-scale-quantum-infrastructure-software/",
+   "p": "Quantum Computing Report",
+   "t": "Q-CTRL raises $290 million in Series C",
+   "d": "2026-11-13",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "neara-b": {
+   "u": "https://www.startupdaily.net/topic/funding/digital-twin-startup-neara-builds-20-million-series-b/",
+   "p": "Startup Daily",
+   "t": "Digital twin startup Neara builds $20 million Series B",
+   "d": "2022-05-24",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "neara-b2": {
+   "u": "https://www.startupdaily.net/topic/funding/digital-twin-startup-neara-pockets-15-25-million-in-series-b-extension-for-offshore-plans/",
+   "p": "Startup Daily",
+   "t": "Neara pockets $15.25 million in Series B extension",
+   "d": "2023-10-02",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "neara-c": {
+   "u": "https://prnewswire.com/news-releases/neara-announces-us31-million-series-c-to-accelerate-international-energy-resiliency-and-vertical-expansion-302290860.html",
+   "p": "PR Newswire (company release)",
+   "t": "Neara announces US$31 million Series C",
+   "d": "2024-10-30",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "neara-d": {
+   "u": "https://neara.com/resources/press/neara-raises-90-million-to-solve-the-global-infrastructure-crisis-with-ai/",
+   "p": "Neara",
+   "t": "Neara raises $90 million",
+   "d": "2026-02-10",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "neara-dv": {
+   "u": "http://www.pv-magazine-australia.com/2026/02/11/neara-closes-90-million-series-d-funding-round-reaches-1-1-billion-valuation/",
+   "p": "pv magazine Australia",
+   "t": "Neara closes $90 million Series D, reaches $1.1 billion valuation",
+   "d": "2026-02-11",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-m": {
+   "u": "https://multiples.vc/private-comps/airwallex",
+   "p": "Multiples.vc (aggregator)",
+   "t": "Airwallex funding rounds",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-h": {
+   "u": "https://www.airwallex.com/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion",
+   "p": "Airwallex",
+   "t": "Airwallex secures $320 million in Series H funding",
+   "d": "2026-06-25",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-f": {
+   "u": "https://airwallex.com/newsroom/airwallex-raises-usd300-million-at-a-usd6-2-billion-valuation-to-build-the-future-of-global-banking",
+   "p": "Airwallex",
+   "t": "Airwallex raises USD300 million at a USD6.2 billion valuation",
+   "d": "2025-05-21",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-w": {
+   "u": "https://en.wikipedia.org/wiki/Airwallex",
+   "p": "Wikipedia",
+   "t": "Airwallex",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "har-1": {
+   "u": "https://www.startupdaily.net/topic/harrisonai-healthtech-startup-29-million-raise-blackbird-ventures/",
+   "p": "Startup Daily",
+   "t": "Harrison.ai $29 million raise",
+   "d": "2019-12-09",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "har-b": {
+   "u": "https://techcrunch.com/2021/11/30/sydney-based-medtech-startup-harrison-ai-gets-129m-aud-led-by-horizons-ventures/amp/",
+   "p": "TechCrunch",
+   "t": "Harrison.ai gets $129M AUD led by Horizons Ventures",
+   "d": "2021-11-30",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "har-c": {
+   "u": "https://techcrunch.com/2025/02/11/australian-healthtech-startup-harrison-ai-scores-112m-series-c",
+   "p": "TechCrunch",
+   "t": "Harrison.ai scores $112M Series C",
+   "d": "2025-02-11",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "morse-b2": {
+   "u": "https://www.startupdaily.net/topic/funding/morse-micro-tops-up-series-b-with-another-30-million-from-super-funds/",
+   "p": "Startup Daily",
+   "t": "Morse Micro tops up Series B with another $30 million",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "morse-a": {
+   "u": "https://www.cefc.com.au/media/media-release/iot-start-up-morse-micro-closes-23-8m-in-series-a/",
+   "p": "Clean Energy Finance Corporation",
+   "t": "Morse Micro closes $23.8M in Series A",
+   "d": "2019-05-28",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "morse-w": {
+   "u": "https://en.wikipedia.org/wiki/Morse_Micro",
+   "p": "Wikipedia",
+   "t": "Morse Micro",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "morse-b": {
+   "u": "https://www.businesswire.com/news/home/20220906005378/en/Morse-Micro-Raises-140M-in-Series-B-Funding-to-Accelerate-IoT-Connectivity-and-Revolutionize-our-Digital-Future",
+   "p": "Business Wire (company release)",
+   "t": "Morse Micro raises 140M in Series B",
+   "d": "2022-09-06",
+   "r": "2026-12-23",
+   "a": "search result title only"
+  },
+  "morse-c": {
+   "u": "https://www.startupdaily.net/topic/funding/nrf-backs-88-million-series-c-for-wi-fi-chip-maker-morse-micro/",
+   "p": "Startup Daily",
+   "t": "NRF backs $88 million Series C for Morse Micro",
+   "d": "2025-09-23",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "adv-b": {
+   "u": "https://www.businesswire.com/news/home/20221116005698/en/KKR-Leads-US%2468-million-Series-B-Funding-Round-in-AI-Leader-Advanced-Navigation",
+   "p": "Business Wire (company release)",
+   "t": "KKR Leads US$68 million Series B in Advanced Navigation",
+   "d": "2022-11-16",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "adv-c": {
+   "u": "https://www.startupdaily.net/topic/funding/defence-tech-startup-advanced-navigation-charts-158-million-series-c-to-bypass-gps/",
+   "p": "Startup Daily",
+   "t": "Advanced Navigation charts $158 million Series C",
+   "d": "2026-03-18",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "adv-f": {
+   "u": "https://www.forbes.com.au/?p=191245",
+   "p": "Forbes Australia",
+   "t": "The soaring financials behind Australia’s newest deep-tech unicorn",
+   "d": "2026-06-01",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "adv-u": {
+   "u": "https://www.dealstreetasia.com/?p=476421",
+   "p": "DealStreetAsia",
+   "t": "Advanced Navigation hits unicorn status after Series C",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "search result title only"
+  },
+  "partly-s": {
+   "u": "https://nzentrepreneur.co.nz/partly-raises-1-7-million-seed-funding-from-all-star-consortium/",
+   "p": "NZ Entrepreneur",
+   "t": "Partly raises $1.7 million seed",
+   "d": "2020-10-08",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "partly-p": {
+   "u": "https://www.startupdaily.net/topic/funding/new-zealand-car-parts-data-startup-partly-raises-nz3-7-million-pre-series-a-to-go-global/",
+   "p": "Startup Daily",
+   "t": "Partly raises NZ$3.7 million pre-Series A",
+   "d": "2021-10-12",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "partly-a": {
+   "u": "https://www.nzherald.co.nz/business/partly-founded-an-ex-rocket-lab-engineer-closes-largest-series-a-raise-in-nz-history/KXWKLU3NLBFDHMW436L3FTMXDE/",
+   "p": "NZ Herald",
+   "t": "Partly closes largest Series A raise in NZ history",
+   "d": "2022-12-13",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "partly-tc": {
+   "u": "https://techcrunch.com/2022/12/12/ex-rocket-lab-engineer-raises-21m-for-partly-to-make-buying-car-parts-easier/",
+   "p": "TechCrunch",
+   "t": "Ex-Rocket Lab engineer raises $21M for Partly",
+   "d": "2022-12-12",
+   "r": "2026-12-23",
+   "a": "search result title only"
+  },
+  "partly-b": {
+   "u": "https://newswire.co.nz/2026/06/partly-series-b-50-million-dst-global-2026/",
+   "p": "Newswire NZ",
+   "t": "Partly Series B US$50 million",
+   "d": "2026-06-23",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "partly-ice": {
+   "u": "https://www.icehouseventures.co.nz/companies/partly",
+   "p": "Icehouse Ventures",
+   "t": "Partly",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "track-s": {
+   "u": "https://www.blackbird.vc/blog/title-investment-notes-tracksuit",
+   "p": "Blackbird",
+   "t": "Investment notes: Tracksuit",
+   "d": "2023-02-21",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "track-a": {
+   "u": "https://www.gotracksuit.com/au/blog/posts/raise-announcement-series-a",
+   "p": "Tracksuit",
+   "t": "Series A announcement",
+   "d": "2024-02-28",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "track-b": {
+   "u": "https://www.startupdaily.net/topic/funding/kiwi-brand-tracking-martech-tracksuit-trousers-another-38-million-in-series-b/",
+   "p": "Startup Daily",
+   "t": "Tracksuit trousers another $38 million in Series B",
+   "d": "2025-06-11",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "track-b2": {
+   "u": "https://www.prweb.com/releases/tracksuit-raises-25m-series-b-to-scale-fastest-growing-brand-tracking-platform-302475024.html",
+   "p": "PRWeb (company release)",
+   "t": "Tracksuit raises $25M Series B",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "search result title only"
+  },
+  "dawn-w": {
+   "u": "https://en.wikipedia.org/wiki/Dawn_Aerospace",
+   "p": "Wikipedia",
+   "t": "Dawn Aerospace",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "dawn-a": {
+   "u": "https://dawnaerospace.com/latest-news/dawn-raises-20million?format=amp",
+   "p": "Dawn Aerospace",
+   "t": "Dawn Aerospace announces Series A funding",
+   "d": "2022-12-07",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "dawn-b": {
+   "u": "https://www.dawnaerospace.com/latest-news/dawn-aerospace-closes-us25-million-series-b",
+   "p": "Dawn Aerospace",
+   "t": "Dawn Aerospace closes US$25 million Series B",
+   "d": "2026-06-16",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ivo": {
+   "u": "https://www.startupdaily.net/topic/funding/expat-kiwi-legaltech-startup-briefs-81-million-series-b/",
+   "p": "Startup Daily",
+   "t": "Expat Kiwi legaltech startup briefs $81 million Series B",
+   "d": "2026-01-21",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "faml-1": {
+   "u": "https://www.scoop.co.nz/stories/BU1910/S00164/first-aml-raises-25m-for-its-anti-money-laundering-tech.htm",
+   "p": "Scoop (company release)",
+   "t": "First AML raises $2.5m",
+   "d": "2019-10-07",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "faml-a": {
+   "u": "https://www.businesswire.com/news/home/20200916005212/en/Bedrock-Capital-Leads-5.4m-Series-A-in-Anti-money-Laundering-Startup-First-AML",
+   "p": "Business Wire (company release)",
+   "t": "Bedrock Capital leads $5.4m Series A in First AML",
+   "d": "2020-09-16",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "faml-b": {
+   "u": "https://www.firstaml.com/resources/series-b-funding",
+   "p": "First AML",
+   "t": "Series B funding",
+   "d": "2021-11-02",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "faml-b2": {
+   "u": "https://techstartups.com/2021/11/01/new-zealand-based-anti-money-laundering-startup-first-aml-raises-21m-series-b-funding-led-bedrock-capital/",
+   "p": "TechStartups",
+   "t": "First AML raises $21M Series B led by Bedrock Capital",
+   "d": "2021-11-01",
+   "r": "2026-12-23",
+   "a": "search result title only"
+  },
+  "cont-1": {
+   "u": "https://www.chrislynchmedia.com/news-items/christchurch-ai-startup-secures-4-1-million-in-seed-funding/",
+   "p": "Chris Lynch Media",
+   "t": "Christchurch AI startup secures $4.1 million in seed funding",
+   "d": "2026-02-11",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "cont-2": {
+   "u": "https://itbrief.co.nz/story/contented-raises-aud-4-1m-to-fuel-uk-and-us-push",
+   "p": "IT Brief NZ",
+   "t": "Contented raises $4.1m",
+   "d": "2026-02-12",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ster-1": {
+   "u": "https://itbrief.co.nz/story/sterling-raises-nzd-3-8-million-to-automate-finance",
+   "p": "IT Brief NZ",
+   "t": "Sterling raises NZD $3.8 million to automate finance",
+   "d": "2026-08-14",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ster-2": {
+   "u": "https://letsdatascience.com/news/sterling-raises-nz38m-seed-round-led-by-blackbird-aef7749d",
+   "p": "Let’s Data Science",
+   "t": "Sterling raises NZ$3.8M seed round led by Blackbird",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "search result title only"
+  },
+  "sea-1": {
+   "u": "https://www.auckland.ac.nz/en/news/2026/11/30/space-tech-tool-to-rescue-boats-in-distress.html",
+   "p": "University of Auckland",
+   "t": "Space-tech tool for boaties in distress wins investment",
+   "d": "2026-11-30",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "next-0": {
+   "u": "https://www.startupdaily.net/topic/funding/kiwi-tech-skills-startup-nextwork-pockets-2-3-million-pre-seed-raise/",
+   "p": "Startup Daily",
+   "t": "NextWork pockets $2.3 million pre-seed raise",
+   "d": "2024-04-22",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "next-1": {
+   "u": "https://www.prnewswire.com/news-releases/nextwork-raises-4-45m-seed-round-to-accelerate-ai-skill-verification-for-the-workforce-302703469.html",
+   "p": "PR Newswire (company release)",
+   "t": "NextWork raises $4.45M seed round",
+   "d": "2026-03-04",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "marl-0": {
+   "u": "https://www.startupdaily.net/topic/funding/kiwi-financial-advice-ai-assistant-marloo-banks-4-2-million-pre-seed/",
+   "p": "Startup Daily",
+   "t": "Marloo banks $4.2 million pre-seed",
+   "d": "2025-09-09",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "marl-b": {
+   "u": "https://www.blackbird.vc/blog/investing-at-day-0-of-marloo",
+   "p": "Blackbird",
+   "t": "Investing at day 0 of Marloo",
+   "d": "2025-09-12",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "marl-1": {
+   "u": "https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/blackbird-leads-14-million-seed-round-for-the-canva-of-financial-advice/",
+   "p": "Startup Daily",
+   "t": "Blackbird leads $14 million seed round for the Canva of financial advice",
+   "d": "2026-04-29",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "exa-1": {
+   "u": "https://www.thesaasnews.com/news/exaba-raises-12m-seed/",
+   "p": "The SaaS News",
+   "t": "Exaba raises $12M seed",
+   "d": "2026-06-22",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "count-1": {
+   "u": "https://thesaasnews.com/news/count-raises-6-5m-seed",
+   "p": "The SaaS News",
+   "t": "COUNT raises $6.5M seed",
+   "d": "2026-11-17",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "drum-1": {
+   "u": "https://www.startupdaily.net/topic/funding/kiwi-comms-startup-drumbeat-bags-nz2m-to-help-founders-tell-their-stories",
+   "p": "Startup Daily",
+   "t": "Drumbeat bags NZ$2m",
+   "d": "2026-09-02",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "aeth-1": {
+   "u": "https://www.startupdaily.net/topic/funding/former-kiwi-tiktok-boss-gives-powerpoint-an-ai-makeover-with-nz3-8-million-seed-round/",
+   "p": "Startup Daily",
+   "t": "Former Kiwi TikTok boss gives PowerPoint an AI makeover with NZ$3.8 million seed round",
+   "d": "2025-08-22",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "idea-1": {
+   "u": "https://www.startupdaily.net/topic/funding/kiwi-product-development-insights-platform-ideally-lands-2-million-seed-round/",
+   "p": "Startup Daily",
+   "t": "Ideally lands $2 million seed round",
+   "d": "2024-01-08",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "sup-1": {
+   "u": "https://supermarketnews.co.nz/news/supie-puts-2-5m-towards-growth/",
+   "p": "Supermarket News",
+   "t": "Supie puts $2.5m towards growth",
+   "d": "2021-11-09",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "sup-2": {
+   "u": "https://www.startupdaily.net/topic/funding/kiwi-online-supermarket-supie-raises-nz3-9-million-to-champion-local-producers/",
+   "p": "Startup Daily",
+   "t": "Supie raises NZ$3.9 million",
+   "d": "2022-08-16",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "sup-3": {
+   "u": "https://www.pwc.co.nz/pdfs/2023/liquidators-first-report-supie-limited.pdf",
+   "p": "PwC liquidators",
+   "t": "Liquidators’ first report: Supie Limited",
+   "d": "2023-11-16",
+   "r": "2026-11-20",
+   "a": "already in VEE's evidence"
+  },
+  "sun-1": {
+   "u": "https://www.greenqueen.com.hk/new-zealand-plant-based-sunfed-meats-chicken-free-chicken/",
+   "p": "Green Queen",
+   "t": "Sunfed Meats to close",
+   "d": "2024-04-09",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "sun-2": {
+   "u": "https://nzherald.co.nz/business/taxpayer-stephen-tindall-chip-in-as-chicken-free-chicken-maker-raises-10-million/POW2TB55YNFIS634Q2R6IOPGNE",
+   "p": "NZ Herald",
+   "t": "Chicken-free chicken maker raises $10 million",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "sun-3": {
+   "u": "https://vegnews.com/2018/11/vegan-chicken-company-raises-10-million",
+   "p": "VegNews",
+   "t": "Vegan chicken company raises $10 million",
+   "d": "2018-11",
+   "r": "2026-12-23",
+   "a": "search result title only"
+  },
+  "sun-4": {
+   "u": "https://www.rnz.co.nz/news/business/513796/new-zealand-plant-based-meat-company-sunfed-to-shut",
+   "p": "RNZ",
+   "t": "Plant-based meat company Sunfed to shut",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ubco-1": {
+   "u": "https://www.nzherald.co.nz/bay-of-plenty-times/news/tauranga-electric-motorbike-maker-ubco-raises-another-us10m-secures-key-production-deal/MAGYAS3Q42Z5TT2DA42SCCXN2M",
+   "p": "NZ Herald",
+   "t": "Ubco raises another US$10m",
+   "d": "2021-09-23",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ubco-tc": {
+   "u": "https://techcrunch.com/2021/06/21/electric-utility-bike-startup-ubco-raises-10-million-to-fund-its-global-expansion",
+   "p": "TechCrunch",
+   "t": "Ubco raises $10 million to fund its global expansion",
+   "d": "2021-06-21",
+   "r": "2026-12-23",
+   "a": "search result title only"
+  },
+  "ubco-2": {
+   "u": "https://nzherald.co.nz/business/tauranga-electric-motorcycle-maker-ubco-owes-36m-potential-purchaser-emerges/XUBDFHZZQVBKFBCZGAP2BK647Y",
+   "p": "NZ Herald",
+   "t": "Ubco owes $36m, potential purchaser emerges",
+   "d": "2025-03-25",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ubco-g": {
+   "u": "https://gazette.govt.nz/notice/id/2025-ar331",
+   "p": "New Zealand Gazette",
+   "t": "Appointment of receivers and managers: UBCO Holdings Limited and UBCO Limited",
+   "d": "2025-01-21",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ubco-3": {
+   "u": "https://www.rnz.co.nz/news/business/567655/kiwi-investors-rescue-bike-maker-ubco-from-receivership",
+   "p": "RNZ",
+   "t": "Kiwi investors rescue bike maker Ubco from receivership",
+   "d": "2025-07-22",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "wine-1": {
+   "u": "https://www.scoop.co.nz/stories/BU2010/S00464/nz-winetech-startup-raises-2m.htm",
+   "p": "Scoop (company release)",
+   "t": "NZ winetech startup raises $2m",
+   "d": "2020-10",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "wine-2": {
+   "u": "https://www.odt.co.nz/node/3500051",
+   "p": "Otago Daily Times",
+   "t": "Winely liquidated; liabilities over $2.2m",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "wine-3": {
+   "u": "https://businessdesk.co.nz/article/economy/startup-winely-goes-into-liquidation-owing-22m",
+   "p": "BusinessDesk",
+   "t": "Startup Winely goes into liquidation owing $2.2m",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "opum-1": {
+   "u": "https://nzherald.co.nz/business/taxpayer-dollars-kiwisaver-funds-trapped-as-auckland-medtech-firm-opum-falls-into-receivership/TTIICCIT5BCD3AMPCIA5LXWBQY",
+   "p": "NZ Herald",
+   "t": "Auckland medtech firm Opum falls into receivership",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "opum-2": {
+   "u": "https://www.businessdesk.co.nz/companies/startups/opum-technologies-liquidation-leaves-27m-shortfall/M2M322CRVZNMPIA5WFKO24GIAM/",
+   "p": "BusinessDesk",
+   "t": "Opum Technologies liquidation leaves $2.7m shortfall",
+   "d": "2024-02-04",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "fut-1": {
+   "u": "https://www.coindesk.com/web3/2023/07/18/metaverse-startup-futureverse-raises-54m-series-a-from-10t-holdings-ripple-labs-bloomberg/amp/",
+   "p": "CoinDesk",
+   "t": "Futureverse raises $54M Series A",
+   "d": "2023-07-18",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "fut-2": {
+   "u": "https://gazette.govt.nz/notice/id/2025-ar5557",
+   "p": "New Zealand Gazette",
+   "t": "Appointment of receivers and managers: Futureverse Corporation Limited",
+   "d": "2025-10-01",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "fut-3": {
+   "u": "https://businessdesk.co.nz/article/law-regulation/metaverse-meltdown-futureverse-in-liquidation",
+   "p": "BusinessDesk",
+   "t": "Metaverse meltdown: Futureverse in liquidation",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "nyr-1": {
+   "u": "https://prnewswire.com/news-releases/nyriad-raises-us28-million-to-fund-go-to-market-efforts-and-continued-development-for-storage-solutions-based-on-a-new-architecture-301423445.html",
+   "p": "PR Newswire (company release)",
+   "t": "Nyriad raises US$28 million",
+   "d": "2021-11",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "nyr-2": {
+   "u": "https://www.nbr.co.nz/tech/kiwi-founded-nyriad-to-wind-down-after-asset-sales",
+   "p": "NBR",
+   "t": "Kiwi-founded Nyriad to wind down after asset sales",
+   "d": "2024-07-09",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "argo-1": {
+   "u": "https://www.nbr.co.nz/tech/argo-navis-aerospace-raises-over-1m-for-first-space-test-flight",
+   "p": "NBR",
+   "t": "Argo Navis Aerospace raises over $1m",
+   "d": "2023-03-02",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "argo-2": {
+   "u": "https://www.nbr.co.nz/tech/argo-navis-shareholders-appoint-liquidator",
+   "p": "NBR",
+   "t": "Argo Navis shareholders appoint liquidator",
+   "d": "2023-12-11",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ups-1": {
+   "u": "https://www.nbr.co.nz/tech/upstream-medical-technologies-tips-into-liquidation",
+   "p": "NBR",
+   "t": "Upstream Medical Technologies tips into liquidation",
+   "d": "2025-09-02",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ups-2": {
+   "u": "https://www.nbr.co.nz/business/upstream-medical-technologies-raises-1-9m-in-latest-round",
+   "p": "NBR",
+   "t": "Upstream Medical Technologies raises $1.9m in latest round",
+   "d": "2019-05-13",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ups-3": {
+   "u": "https://www.pressreader.com/new-zealand/the-press/20171115/281818579119438",
+   "p": "The Press",
+   "t": "Upstream heartened by $750k fundraising",
+   "d": "2017-11-15",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "nano-1": {
+   "u": "https://www.nbr.co.nz/tech/administrators-get-multiple-offers-for-nanotech-company-nanolayr",
+   "p": "NBR",
+   "t": "Administrators get multiple offers for nanoLayr",
+   "d": "2025-11-11",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "nano-2": {
+   "u": "https://www.scoop.co.nz/stories/BU2004/S00147.htm",
+   "p": "Scoop (company release)",
+   "t": "Movac invests in Revolution Fibres",
+   "d": "2020-04",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "nano-3": {
+   "u": "https://www.rnz.co.nz/news/business/574769/textile-firm-nanolayr-placed-in-voluntary-administration",
+   "p": "RNZ",
+   "t": "NanoLayr placed in voluntary administration",
+   "d": "2025-10-02",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "adv-a": {
+   "u": "https://www.advancednavigation.com/news/advanced-navigation-raises-20-million-to-transform-robotics-and-autonomous-vehicles/",
+   "p": "Advanced Navigation",
+   "t": "Advanced Navigation raises $20 million to transform robotics and autonomous vehicles",
+   "d": "2019-11-26",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-a": {
+   "u": "https://techcrunch.com/2017/05/01/airwallex-tencent-series-a-mastercard-sequoia-china/",
+   "p": "TechCrunch",
+   "t": "Airwallex raises $13M led by Tencent",
+   "d": "2017-05-01",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-b": {
+   "u": "https://www.airwallex.com/global/newsroom/series-b-closing-80m",
+   "p": "Airwallex",
+   "t": "Airwallex closes Series B fundraising with US$80m",
+   "d": "2018-07-03",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-c": {
+   "u": "https://airwallex.com/newsroom/airwallex-unicorn-series-C-DST-100m",
+   "p": "Airwallex",
+   "t": "Airwallex confirmed as latest fintech unicorn following Series C",
+   "d": "2019-03-26",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-d": {
+   "u": "https://www.airwallex.com/newsroom/airwallex-closes-usd160m-in-record-fundraising-round-to-date",
+   "p": "Airwallex",
+   "t": "Airwallex closes US$160M in record fundraising round to date",
+   "d": "2020-04-16",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-d2": {
+   "u": "https://www.airwallex.com/newsroom/airwallexs-extended-series-d-fundraising-brings-total-round-to-usd200m",
+   "p": "Airwallex",
+   "t": "Extended Series D brings total round to US$200M",
+   "d": "2020-09-29",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-d3": {
+   "u": "https://www.airwallex.com/newsroom/airwallexs-latest-capital-puts-valuation-at-usd-2-6-billion",
+   "p": "Airwallex",
+   "t": "Latest capital puts valuation at US$2.6 billion",
+   "d": "2021-03-24",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-e": {
+   "u": "https://www.airwallex.com/newsroom/airwallex-raised-usd200-million-series-e-funding-round-led-by-lone-pine",
+   "p": "Airwallex",
+   "t": "Airwallex raised US$200 million Series E led by Lone Pine",
+   "d": "2021-09-20",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-e1": {
+   "u": "https://www.airwallex.com/global/newsroom/airwallex-raises-additional-usd100-million-in-series-e1-led-by-lone-pine",
+   "p": "Airwallex",
+   "t": "Airwallex raises additional US$100 million in Series E1",
+   "d": "2021-11-18",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-e2": {
+   "u": "https://www.airwallex.com/newsroom/airwallex-sustains-ususd5-5-bn-valuation-with-ususd100-m-series-e-extension",
+   "p": "Airwallex",
+   "t": "Airwallex sustains valuation with US$100m Series E extension",
+   "d": "2022-10-11",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "awx-g": {
+   "u": "https://airwallex.com/newsroom/awx-raises-usd330m-series-g-at-usd8b-valuation-establishes-sf-as-dual-global-hq",
+   "p": "Airwallex",
+   "t": "Airwallex raises US$330M Series G at US$8B valuation",
+   "d": "2025-12-08",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "wine-g": {
+   "u": "https://gazette.govt.nz/notice/id/2025-al6621",
+   "p": "New Zealand Gazette",
+   "t": "Appointment of liquidators: Winely Limited",
+   "d": "2025-11-17",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "fut-g": {
+   "u": "https://gazette.govt.nz/notice/id/2025-al7484",
+   "p": "New Zealand Gazette",
+   "t": "Appointment of liquidators: Futureverse Corporation Limited",
+   "d": "2025-12-23",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "fut-ga": {
+   "u": "https://gazette.govt.nz/notice/id/2025-aa5546",
+   "p": "New Zealand Gazette",
+   "t": "Administrators appointed: Futureverse Corporation Limited",
+   "d": "2025-10-01",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "fut-oc": {
+   "u": "https://opencorporates.com/companies/nz/6038871",
+   "p": "OpenCorporates",
+   "t": "Futureverse Corporation Limited (company record)",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ubco-fw": {
+   "u": "https://www.farmersweekly.co.nz/?p=56615",
+   "p": "Farmers Weekly",
+   "t": "UBCO raises minimum $35m in Series B",
+   "d": "2023-01-25",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ubco-s21": {
+   "u": "https://www.scoop.co.nz/stories/BU2109/S00584.htm",
+   "p": "Scoop (company release)",
+   "t": "UBCO jump starts Series B with USD$10m committed",
+   "d": "2021-09",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ubco-nzh21": {
+   "u": "https://nzherald.co.nz/business/kiwi-e-motorbike-maker-ubco-raises-14m-teases-new-models/DU3VPE4MA5NZR3GQN3S2WPHXPA",
+   "p": "NZ Herald",
+   "t": "Kiwi e-motorbike maker Ubco raises $14m",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ubco-snow": {
+   "u": "https://snowballeffect.co.nz/articles/ubco-bikes-are-rolling-ahead-with-a-fourth-capital-raise-with-snowball",
+   "p": "Snowball Effect",
+   "t": "UBCO Bikes rolling ahead with a fourth capital raise",
+   "d": "2021-03-23",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ubco-wh19": {
+   "u": "https://www.pressreader.com/new-zealand/weekend-herald/20191109/282355451558102",
+   "p": "Weekend Herald",
+   "t": "Electric motorbike maker raises another $5.2m",
+   "d": "2019-11-09",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ubco-nbr19": {
+   "u": "https://www.nbr.co.nz/business/gd1-leads-ubcos-5-5m-round",
+   "p": "NBR",
+   "t": "GD1 leads Ubco’s $5.5m round",
+   "d": "2019-11-08",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "ubco-s20": {
+   "u": "https://www.scoop.co.nz/stories/BU2002/S00355.htm",
+   "p": "Scoop (company release)",
+   "t": "UBCO launches NZ$2m capital raise extension",
+   "d": "2020-02",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "nyr-a": {
+   "u": "https://www.prnewswire.com/news-releases/nyriad-ltd-closes-us85-million-series-a-financing-round-300593962.html",
+   "p": "PR Newswire (company release)",
+   "t": "Nyriad closes US$8.5 million Series A",
+   "d": "2018-02-06",
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "rel-hbt18": {
+   "u": "https://nzherald.co.nz/hawkes-bay-today/news/hawkes-bay-tech-firm-re-leased-agrees-23m-global-expansion-deal/5P56HYUAOBQIW2QKF4NF2ZQ5AE",
+   "p": "Hawke's Bay Today",
+   "t": "Re-Leased agrees $2.3m global expansion deal",
+   "d": null,
+   "r": "2026-12-23",
+   "a": "page read"
+  },
+  "cont-3": {
+   "u": "https://itbrief.co.nz/story/contented-raises-nzd-4-1m-to-fuel-ai-expansion",
+   "p": "IT Brief NZ",
+   "t": "Contented raises NZD $4.1m",
+   "d": "2026-02-12",
+   "r": "2026-12-23",
+   "a": "page read"
+  }
+ }
+}

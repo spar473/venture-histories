@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One venture",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "country", "city", "founded", "founded_sources", "group", "what", "industry", "status", "rounds", "events", "conflicts", "unknown", "total_is_minimum", "early_rounds_missing", "stopped_on"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "country": { "enum": ["NZ", "AU"] },
+    "city": { "type": "string", "minLength": 1 },
+    "place": { "description": "Shown instead of the city and country when a venture is in more than one place", "type": "string", "minLength": 1 },
+    "founded": { "type": ["integer", "null"] },
+    "founded_sources": { "type": "array", "items": { "type": "string" } },
+    "group": { "type": "string" },
+    "what": { "type": "string", "minLength": 1 },
+    "industry": { "type": "string", "minLength": 1 },
+    "status": { "type": "string", "minLength": 1 },
+    "rounds": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/round" } },
+    "events": { "type": "array", "items": { "$ref": "#/$defs/event" } },
+    "conflicts": { "type": "array", "items": { "type": "string" } },
+    "unknown": { "type": "array", "items": { "type": "string" } },
+    "total_is_minimum": { "type": "boolean" },
+    "total_note": { "description": "One line under the total, when a source says more than the rounds here add up to", "type": "string", "minLength": 1 },
+    "early_rounds_missing": { "type": "boolean" },
+    "stopped_on": { "type": ["string", "null"] },
+    "facts_as_of": { "description": "When this venture's facts were gathered. Left out when it is the date in data/facts_as_of.json", "type": "string" }
+  },
+  "$defs": {
+    "money": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+    "currency": { "description": "'not stated' means the report prints only $. Such an amount is never converted or added up", "enum": ["USD", "NZD", "AUD", "GBP", "not stated", null] },
+    "round": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "date", "date_precision", "label", "amount_m", "currency", "usd_m", "usd_basis", "lead", "valuation_m", "valuation_currency", "valuation_is_minimum", "counts_in_total", "note", "sources", "human_checked"],
+      "properties": {
+        "id": { "type": "string" },
+        "date": { "type": "string" },
+        "date_precision": { "enum": ["day", "month", "year"] },
+        "label": { "type": "string", "minLength": 1 },
+        "amount_m": { "$ref": "#/$defs/money" },
+        "currency": { "$ref": "#/$defs/currency" },
+        "usd_m": { "$ref": "#/$defs/money" },
+        "usd_basis": { "enum": ["stated", "converted", null] },
+        "usd_rate": { "description": "US dollars for one unit of the currency, on the day of the round. Left out when the day isn't known: the yearly average is used instead", "type": "number", "exclusiveMinimum": 0 },
+        "usd_rate_from": { "description": "The central bank that published usd_rate", "enum": ["Reserve Bank of New Zealand", "Reserve Bank of Australia", "European Central Bank"] },
+        "lead": { "type": ["string", "null"] },
+        "lead_note": { "description": "Why this investor may not have led the round", "type": "string", "minLength": 1 },
+        "valuation_m": { "$ref": "#/$defs/money" },
+        "valuation_currency": { "$ref": "#/$defs/currency" },
+        "valuation_currency_assumed": { "type": "boolean" },
+        "valuation_is_minimum": { "type": "boolean" },
+        "counts_in_total": { "type": "boolean" },
+        "may_be_in_a_later_round": { "description": "Counted, but perhaps part of a later round that is counted too", "type": "boolean" },
+        "note": { "type": ["string", "null"] },
+        "sources": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } },
+        "human_checked": { "type": "boolean" }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "date", "date_precision", "types", "text", "sources", "human_checked"],
+      "properties": {
+        "id": { "type": "string" },
+        "date": { "type": ["string", "null"] },
+        "date_precision": { "enum": ["day", "month", "year", "unknown"] },
+        "types": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": { "enum": ["closure", "receivership", "administration", "liquidation", "sale", "funding", "valuation", "company_news"] }
+        },
+        "text": { "type": "string", "minLength": 1 },
+        "sources": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string" } },
+        "human_checked": { "type": "boolean" }
+      }
+    }
+  }
+}

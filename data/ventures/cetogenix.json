@@ -1,0 +1,97 @@
+{
+  "id": "cetogenix",
+  "name": "Cetogenix",
+  "country": "NZ",
+  "city": "Rotorua",
+  "founded": 2022,
+  "founded_sources": [
+    "cet-nzm",
+    "cet-nzh"
+  ],
+  "group": "no-series-found",
+  "what": "Turns organic waste into renewable gas and other products.",
+  "industry": "Climate tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "cetogenix-r1",
+      "date": "2022-07-07",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 4.5,
+      "currency": "NZD",
+      "usd_m": 2.78,
+      "usd_basis": "converted",
+      "usd_rate": 0.61843,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Pacific Channel",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "cet-cet1",
+        "cet-bd",
+        "cet-nbr22",
+        "cet-nzm"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "cetogenix-e1",
+      "date": "2024-05-20",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Was reported to be raising US$4.5m in a Series A. NBR said in November 2024 that it had found a lead investor. No report says it closed.",
+      "sources": [
+        "cet-nbr24",
+        "cet-nbr",
+        "cet-araake",
+        "cet-nbr23m"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "cetogenix-e2",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Ara Ake, an energy innovation centre, gave it a $1m loan. A loan is not a round, so it is not counted.",
+      "sources": [
+        "cet-loan"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "cetogenix-e3",
+      "date": "2026-05-19",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Won a NZ$23m UK water project with its partners. This is project funding, not an investment in the company.",
+      "sources": [
+        "cet-own23",
+        "cet-nzh"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "The seed is $4.5m in reports at the time. A 2024 NZ Manufacturer story gives it as NZ$4.8m. That is where the currency comes from.",
+    "Founded 2022 (NZ Manufacturer, NZ Herald) or spun out in 2021 (BusinessDesk). 2022 is used here."
+  ],
+  "unknown": [
+    "Whether any of the Series A money has come in"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

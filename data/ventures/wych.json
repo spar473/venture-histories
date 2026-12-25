@@ -1,0 +1,79 @@
+{
+  "id": "wych",
+  "name": "Wych",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2018,
+  "founded_sources": [
+    "wych-wych1"
+  ],
+  "group": "no-series-found",
+  "what": "Lets banks and money apps share customer data safely.",
+  "industry": "Fintech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "wych-r1",
+      "date": "2025-09-03",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 1.5,
+      "currency": "NZD",
+      "usd_m": 0.88,
+      "usd_basis": "converted",
+      "usd_rate": 0.58685,
+      "usd_rate_from": "European Central Bank",
+      "lead": "New Zealand FinTech Fund",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "wych-nbr",
+        "wych-aft",
+        "wych-wych1",
+        "wych-nzvcpress"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "wych-e1",
+      "date": "2021-05-20",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Began what it called its first capital raise. No report says how much it raised.",
+      "sources": [
+        "wych-scoop21"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "wych-e2",
+      "date": "2025-08-18",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Booster Innovation Fund announced an investment of $150,000. It is named as an investor in the NZ$1.5m round.",
+      "sources": [
+        "wych-nzx"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Startup Daily says the founder paid for the business until the 2025 round. A 2021 company release says it was starting its first raise."
+  ],
+  "unknown": [
+    "Whether the 2021 raise brought in any money",
+    "Whether a crowd raise that was still open in September 2025 added to the round"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

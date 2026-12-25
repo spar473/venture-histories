@@ -1,0 +1,94 @@
+{
+  "NZD": {
+    "2014": {
+      "rate": 0.83088,
+      "basis": "average of the year"
+    },
+    "2016": {
+      "rate": 0.69776,
+      "basis": "average of the year"
+    },
+    "2017": {
+      "rate": 0.71096,
+      "basis": "average of the year"
+    },
+    "2018": {
+      "rate": 0.69211,
+      "basis": "average of the year"
+    },
+    "2019": {
+      "rate": 0.65886,
+      "basis": "average of the year"
+    },
+    "2020": {
+      "rate": 0.65046,
+      "basis": "average of the year"
+    },
+    "2021": {
+      "rate": 0.70721,
+      "basis": "average of the year"
+    },
+    "2022": {
+      "rate": 0.63536,
+      "basis": "average of the year"
+    },
+    "2023": {
+      "rate": 0.61394,
+      "basis": "average of the year"
+    },
+    "2024": {
+      "rate": 0.60548,
+      "basis": "average of the year"
+    },
+    "2025": {
+      "rate": 0.58184,
+      "basis": "average of the year"
+    },
+    "2026": {
+      "rate": 0.5774,
+      "basis": "average of the year so far"
+    }
+  },
+  "AUD": {
+    "2017": {
+      "rate": 0.76686,
+      "basis": "average of the year"
+    },
+    "2018": {
+      "rate": 0.74785,
+      "basis": "average of the year"
+    },
+    "2019": {
+      "rate": 0.69516,
+      "basis": "average of the year"
+    },
+    "2020": {
+      "rate": 0.6906,
+      "basis": "average of the year"
+    },
+    "2021": {
+      "rate": 0.75145,
+      "basis": "average of the year"
+    },
+    "2022": {
+      "rate": 0.6947,
+      "basis": "average of the year"
+    },
+    "2023": {
+      "rate": 0.66441,
+      "basis": "average of the year"
+    },
+    "2024": {
+      "rate": 0.66032,
+      "basis": "average of the year"
+    },
+    "2025": {
+      "rate": 0.64491,
+      "basis": "average of the year"
+    },
+    "2026": {
+      "rate": 0.6978,
+      "basis": "average of the year so far"
+    }
+  }
+}

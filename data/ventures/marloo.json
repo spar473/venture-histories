@@ -1,0 +1,89 @@
+{
+  "id": "marloo",
+  "name": "Marloo",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2024,
+  "founded_sources": [
+    "marl-0"
+  ],
+  "group": "seeded-2024-26",
+  "what": "An AI assistant for financial advisers.",
+  "industry": "Fintech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "marloo-r3",
+      "date": "2024-04",
+      "date_precision": "month",
+      "label": "Pre-seed",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Blackbird says it led this round. It gives no amount.",
+      "sources": [
+        "marl-b"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "marloo-r1",
+      "date": "2025-09-09",
+      "date_precision": "day",
+      "label": "Pre-seed",
+      "amount_m": 4.2,
+      "currency": "AUD",
+      "usd_m": 2.7,
+      "usd_basis": "stated",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Blackbird calls this US$2.7m round a seed.",
+      "sources": [
+        "marl-0",
+        "marl-b"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "marloo-r2",
+      "date": "2026-04-28",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 10,
+      "currency": "USD",
+      "usd_m": 10,
+      "usd_basis": "stated",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "marl-te",
+        "marl-1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "The September 2025 round is a pre-seed in Startup Daily and a seed in Blackbird’s own blog, which calls an earlier 2024 round the pre-seed."
+  ],
+  "unknown": [
+    "Amount of the April 2024 round",
+    "Revenue"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

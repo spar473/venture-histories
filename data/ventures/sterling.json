@@ -1,0 +1,48 @@
+{
+  "id": "sterling",
+  "name": "Sterling",
+  "country": "NZ",
+  "city": "Wellington",
+  "founded": 2025,
+  "founded_sources": [
+    "ster-sd"
+  ],
+  "group": "seeded-2024-26",
+  "what": "Automates invoices, reconciliations and month-end for finance teams.",
+  "industry": "Fintech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "sterling-r1",
+      "date": "2026-08-14",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 3.8,
+      "currency": "NZD",
+      "usd_m": 2.24,
+      "usd_basis": "converted",
+      "usd_rate": 0.58889,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "ster-gz",
+        "ster-1",
+        "ster-2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [],
+  "unknown": [
+    "Revenue"
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

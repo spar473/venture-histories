@@ -1,0 +1,92 @@
+{
+  "format": "venture-histories/1",
+  "gathered_on": "2026-12-23",
+  "gathered_by": "Public reports, linked beside each fact",
+  "revised_on": "2026-12-25",
+  "caveats": [
+    "Each venture’s city, industry and description come from general reading, not from one report. So does an “active” status.",
+    "Dates are when a round was reported, unless a note says otherwise. A year alone counts as 1 July and a month alone as the 15th, so “roughly” can be about 6 months out, or a year when both dates are only years.",
+    "“About” means the amount was converted to US dollars at a central bank’s rate for that day (or the last working day before it), or that year’s average when the day isn’t known. The company may have been paid at another rate, so don’t quote it as the company’s own figure.",
+    "Some reports print only $. Those amounts are left out of totals, unless a note says which dollars they are.",
+    "Total raised includes convertible notes and crowd raises. It leaves out grants, loans, and shares sold by existing holders.",
+    "Reports don’t always say whether a valuation includes the new money.",
+    "Time between rounds skips extensions and rounds without a series name.",
+    "“Raised a similar amount early on” is matched only on money raised. A live venture needs at least a year more of history than the one it is shown beside. Closed ones don’t, so they appear more often than they otherwise would.",
+    "Some source titles are shortened. A few notes name a source with no link, and say so."
+  ],
+  "groups": [
+    {
+      "id": "series-c-plus",
+      "name": "Reached Series C or later"
+    },
+    {
+      "id": "growing",
+      "name": "Raised a Series A or B"
+    },
+    {
+      "id": "seeded-2024-26",
+      "name": "NZ seed rounds, 2024 to 2026"
+    },
+    {
+      "id": "no-series-found",
+      "name": "Still going, no Series A found"
+    },
+    {
+      "id": "stopped",
+      "name": "Closed, sold or in administration"
+    }
+  ],
+  "venture_order": [
+    "halter",
+    "crimson",
+    "re-leased",
+    "heidi",
+    "q-ctrl",
+    "neara",
+    "airwallex",
+    "harrison-ai",
+    "morse-micro",
+    "advanced-navigation",
+    "hnry",
+    "partly",
+    "tracksuit",
+    "dawn-aerospace",
+    "ivo",
+    "first-aml",
+    "ideally",
+    "hectre",
+    "contented",
+    "sterling",
+    "exaba",
+    "seascape",
+    "count",
+    "marloo",
+    "nextwork",
+    "drumbeat",
+    "captivate",
+    "heartlab",
+    "upstock",
+    "wellumio",
+    "scentian-bio",
+    "wych",
+    "kea-aerospace",
+    "energybank",
+    "cetogenix",
+    "respiraq",
+    "carepatron",
+    "immersve",
+    "jasper",
+    "vidapp",
+    "supie",
+    "sunfed",
+    "ubco",
+    "winely",
+    "opum",
+    "futureverse",
+    "nyriad",
+    "argo-navis",
+    "upstream",
+    "nanolayr",
+    "aether"
+  ]
+}

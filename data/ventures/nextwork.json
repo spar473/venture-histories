@@ -1,0 +1,85 @@
+{
+  "id": "nextwork",
+  "name": "NextWork",
+  "country": "NZ",
+  "city": "Founded in NZ, moving to Austin",
+  "founded": 2021,
+  "founded_sources": [
+    "next-ice"
+  ],
+  "group": "seeded-2024-26",
+  "what": "Teaches practical AI skills through real projects.",
+  "industry": "Education",
+  "status": "Active, moving to the US",
+  "rounds": [
+    {
+      "id": "nextwork-r1",
+      "date": "2024-04-19",
+      "date_precision": "day",
+      "label": "Pre-seed",
+      "amount_m": 2.3,
+      "currency": "NZD",
+      "usd_m": 1.35,
+      "usd_basis": "converted",
+      "usd_rate": 0.58665,
+      "usd_rate_from": "Reserve Bank of New Zealand",
+      "lead": "GD1",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "next-0",
+        "next-rnz",
+        "next-os"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "nextwork-r2",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 4.45,
+      "currency": "USD",
+      "usd_m": 4.45,
+      "usd_basis": "stated",
+      "lead": "Shakti VC",
+      "valuation_m": 24.4,
+      "valuation_currency": "not stated",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "next-1",
+        "next-nbr26"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "nextwork-e1",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "More than 190,000 learners since launch in 2024. The company’s own figure.",
+      "sources": [
+        "next-1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Icehouse Ventures says it was founded in 2021. The company’s 2026 release says it launched in 2024. NBR says it was founded in 2023."
+  ],
+  "unknown": [
+    "Revenue"
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

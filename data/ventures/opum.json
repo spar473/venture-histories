@@ -1,0 +1,121 @@
+{
+  "id": "opum",
+  "name": "Opum Technologies",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2016,
+  "founded_sources": [
+    "opum-2"
+  ],
+  "group": "stopped",
+  "what": "A wearable sensor that measures knee movement.",
+  "industry": "Health tech",
+  "status": "Entered liquidation",
+  "rounds": [
+    {
+      "id": "opum-r1",
+      "date": "2019",
+      "date_precision": "year",
+      "label": "Seed",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The government-backed Aspire fund first invested in 2019.",
+      "sources": [
+        "opum-1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "opum-r2",
+      "date": "2022-12",
+      "date_precision": "month",
+      "label": "Second raise",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "WNT Ventures put in just over NZ$1.6m across both raises.",
+      "sources": [
+        "opum-1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "opum-e4",
+      "date": "2021-10-20",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Its founder said it had raised about $5m of seed money so far.",
+      "sources": [
+        "opum-nzh21"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "opum-e1",
+      "date": "2023-07-25",
+      "date_precision": "day",
+      "types": [
+        "receivership"
+      ],
+      "text": "Receivers appointed.",
+      "sources": [
+        "opum-2",
+        "opum-gz-r"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "opum-e3",
+      "date": "2023-09-29",
+      "date_precision": "day",
+      "types": [
+        "sale"
+      ],
+      "text": "The receivers sold the business for $950,000. They didn’t name the buyer.",
+      "sources": [
+        "opum-rec",
+        "opum-2"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "opum-e2",
+      "date": "2023-12-14",
+      "date_precision": "day",
+      "types": [
+        "liquidation"
+      ],
+      "text": "Liquidators appointed.",
+      "sources": [
+        "opum-2",
+        "opum-gz-l"
+      ],
+      "human_checked": true
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "Size of both rounds"
+  ],
+  "total_is_minimum": true,
+  "total_note": "Its founder said about $5m by October 2021.",
+  "early_rounds_missing": true,
+  "stopped_on": "2023-07-25"
+}

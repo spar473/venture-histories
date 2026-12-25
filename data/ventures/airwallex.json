@@ -1,0 +1,362 @@
+{
+  "id": "airwallex",
+  "name": "Airwallex",
+  "country": "AU",
+  "city": "Melbourne",
+  "founded": 2015,
+  "founded_sources": [
+    "awx-w"
+  ],
+  "group": "series-c-plus",
+  "what": "Business accounts, cards and payments across borders.",
+  "industry": "Fintech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "airwallex-r1",
+      "date": "2016-07-05",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 3,
+      "currency": "USD",
+      "usd_m": 3,
+      "usd_basis": "stated",
+      "lead": "Gobi Partners",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company called it a pre-Series A. It is listed as the seed because it was the first round.",
+      "sources": [
+        "awx-m",
+        "awx-a",
+        "awx-s"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-r2",
+      "date": "2017-05-01",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 13,
+      "currency": "USD",
+      "usd_m": 13,
+      "usd_basis": "stated",
+      "lead": "Tencent",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "awx-a",
+        "awx-m"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-r3",
+      "date": "2017-12-13",
+      "date_precision": "day",
+      "label": "Series A extension",
+      "amount_m": 6,
+      "currency": "USD",
+      "usd_m": 6,
+      "usd_basis": "stated",
+      "lead": "Square Peg",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "awx-b",
+        "awx-m",
+        "awx-a2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-r4",
+      "date": "2018-07-03",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 80,
+      "currency": "USD",
+      "usd_m": 80,
+      "usd_basis": "stated",
+      "lead": "Tencent and Sequoia China",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company release names no lead. TechCrunch says Tencent and Sequoia China led.",
+      "sources": [
+        "awx-b",
+        "awx-m",
+        "awx-w",
+        "awx-tc18"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-r5",
+      "date": "2019-03-26",
+      "date_precision": "day",
+      "label": "Series C",
+      "amount_m": 100,
+      "currency": "USD",
+      "usd_m": 100,
+      "usd_basis": "stated",
+      "lead": "DST Global",
+      "valuation_m": 1000,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": true,
+      "counts_in_total": true,
+      "note": "Valuation stated only as over US$1 billion.",
+      "sources": [
+        "awx-c",
+        "awx-m",
+        "awx-w"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "airwallex-r6",
+      "date": "2020-04-16",
+      "date_precision": "day",
+      "label": "Series D",
+      "amount_m": 160,
+      "currency": "USD",
+      "usd_m": 160,
+      "usd_basis": "stated",
+      "lead": "ANZi Ventures and Salesforce Ventures",
+      "lead_note": "co-leads in one report, no lead named in the release",
+      "valuation_m": 1800,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The release says new investors, including ANZi Ventures and Salesforce Ventures, put in most of the money. Global Venturing says those two co-led. The valuation is not in the release.",
+      "sources": [
+        "awx-d",
+        "awx-m",
+        "awx-gv20"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-r7",
+      "date": "2020-09-29",
+      "date_precision": "day",
+      "label": "Series D extension",
+      "amount_m": 40,
+      "currency": "USD",
+      "usd_m": 40,
+      "usd_basis": "stated",
+      "lead": null,
+      "valuation_m": 1800,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The release names no lead. The aggregator names Hedosophia and Skip Capital. The valuation comes from a news report, not the release.",
+      "sources": [
+        "awx-d2",
+        "awx-m",
+        "awx-scmp"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-r8",
+      "date": "2021-03-24",
+      "date_precision": "day",
+      "label": "Series D extension",
+      "amount_m": 100,
+      "currency": "USD",
+      "usd_m": 100,
+      "usd_basis": "stated",
+      "lead": "Greenoaks",
+      "valuation_m": 2600,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "awx-d3",
+        "awx-m"
+      ],
+      "human_checked": true
+    },
+    {
+      "id": "airwallex-r9",
+      "date": "2021-09-20",
+      "date_precision": "day",
+      "label": "Series E",
+      "amount_m": 200,
+      "currency": "USD",
+      "usd_m": 200,
+      "usd_basis": "stated",
+      "lead": "Lone Pine Capital",
+      "valuation_m": 4000,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "awx-e",
+        "awx-m"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-r10",
+      "date": "2021-11-18",
+      "date_precision": "day",
+      "label": "Series E extension",
+      "amount_m": 100,
+      "currency": "USD",
+      "usd_m": 100,
+      "usd_basis": "stated",
+      "lead": "Lone Pine Capital",
+      "valuation_m": 5500,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "awx-e1",
+        "awx-m",
+        "awx-w"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-r11",
+      "date": "2022-10-11",
+      "date_precision": "day",
+      "label": "Series E extension",
+      "amount_m": 100,
+      "currency": "USD",
+      "usd_m": 100,
+      "usd_basis": "stated",
+      "lead": null,
+      "valuation_m": 5600,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The release names no lead. The aggregator names HSG and Square Peg.",
+      "sources": [
+        "awx-e2",
+        "awx-m",
+        "awx-w"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-r12",
+      "date": "2025-05-21",
+      "date_precision": "day",
+      "label": "Series F",
+      "amount_m": 150,
+      "currency": "USD",
+      "usd_m": 150,
+      "usd_basis": "stated",
+      "lead": "Square Peg",
+      "valuation_m": 6200,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Announced as US$300m, of which US$150m was existing shareholders selling, which brings the company no money, so US$150m is added here. The release names no lead. Capital Brief quotes a Square Peg partner saying it led.",
+      "sources": [
+        "awx-f",
+        "awx-m",
+        "awx-cb"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-r13",
+      "date": "2025-12-08",
+      "date_precision": "day",
+      "label": "Series G",
+      "amount_m": 330,
+      "currency": "USD",
+      "usd_m": 330,
+      "usd_basis": "stated",
+      "lead": "Addition",
+      "valuation_m": 8000,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "awx-g",
+        "awx-m",
+        "awx-w"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-r14",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "label": "Series H",
+      "amount_m": 320,
+      "currency": "USD",
+      "usd_m": 320,
+      "usd_basis": "stated",
+      "lead": "Addition",
+      "valuation_m": 11000,
+      "valuation_currency": "USD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "awx-h"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "airwallex-e1",
+      "date": "2022-10-11",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Running totals in the company’s own releases match the rounds listed here: US$102m after the Series B, over US$200m after the Series C, over US$400m after September 2020, US$802m after November 2021 and over US$900m after October 2022.",
+      "sources": [
+        "awx-b",
+        "awx-c",
+        "awx-d2",
+        "awx-e1",
+        "awx-e2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "airwallex-e2",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "US$1.3 billion in annualised revenue, reached in March 2026, up 74% in a year. The company’s own figure.",
+      "sources": [
+        "awx-h"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Company releases name no lead for the 2018 Series B, the September 2020 and October 2022 extensions, or the Series F. News reports name leads for the Series B and the Series F, which are used here. None was found for the other two.",
+    "The October 2022 release now gives the valuation as US$5.6 billion. Reports at the time said US$5.5 billion.",
+    "The company’s releases don’t give the April and September 2020 valuations. They come from news reports and an aggregator."
+  ],
+  "unknown": [],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}

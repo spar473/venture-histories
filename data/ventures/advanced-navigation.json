@@ -1,0 +1,130 @@
+{
+  "id": "advanced-navigation",
+  "name": "Advanced Navigation",
+  "country": "AU",
+  "city": "Sydney",
+  "founded": 2012,
+  "founded_sources": [
+    "adv-bna"
+  ],
+  "group": "series-c-plus",
+  "what": "Navigation systems that work without GPS.",
+  "industry": "Aerospace and defence",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "advanced-navigation-r1",
+      "date": "2019-11-26",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 20,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Main Sequence (CSIRO Innovation Fund)",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Brick & Mortar Ventures and In-Q-Tel also took part.",
+      "sources": [
+        "adv-a"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "advanced-navigation-r2",
+      "date": "2022-11-17",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 68,
+      "currency": "USD",
+      "usd_m": 68,
+      "usd_basis": "stated",
+      "lead": "KKR",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The release says total funding passed US$85m with this round.",
+      "sources": [
+        "adv-b",
+        "adv-b22"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "advanced-navigation-r3",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "label": "Series C",
+      "amount_m": 158,
+      "currency": "AUD",
+      "usd_m": 110,
+      "usd_basis": "stated",
+      "lead": "Airtree",
+      "valuation_m": 1000,
+      "valuation_currency": "AUD",
+      "valuation_is_minimum": true,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "adv-c",
+        "adv-f",
+        "adv-c110"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "advanced-navigation-e1",
+      "date": "2017",
+      "date_precision": "year",
+      "types": [
+        "funding"
+      ],
+      "text": "Early investment from Our Innovation Fund, before the Series A. Amount not found.",
+      "sources": [
+        "adv-a",
+        "adv-oif"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "advanced-navigation-e3",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "types": [
+        "valuation"
+      ],
+      "text": "Valued above A$1 billion after the Series C.",
+      "sources": [
+        "adv-f",
+        "adv-u"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "advanced-navigation-e2",
+      "date": "2026-06-01",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Reported revenue of A$57.7m for the year to June 2025, up from A$33.3m.",
+      "sources": [
+        "adv-f"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "Amount of the early Our Innovation Fund investment",
+    "Exact valuation"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null
+}

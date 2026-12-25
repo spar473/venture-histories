@@ -1,0 +1,151 @@
+{
+  "id": "heidi",
+  "name": "Heidi",
+  "country": "AU",
+  "city": "Melbourne",
+  "founded": 2021,
+  "founded_sources": [
+    "heidi-b",
+    "heidi-c"
+  ],
+  "group": "series-c-plus",
+  "what": "An AI scribe that writes clinical notes for doctors.",
+  "industry": "Health tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "heidi-r1",
+      "date": "2021-08-24",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 5,
+      "currency": "AUD",
+      "usd_m": 3.62,
+      "usd_basis": "converted",
+      "usd_rate": 0.7234,
+      "usd_rate_from": "Reserve Bank of Australia",
+      "lead": "Blackbird",
+      "valuation_m": 20,
+      "valuation_currency": "AUD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "heidi-c",
+        "heidi-s"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "heidi-r2",
+      "date": "2023-10-26",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 10,
+      "currency": "AUD",
+      "usd_m": 6.28,
+      "usd_basis": "converted",
+      "usd_rate": 0.6278,
+      "usd_rate_from": "Reserve Bank of Australia",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "heidi-b",
+        "heidi-c",
+        "heidi-a",
+        "heidi-a2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "heidi-r3",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "label": "Series A top-up",
+      "amount_m": 27,
+      "currency": "AUD",
+      "usd_m": 16.6,
+      "usd_basis": "stated",
+      "lead": "Headline",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "heidi-b",
+        "heidi-c",
+        "heidi-a3"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "heidi-r4",
+      "date": "2025-10-06",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 98,
+      "currency": "AUD",
+      "usd_m": 65,
+      "usd_basis": "stated",
+      "lead": "Point72",
+      "valuation_m": 704,
+      "valuation_currency": "AUD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "heidi-b",
+        "heidi-c",
+        "heidi-b2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "heidi-r5",
+      "date": "2026-09-22",
+      "date_precision": "day",
+      "label": "Series C",
+      "amount_m": 140,
+      "currency": "AUD",
+      "usd_m": 100,
+      "usd_basis": "stated",
+      "lead": "Blackbird",
+      "valuation_m": 1260,
+      "valuation_currency": "AUD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "A US$240m growth facility from General Catalyst was announced with it and isn’t counted here.",
+      "sources": [
+        "heidi-c"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "heidi-e1",
+      "date": "2026-11-05",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Startup Daily reported that Heidi was cutting about 18% of its staff, and that two of its three cofounders were preparing to leave.",
+      "sources": [
+        "heidi-cut"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Founded 2021 (Startup Daily) or 2019 (Wikipedia). No link to the Wikipedia page was kept."
+  ],
+  "unknown": [],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null
+}
