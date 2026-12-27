@@ -1,0 +1,67 @@
+{
+  "id": "foundry-lab",
+  "name": "Foundry Lab",
+  "country": "NZ",
+  "city": "Wellington",
+  "founded": null,
+  "founded_sources": [],
+  "group": "growing",
+  "what": "Makes microwave casting technology for producing metal parts the same day.",
+  "industry": "Advanced materials",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "foundry-lab-r1",
+      "date": "2020-03",
+      "date_precision": "month",
+      "label": "Seed",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The source gives no amount.",
+      "sources": [
+        "foundry-lab-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "foundry-lab-r2",
+      "date": "2021-11-29",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 8,
+      "currency": "USD",
+      "usd_m": 8,
+      "usd_basis": "stated",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "foundry-lab-s1",
+        "foundry-lab-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [],
+  "unknown": [
+    "The year it was founded. NZ Herald says the founder began working on the idea in 2018, but gives no founding year",
+    "The amount and lead investor of the March 2020 seed round",
+    "Whether it has raised a Series B. A Callaghan Innovation page address mentions one, but the page could not be opened",
+    "Any funding news since November 2021"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-28"
+}

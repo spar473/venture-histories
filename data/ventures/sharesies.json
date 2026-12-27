@@ -1,0 +1,86 @@
+{
+  "id": "sharesies",
+  "name": "Sharesies",
+  "country": "NZ",
+  "city": "Wellington",
+  "founded": null,
+  "founded_sources": [],
+  "group": "series-c-plus",
+  "what": "Runs an online investment platform.",
+  "industry": "Fintech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "sharesies-r1",
+      "date": "2020-12",
+      "date_precision": "month",
+      "label": "Funding round",
+      "amount_m": 25,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The sources print only $ for this round.",
+      "sources": [
+        "sharesies-s4",
+        "sharesies-s1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "sharesies-r2",
+      "date": "2021-10-28",
+      "date_precision": "day",
+      "label": "Series C",
+      "amount_m": 50,
+      "currency": "NZD",
+      "usd_m": 35.9,
+      "usd_basis": "converted",
+      "usd_rate": 0.71801,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Amplo",
+      "valuation_m": 500,
+      "valuation_currency": "NZD",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "sharesies-s1",
+        "sharesies-s2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "sharesies-e1",
+      "date": null,
+      "date_precision": "unknown",
+      "types": [
+        "funding"
+      ],
+      "text": "Received $4m from Trade Me. The page shows no date and prints only $.",
+      "sources": [
+        "sharesies-s5"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "The year it was founded, on a page other than Wikipedia",
+    "The date of the raise in which Trade Me invested $4m, which NZ Herald puts at $5 million in all. It is left out of the rounds for that reason",
+    "Earlier money from Lightning Lab, Ice Angels and K1W1",
+    "Who led the December 2020 round",
+    "Any raise since October 2021",
+    "When it bought the equity management platform Orchestra"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-28"
+}

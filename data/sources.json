@@ -5039,5 +5039,261 @@
     "supports": [
       "Nyriad: Growth round 2020-10-29"
     ]
+  },
+  "foundry-lab-s1": {
+    "id": "foundry-lab-s1",
+    "url": "https://prnewswire.com/news-releases/foundry-lab-raises-us-8m-series-a-round-to-make-metal-casting-as-easy-as-a-microwave-dinner-301433107.html",
+    "publisher": "PR Newswire (company release)",
+    "title": "Foundry Lab raises US $8M Series A round to make metal casting as easy as a microwave dinner",
+    "published": "2021-11-29",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Foundry Lab: Series A 2021-11-29"
+    ]
+  },
+  "foundry-lab-s2": {
+    "id": "foundry-lab-s2",
+    "url": "https://nzherald.co.nz/business/microwaving-metal-peter-beck-backed-startup-foundry-lab-raises-12m/DDMSSMUL2F4WL2USGUCYWM2ZZU",
+    "publisher": "NZ Herald",
+    "title": "Microwaving metal: Peter Beck-backed startup Foundry Lab raises 12m",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Foundry Lab: Seed 2020-03"
+    ]
+  },
+  "foundry-lab-s3": {
+    "id": "foundry-lab-s3",
+    "url": "https://blackbird.vc/blog/investment-notes-foundry-lab",
+    "publisher": "Blackbird",
+    "title": "Investment Notes: Foundry Lab",
+    "published": "2021-11-30",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Foundry Lab: Series A 2021-11-29"
+    ]
+  },
+  "lawvu-s1": {
+    "id": "lawvu-s1",
+    "url": "https://www.insightpartners.com/ideas/lawvu-raises-17m-in-series-a-funding-led-by-insight-partners/",
+    "publisher": "Insight Partners",
+    "title": "LawVu raises $17M in Series A Funding Led by Insight Partners",
+    "published": "2021-08-09",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "LawVu: founded 2015",
+      "LawVu: Series A 2021-08-09"
+    ]
+  },
+  "lawvu-s2": {
+    "id": "lawvu-s2",
+    "url": "https://lawvu.com/?p=12388",
+    "publisher": "LawVu",
+    "title": "New York’s Insight, AirTree double down on LawVu",
+    "published": "2022-04-12",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "LawVu: Series A extension 2022-04-12"
+    ]
+  },
+  "lawvu-s3": {
+    "id": "lawvu-s3",
+    "url": "https://nzherald.co.nz/business/taurangas-lawvu-boosts-its-series-a-raise-to-37m-expands-business-with-social-media-giant/TGTRW3UU2UZAM77XL5FAY5FHZ4",
+    "publisher": "NZ Herald",
+    "title": "Tauranga's LawVu boosts its Series A raise to $37m, expands business with social media giant",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "LawVu: Series A extension 2022-04-12"
+    ]
+  },
+  "lawvu-s4": {
+    "id": "lawvu-s4",
+    "url": "https://www.rnz.co.nz/news/business/498428/cloud-based-legal-software-firm-lawvu-gets-15m-investment-from-movac",
+    "publisher": "RNZ",
+    "title": "LawVu gets $15m investment from Movac",
+    "published": "2023-09-21",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "LawVu: Funding round 2023-09-21"
+    ]
+  },
+  "lawvu-s5": {
+    "id": "lawvu-s5",
+    "url": "https://pulse2.com/lawvu-15-million-nzd-funding/",
+    "publisher": "Pulse 2.0",
+    "title": "LawVu: New Zealand-Based Legal Workspace Company Closes $15 Million NZD",
+    "published": "2023-09-23",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "LawVu: Funding round 2023-09-21"
+    ]
+  },
+  "lawvu-s6": {
+    "id": "lawvu-s6",
+    "url": "https://lawvu.com/news/lawvu-acquires-clausebase/",
+    "publisher": "LawVu",
+    "title": "LawVu acquires ClauseBase to expand AI-powered operating system for in-house legal teams",
+    "published": "2025-12-18",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "LawVu: event 2025-12-17"
+    ]
+  },
+  "lawvu-s7": {
+    "id": "lawvu-s7",
+    "url": "https://www.lawfuel.com/lawvu-hits-400m-valuation-and-goes-full-speed-on-legal-ai/",
+    "publisher": "LawFuel",
+    "title": "LawVu Hits $400m Valuation and Goes Full Speed on Legal AI",
+    "published": "2025-12-17",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "LawVu: event 2025-12-17"
+    ]
+  },
+  "mint-innovation-s1": {
+    "id": "mint-innovation-s1",
+    "url": "https://www.scoop.co.nz/stories/BU1812/S00299/cleantech-start-up-mint-innovation-raises-52m.htm",
+    "publisher": "Scoop",
+    "title": "Cleantech start-up Mint Innovation raises $5.2M to prepare for commercial deployment",
+    "published": "2018-12-11",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Mint Innovation: Funding round 2018-12-11"
+    ]
+  },
+  "mint-innovation-s2": {
+    "id": "mint-innovation-s2",
+    "url": "https://nzherald.co.nz/business/e-waste-recycler-mint-raises-60m-series-c-why-its-still-favouring-offshore-plants-over-nz/JIWIH5JHHVDCPJBKBYLNK5SH3E",
+    "publisher": "NZ Herald",
+    "title": "E-waste recycler Mint raises 60m Series C: why its still favouring offshore plants over NZ",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Mint Innovation: Series B 2020",
+      "Mint Innovation: Series C 2023-02"
+    ]
+  },
+  "mint-innovation-s3": {
+    "id": "mint-innovation-s3",
+    "url": "https://onimpact.com.au/?p=2863",
+    "publisher": "OnImpact",
+    "title": "Mint Innovation Raises $55M To Produce Gold and Copper From E-Waste",
+    "published": "2023-02-28",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Mint Innovation: Series C 2023-02"
+    ]
+  },
+  "mint-innovation-s4": {
+    "id": "mint-innovation-s4",
+    "url": "https://www.aap.com.au/aapreleases/globenewswire9758628/",
+    "publisher": "AAP (company release)",
+    "title": "Mint Innovation Names Matt Bedingfield Global CEO, Spins Out Linca to Sharpen Focus on Critical Minerals Recovery",
+    "published": "2026-07-09",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Mint Innovation: founded 2016",
+      "Mint Innovation: event 2026-07"
+    ]
+  },
+  "mint-innovation-s5": {
+    "id": "mint-innovation-s5",
+    "url": "https://www.blackbird.vc/blog/investment-notes-mint-innovation",
+    "publisher": "Blackbird",
+    "title": "Investment Notes: Mint Innovation",
+    "published": "2021-09-21",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Mint Innovation: event 2021-09-21"
+    ]
+  },
+  "openstar-technologies-s1": {
+    "id": "openstar-technologies-s1",
+    "url": "https://waateanews.com/2023/08/11/reo-recovery-guides-nuclear-fusion-start-up/",
+    "publisher": "Waatea News",
+    "title": "Reo recovery guides nuclear fusion start up",
+    "published": "2023-08-11",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "OpenStar Technologies: Seed 2023-08"
+    ]
+  },
+  "openstar-technologies-s2": {
+    "id": "openstar-technologies-s2",
+    "url": "https://www.rnz.co.nz/news/national/585922/wellington-company-secures-funding-for-clean-fusion-power-facility",
+    "publisher": "RNZ",
+    "title": "Wellington company secures funding for clean fusion power facility",
+    "published": "2026-02-04",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "OpenStar Technologies: event 2026-02-04"
+    ]
+  },
+  "sharesies-s1": {
+    "id": "sharesies-s1",
+    "url": "https://www.sharesies.nz/blog/were-backed-so-we-can-back-you-more",
+    "publisher": "Sharesies",
+    "title": "We're backed, so we can back you more",
+    "published": "2021-10-28",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Sharesies: Funding round 2020-12",
+      "Sharesies: Series C 2021-10-28"
+    ]
+  },
+  "sharesies-s2": {
+    "id": "sharesies-s2",
+    "url": "https://www.startupdaily.net/2021/10/kiwi-investment-platform-sharesies-raises-nz50-million-in-a-series-c/",
+    "publisher": "Startup Daily",
+    "title": "Kiwi investment platform Sharesies raises NZ$50 million in a series C",
+    "published": "2021-10-28",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Sharesies: Series C 2021-10-28"
+    ]
+  },
+  "sharesies-s4": {
+    "id": "sharesies-s4",
+    "url": "https://nzherald.co.nz/business/sharesies-raises-25-million-to-expand-across-the-ditch/ASD6WJUULXMU47GEZLGHENSHLU",
+    "publisher": "NZ Herald",
+    "title": "Sharesies raises $25 million to expand across the ditch",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Sharesies: Funding round 2020-12"
+    ]
+  },
+  "sharesies-s5": {
+    "id": "sharesies-s5",
+    "url": "https://nzherald.co.nz/business/sharemarket-listing-an-option-for-investment-start-up/BT6KBSB27A2M7TTCFAO46LNCEM",
+    "publisher": "NZ Herald",
+    "title": "Sharemarket listing an option for investment start-up",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Sharesies: event with no date"
+    ]
   }
 }

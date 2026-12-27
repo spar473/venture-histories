@@ -1,0 +1,118 @@
+{
+  "id": "mint-innovation",
+  "name": "Mint Innovation",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2016,
+  "founded_sources": [
+    "mint-innovation-s4"
+  ],
+  "group": "series-c-plus",
+  "what": "Recovers copper, gold and other metals from electronic waste.",
+  "industry": "Climate tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "mint-innovation-r1",
+      "date": "2018-12-11",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 5.2,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The source says almost $5.2 million. It prints only $. The year comes from the page address, because the page shows only 11 December.",
+      "sources": [
+        "mint-innovation-s1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "mint-innovation-r2",
+      "date": "2020",
+      "date_precision": "year",
+      "label": "Series B",
+      "amount_m": 20,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Movac",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The source prints only $. Blackbird wrote in September 2021 that it invested in the Series B round, so the round may have stayed open or been extended.",
+      "sources": [
+        "mint-innovation-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "mint-innovation-r3",
+      "date": "2023-02",
+      "date_precision": "month",
+      "label": "Series C",
+      "amount_m": 60,
+      "currency": "NZD",
+      "usd_m": 36.84,
+      "usd_basis": "converted",
+      "lead": "Inspire Impact",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "mint-innovation-s2",
+        "mint-innovation-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "mint-innovation-e1",
+      "date": "2021-09-21",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Blackbird said it had invested in the Series B round.",
+      "sources": [
+        "mint-innovation-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "mint-innovation-e2",
+      "date": "2026-07",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Named Matt Bedingfield as global chief executive and spun out its battery recovery business as a separate company, Linca.",
+      "sources": [
+        "mint-innovation-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "NZ Herald says a Series A round raised $6m, with no date. The company's December 2018 release says almost $5.2 million and names no round. They may be the same round, so it is counted once, at the company's figure.",
+    "OnImpact says the Series C was led by Liverpool Partners through its Inspire Impact fund. NZ Herald names Inspire Impact as the lead."
+  ],
+  "unknown": [
+    "Amounts and dates of the earlier money from Tuhua Ventures and WNT Ventures",
+    "The day the Series B was announced, on a page that could be opened",
+    "Whether Blackbird's 2021 money was on top of the $20m Series B"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-28"
+}
