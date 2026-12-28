@@ -4,15 +4,16 @@ The site itself does no arithmetic on facts. It only places these values on the 
 """
 import math
 import re
-import unicodedata
 from decimal import ROUND_HALF_UP, Decimal
 
 from .calculate import STAGES, STEPS, facts_date, first_of_each_stage, match_month, work_out
 from .check import CLOSING_TYPES
 from .dates import as_day, in_words, precision
+from .investors import clear_lead, investor_id, led, names_in, plain, split_names
 
 SYMBOL = {"USD": "US$", "NZD": "NZ$", "AUD": "A$", "GBP": "£"}
 NOT_STATED = "not stated"  # the report prints only $
+NOT_DISCLOSED = "Not disclosed"
 COUNTRY = {"NZ": "New Zealand", "AU": "Australia"}
 TIMELINE_START = 2014
 ACCESS = {
@@ -49,7 +50,7 @@ def millions(n):
 
 def money(amount, currency):
     if amount is None:
-        return "Not disclosed"
+        return NOT_DISCLOSED
     if currency == NOT_STATED:
         return f"${millions(amount)}, currency not stated"
     return SYMBOL[currency] + millions(amount)
@@ -115,12 +116,6 @@ def months_in_words(months):
 def roughly(*date_texts):
     """A year alone counts as 1 July, so a length of time that uses one can be about six months out."""
     return "roughly " if any(precision(d) == "year" for d in date_texts) else ""
-
-
-def plain(text):
-    """For searching: lower case, without accents, so 'matu' finds Matū."""
-    split = unicodedata.normalize("NFKD", text)
-    return "".join(c for c in split if not unicodedata.combining(c)).lower()
 
 
 def furthest_stage(rounds):
@@ -206,7 +201,7 @@ def _sum_words(v, month=math.inf):
 
 def _leads(rounds):
     """Each lead investor once, even when it led one round alone and another with others."""
-    names = [n for r in rounds if r["lead"] and not r.get("lead_note") for n in re.split(r", | and ", r["lead"])]
+    names = [n for r in rounds if clear_lead(r) for n in names_in(clear_lead(r))]
     return ", ".join(dict.fromkeys(names)) or None
 
 
@@ -214,7 +209,13 @@ def _lead(r):
     return f"{r['lead']} ({r['lead_note']})" if r.get("lead_note") else r["lead"]
 
 
-def _round_view(r, point, v, end, yearly):
+def _lead_parts(r, joined):
+    """A clear lead in the words stored with the round, cut up so that each name can link to its investor's page."""
+    parts = split_names(clear_lead(r)) if clear_lead(r) else []
+    return [{"text": text, "investor": None if n % 2 else investor_id(joined.get(text, text))} for n, text in enumerate(parts)]
+
+
+def _round_view(r, point, v, end, data):
     months, running = point
     words = _sum_words(v, r["months"])  # the last running total is the venture's total, so it says the same
     usd_text = None
@@ -225,8 +226,8 @@ def _round_view(r, point, v, end, yearly):
         value = _value(r)
     return {
         "id": r["id"], "label": r["label"], "date": in_words(r["date"]),
-        "amount": money(r["amount_m"], r["currency"]), "usd": usd_text, "rate": exchange(r, yearly),
-        "lead": _lead(r), "value": value, "note": r["note"], "sources": r["sources"],
+        "amount": money(r["amount_m"], r["currency"]), "usd": usd_text, "rate": exchange(r, data["currency_rates"]),
+        "lead": _lead(r), "lead_parts": _lead_parts(r, data["investor_names"]), "value": value, "note": r["note"], "sources": r["sources"],
         "disclosed": r["usd_m"] is not None, "counted": r["counts_in_total"], "checked": r["human_checked"],
         "months": months, "years": roughly(r["date"], v["rounds"][0]["date"]) + _round(months / 12, 1) if months else "0",
         "running_usd_m": running or None,  # nothing known yet is unknown, not zero
@@ -318,7 +319,7 @@ def _filters(facts, areas):
 def _venture_view(v, by_id, facts, group_names, data):
     facts_as_of = facts_date(facts, data)
     end = timeline_end(data["facts_as_of"])
-    rounds = [_round_view(r, p, v, end, data["currency_rates"]) for r, p in zip(v["rounds"], v["curve"])]
+    rounds = [_round_view(r, p, v, end, data) for r, p in zip(v["rounds"], v["curve"])]
     first, last, stopped = rounds[0], rounds[-1], bool(v["stop"])
     value, status = v["value"], status_in_words(v, data["sources"])
     leads = list(dict.fromkeys(r["lead"] for r in v["rounds"] if r["lead"]))
@@ -349,6 +350,40 @@ def _venture_view(v, by_id, facts, group_names, data):
         "facts_as_of": in_words(facts_as_of, long=True), "no_line": _no_line(v),
         "search": plain(" ".join([v["name"], v["what"], v["city"], v["industry"], *leads, facts.get("overseas", {}).get("text", "")])),
     }
+
+
+# Investors ------------------------------------------------------------------------------------------
+
+def _count(n, thing):
+    return f"{n} {thing}" + ("" if n == 1 else "s")
+
+
+def _investor_view(one, by_id):
+    """An investor and the rounds it led. An amount is only ever the whole round's, never the investor's."""
+    rounds = []
+    for r in one["rounds"]:
+        v = by_id[r["venture"]]
+        shown = next(x for x in v["rounds"] if x["id"] == r["round"])
+        amount = NOT_DISCLOSED.lower() if shown["amount"] == NOT_DISCLOSED else ", ".join(filter(None, [shown["amount"], shown["usd"]]))
+        rounds.append({**r, "also": [{"id": investor_id(n), "name": n} for n in r["also"]],
+                       "tip": f"{v['name']}: {shown['label']}, {shown['date']}. Whole round: {amount}."})
+    return {
+        "id": one["id"], "name": one["name"], "ventures": one["ventures"],
+        "ventures_text": _count(one["ventures"], "venture"), "rounds_text": _count(len(rounds), "round"),
+        "rounds": rounds,
+        "search": plain(" ".join(dict.fromkeys([one["name"], *one["spellings"], *(by_id[r["venture"]]["name"] for r in rounds)]))),
+    }
+
+
+def _who_led(data):
+    """How many rounds have a reported lead, and why the others are left out."""
+    rounds = [r for v in data["ventures"] for r in v["rounds"]]
+    known = sum(bool(clear_lead(r)) for r in rounds)
+    doubtful = sum(bool(r.get("lead_note")) for r in rounds)
+    missing = len(rounds) - known - doubtful
+    without = [f"no lead was found for {missing}"] * bool(missing) + [f"the lead is in doubt for {doubtful}"] * bool(doubtful)
+    text = f"Reports say who led {known} of the {len(rounds)} rounds here."
+    return f"{text} {_capital(', and '.join(without))}." if without else text
 
 
 # The whole site -------------------------------------------------------------------------------------
@@ -434,6 +469,7 @@ def site(data):
     groups = data["collection"]["groups"]
     group_names = {g["id"]: g["name"] for g in groups}
     ventures = [_venture_view(v, by_id, raw[v["id"]], group_names, data) for v in worked["ventures"]]
+    shown = {v["id"]: v for v in ventures}
     same = lambda names: [(n, n) for n in names]  # noqa: E731
     sources = _sources(data)
     end = timeline_end(data["facts_as_of"])
@@ -459,6 +495,9 @@ def site(data):
         "steps": [{"name": s, "middle_months": worked["medians"][s]["median"],
                    "ventures": worked["medians"][s]["n"]} for s in STEPS],
         "ventures": ventures,
+        "investors": [_investor_view(i, shown) for i in led(data["ventures"], data["investor_names"])],
+        "who_led": _who_led(data),
+        "who_led_caution": "The list was picked by hand, so this can’t show who invests well.",
         "sources": sources,
         "source_counts": {"all": len(sources), **{c: count(c) for c in ("read", "headline", "vee")}},
         "venture_firms": data["venture_firms"],

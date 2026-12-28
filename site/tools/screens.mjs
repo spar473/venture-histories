@@ -1,6 +1,6 @@
 // Opens every kind of screen in a real browser, at phone and desktop width, in light and dark.
 // Saves a picture of each, and fails if a page scrolls sideways, logs an error, contacts another
-// site, splits its source links into slivers on a phone, prints one chart label over another, or breaks an
+// site, breaks the menu onto a second line, splits its source links into slivers on a phone, prints one chart label over another, or breaks an
 // automatic accessibility rule
 // (colour contrast and tap size included). It also pictures what a plain page load does not show:
 // tables that start closed, and the note that appears over a mark.
@@ -28,6 +28,12 @@ const PAGES = {
   "compare-three": "#/compare/halter/partly/dawn-aerospace",
   "compare-sold": "#/compare/aether/ideally/partly",
   "compare-table": "#/compare/halter/partly/dawn-aerospace",
+  investors: "#/investors",
+  "investors-search": "#/investors",
+  "investors-none": "#/investors",
+  "investor-blackbird": "#/investors/blackbird",
+  "investor-tpk-holdings": "#/investors/tpk-holdings",
+  "investor-unknown": "#/investors/nobody",
   payoff: "#/payoff",
   "payoff-wrong": "#/payoff",
   sources: "#/sources",
@@ -56,14 +62,18 @@ async function look(theme, size, width, height) {
     await page.evaluate(() => document.fonts.ready);
     if (title === "all-ventures-table") await page.getByRole("button", { name: "Show as a table" }).click();
     if (title === "compare-table") await page.locator("summary").click();
+    if (title === "investors-search") await page.getByRole("searchbox").fill("halter");
+    if (title === "investors-none") await page.getByRole("searchbox").fill("zzz");
     if (title === "payoff-wrong") { // the boxes a visitor is most likely to get wrong
       await page.getByLabel("Cheque, US$ million").fill("12");
       await page.getByLabel("Net spending a month, US$ thousand").fill("");
     }
     const wide = await page.evaluate(() => document.documentElement.scrollWidth);
     if (wide > width) problems.push(`${name}: scrolls sideways, ${wide} px wide in ${width}`);
+    const lines = await page.evaluate(() => new Set([...document.querySelectorAll("nav a")].map((a) => a.offsetTop)).size);
+    if (lines > 1) problems.push(`${name}: the menu takes ${lines} lines`);
     const squeezed = await page.evaluate(() => innerWidth <= 760 &&
-      [...document.querySelectorAll(".rounds .src")].some((x) => x.clientWidth < x.closest("tr").clientWidth * 0.9));
+      [...document.querySelectorAll(":is(.rounds, .led) .src")].some((x) => x.clientWidth < x.closest("tr").clientWidth * 0.9));
     if (squeezed) problems.push(`${name}: source links do not use the full width`);
     const labels = await page.evaluate(() => {
       const texts = [...document.querySelectorAll(".chart text:not(.end)")].map((t) => [t.textContent, t.getBoundingClientRect()]);
@@ -79,13 +89,15 @@ async function look(theme, size, width, height) {
     pictures += 1;
   }
   if (size === "desktop") {
-    name = `closing-note-desktop-${theme}`;
-    await page.goto(home + "#/");
-    const cross = page.locator('a[href="#/venture/opum"] .x');
-    await cross.scrollIntoViewIfNeeded();
-    await cross.hover();
-    await page.screenshot({ path: `${folder}/${name}.png` });
-    pictures += 1;
+    for (const [title, hash, mark] of [["closing-note", "#/", 'a[href="#/venture/opum"] .x'],
+      ["led-note", "#/investors", 'a[href="#/investors/movac"] .dt >> nth=-1']]) {
+      name = `${title}-desktop-${theme}`;
+      await page.goto(home + hash);
+      await page.locator(mark).scrollIntoViewIfNeeded();
+      await page.locator(mark).hover();
+      await page.screenshot({ path: `${folder}/${name}.png` });
+      pictures += 1;
+    }
   }
   await page.close();
 }

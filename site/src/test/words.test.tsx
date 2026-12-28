@@ -3,7 +3,7 @@ import { site } from "../data";
 import { open } from "./helpers";
 
 /** Words in the sentences we wrote on each page, counted after the trim of 25 December 2026. A page may grow by a tenth. */
-const TRIMMED = { "#/": 139, "#/venture/halter": 197, "#/venture/hnry": 190, "#/venture/winely": 163, "#/compare": 173, "#/payoff": 152, "#/sources": 338 };
+const TRIMMED = { "#/": 139, "#/venture/halter": 197, "#/venture/hnry": 190, "#/venture/winely": 163, "#/compare": 173, "#/investors": 97, "#/investors/blackbird": 73, "#/payoff": 152, "#/sources": 338 };
 
 /** Every paragraph, chart key and caution. Leaves out tables, names, and lines that only state a venture's own facts. */
 function words() {

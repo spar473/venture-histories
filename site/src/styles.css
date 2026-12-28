@@ -91,6 +91,11 @@ button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-c
 .tl .x.sold { font-size: 13px; line-height: 1.2; transform: translate(-1px, -50%); padding-inline: 4px; }
 .tl .yr { top: 8px; font: 500 13px/1 "Inter Variable", system-ui; color: var(--mute); transform: translateX(-50%); }
 
+/* Investors */
+.once { columns: 2; column-gap: 40px; }
+.once li { break-inside: avoid; margin: 0; padding: 9px 0; border-top: 1px solid var(--line); max-width: none; }
+.once li > span { display: block; margin-top: 3px; } /* two links in each entry, far enough apart for a thumb */
+
 /* One venture */
 .trust p { margin: 0; max-width: 80ch; }
 .inline { display: flex; flex-wrap: wrap; gap: 0 6px; align-items: baseline; }
@@ -121,6 +126,9 @@ table + p { margin-top: 12px; }
   .rounds td:nth-child(6) { width: 24%; }
   .rounds td:nth-child(2) { white-space: nowrap; }
   .rounds td:nth-child(5) { width: 11%; }
+  .led tbody th { width: 20%; }
+  .led td:nth-child(3), .led .sub { white-space: nowrap; }
+  .led td:nth-child(6) { width: 26%; }
   .all { table-layout: fixed; } /* the same columns under every group */
   .all :is(th, td):nth-child(3) { width: 30%; }
   .sources tbody th { width: 42%; }
@@ -171,7 +179,7 @@ figure .key { margin: 0 0 8px; }
 /* Phones. useNarrow.ts uses the same width. */
 @media (max-width: 760px) {
   nav { margin-inline: -6px; }
-  nav a { padding-inline: 6px; } /* four tabs on one line at 360 px */
+  nav a { padding-inline: 6px; }
   .asof { display: none; } /* there is no room in the header, so the footer says it */
   .asof-phone { display: inline; }
   main.w { padding-top: 16px; }
@@ -195,6 +203,7 @@ figure .key { margin: 0 0 8px; }
   .ax > :not(.tl) { display: none; }
   .row:not(.ax) .tl::before { inset-block: -3px -9px; } /* clear of the words above */
   .tl .yr.o { display: none; }
+  .once { columns: 1; }
   .gap { grid-template-columns: minmax(0, 1fr); }
   /* The name and the time share a line, and the bar gets the full width below them. */
   .many .t, .many .t.none { grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; margin-block: 8px; }
@@ -207,6 +216,10 @@ figure .key { margin: 0 0 8px; }
   .stack td[data-l]::before { content: attr(data-l) ": "; color: var(--mute); }
   .stack .sub { display: block; }
   .src li { margin: 0; padding-block: 7px; line-height: 18px; } /* sources far enough apart for a thumb, lines of one source close */
+}
+@media (max-width: 440px) {
+  nav { margin-inline: -5px -15px; }
+  nav a { padding: 11px 5px; font-size: 13.5px; } /* five tabs on one line at 360 px */
 }
 @media (forced-colors: active) {
   button[aria-pressed="true"], nav a[aria-current] { forced-color-adjust: none; background: Highlight; color: HighlightText; }

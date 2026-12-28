@@ -44,5 +44,6 @@ def dataset(*ventures, as_of="2024-01-01"):
                            "title": "An invented story", "published": "2020-02", "retrieved": as_of,
                            "access": "page read", "supports": [f"{v['name']}: everything" for v in ventures]}},
         "currency_rates": {"NZD": {"2020": {"rate": 0.65, "basis": "average of the year"}}},
-        "industries": ["Toys", "Hats"], "areas": [{"name": "Things", "industries": ["Toys", "Hats"]}], "venture_firms": [], "corrections": {"address": None},
+        "industries": ["Toys", "Hats"], "areas": [{"name": "Things", "industries": ["Toys", "Hats"]}], "venture_firms": [],
+        "investor_names": {}, "corrections": {"address": None},
     }
