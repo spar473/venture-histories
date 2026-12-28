@@ -35,10 +35,21 @@ test("every note, disagreement, gap and founding source is on its venture's page
       if (text) expect(page).toContain(text);
     }
     expect(page).toContain(v.founded ? `Founded ${v.founded}` : "Founding year not found");
-    expect(document.querySelectorAll(".trust .src a")).toHaveLength(v.founded ? v.founded_sources.length : 0);
+    expect(document.querySelectorAll(".trust .src a")).toHaveLength(
+      (v.founded ? v.founded_sources.length : 0) + (v.ai_source ? 1 : 0) + (v.overseas ? 1 : 0));
+    if (v.overseas) expect(page).toContain(v.overseas.text);
     expect(page.toLowerCase()).not.toMatch(/money is missing|missing early/); // could be read as money gone astray
   }
 });
+
+test("shows the rate behind every amount reported in another currency", async () => {
+  open("#/");
+  for (const v of site.ventures) {
+    await goTo(`#/venture/${v.id}`);
+    const lines = [...document.querySelectorAll("table.rates tbody tr")].map((r) => [...r.querySelectorAll("td")].map((d) => d.textContent));
+    expect(lines).toEqual(v.rounds.filter((r) => r.rate).toReversed().map((r) => [r.amount, r.usd, r.rate]));
+  }
+}, 30000);
 
 test("a line runs along to each round, then up, and ends with the venture's history", () => {
   const v = ventureById("winely")!, p = ventureById("partly")!;
@@ -74,11 +85,11 @@ test("an amount that was not disclosed is drawn hollow", () => {
 test("one venture's figures, lead, valuation and source warnings, as a reader sees them", async () => {
   open("#/venture/halter");
   const figures = [...document.querySelectorAll(".kf > div")].map((d) => d.textContent);
-  expect(figures).toEqual(["Total raisedAt least about US$656m", "Latest roundSeries FNZ$470m, 16 Dec 2026",
+  expect(figures).toEqual(["Total raisedAt least about US$656mAs reported: NZ$760m + US$220m", "Latest roundSeries FNZ$470m, 16 Dec 2026",
     "Latest known valuationNZ$9.7b16 Dec 2026", `Since first known round${ventureById("halter")!.followed}`]);
   expect(document.querySelectorAll(".chart [data-tip]")).toHaveLength(6); // the undisclosed seed has no known total yet
   await goTo("#/venture/ubco");
-  expect(document.querySelector(".kf")?.textContent).toContain("About US$36.2mMay count US$10m twice. See the June 2021 round.");
+  expect(document.querySelector(".kf")?.textContent).toContain("About US$36.2mAs reported: NZ$44.5m + US$10m. May count US$10m twice. See the June 2021 round.");
   expect(document.querySelector(".kf")?.textContent).toContain("First known round to receivershipRoughly 9.5 yearsReceivers appointed, 17 Jan 2025");
   expect(document.querySelector(".chart .end")?.getAttribute("data-tip")).toContain("Receivers appointed, 17 Jan 2025");
   await goTo("#/venture/advanced-navigation");

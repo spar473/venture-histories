@@ -4,6 +4,10 @@
   "country": "NZ",
   "city": "Cambridge, then California",
   "place": "Cambridge, New Zealand, then California, US",
+  "overseas": {
+    "text": "Was based in the US before it wound down",
+    "source": "nyr-2"
+  },
   "founded": 2014,
   "founded_sources": [
     "nyr-a"

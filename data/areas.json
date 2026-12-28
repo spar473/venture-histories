@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Health",
+    "industries": [
+      "Health tech",
+      "Biotech"
+    ]
+  },
+  {
+    "name": "Farming and food",
+    "industries": [
+      "Agritech",
+      "Food tech"
+    ]
+  },
+  {
+    "name": "Climate and energy",
+    "industries": [
+      "Climate tech",
+      "Clean energy",
+      "Energy software"
+    ]
+  },
+  {
+    "name": "Finance",
+    "industries": [
+      "Fintech",
+      "Regtech",
+      "Property funds"
+    ]
+  },
+  {
+    "name": "Space and aerospace",
+    "industries": [
+      "Space",
+      "Aerospace and defence"
+    ]
+  },
+  {
+    "name": "Hardware and materials",
+    "industries": [
+      "Advanced materials",
+      "Electric vehicles",
+      "Quantum",
+      "Semiconductors"
+    ]
+  },
+  {
+    "name": "Business software",
+    "industries": [
+      "Automotive data",
+      "Business software",
+      "Data storage",
+      "Hospitality software",
+      "Legal tech",
+      "Marketing software",
+      "Property software",
+      "Workplace AI"
+    ]
+  },
+  {
+    "name": "Consumer and learning",
+    "industries": [
+      "Consumer retail",
+      "Creator software",
+      "Education",
+      "Gaming and Web3"
+    ]
+  }
+]

@@ -11,6 +11,7 @@
   "group": "series-c-plus",
   "what": "AI that helps radiologists read scans.",
   "industry": "Health tech",
+  "ai_source": "har-c",
   "status": "Active",
   "rounds": [
     {

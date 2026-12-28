@@ -105,6 +105,19 @@ def test_no_industry(good):
     fails(good, "industry")
 
 
+def test_every_industry_has_one_area(good):
+    good["areas"].append({"name": "Other things", "industries": ["Hats"]})
+    fails(good, "'Hats' must be in exactly one area")
+    good["areas"] = [{"name": "Things", "industries": ["Toys"]}]
+    fails(good, "'Hats' must be in exactly one area")
+
+
+@pytest.mark.parametrize("fields", [{"ai_source": "s9"}, {"overseas": {"text": "Based in Paris", "source": "s9"}}])
+def test_ai_and_overseas_need_a_source(good, fields):
+    good["ventures"][0].update(fields)
+    fails(good, "source 's9'")
+
+
 def test_industry_outside_the_list(good):
     good["ventures"][0]["industry"] = "Boats"
     fails(good, "'Boats' is not in the list")

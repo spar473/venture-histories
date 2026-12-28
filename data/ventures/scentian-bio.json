@@ -11,6 +11,7 @@
   "group": "no-series-found",
   "what": "Smell sensors based on how insects detect scents.",
   "industry": "Food tech",
+  "ai_source": "sce-food",
   "status": "Active",
   "rounds": [
     {

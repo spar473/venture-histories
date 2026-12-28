@@ -10,6 +10,7 @@
   "group": "seeded-2024-26",
   "what": "Automates invoices, reconciliations and month-end for finance teams.",
   "industry": "Fintech",
+  "ai_source": "ster-sd",
   "status": "Active",
   "rounds": [
     {

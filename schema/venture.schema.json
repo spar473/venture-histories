@@ -10,11 +10,17 @@
     "country": { "enum": ["NZ", "AU"] },
     "city": { "type": "string", "minLength": 1 },
     "place": { "description": "Shown instead of the city and country when a venture is in more than one place", "type": "string", "minLength": 1 },
+    "overseas": {
+      "description": "Where it has moved, or is also based, outside New Zealand and Australia. Left out when no source says so",
+      "type": "object", "additionalProperties": false, "required": ["text", "source"],
+      "properties": { "text": { "type": "string", "minLength": 1 }, "source": { "type": "string" } }
+    },
     "founded": { "type": ["integer", "null"] },
     "founded_sources": { "type": "array", "items": { "type": "string" } },
     "group": { "type": "string" },
     "what": { "type": "string", "minLength": 1 },
     "industry": { "type": "string", "minLength": 1 },
+    "ai_source": { "description": "The source that says the product itself uses AI. Left out when none was found, which is not proof that it doesn't", "type": "string" },
     "status": { "type": "string", "minLength": 1 },
     "rounds": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/round" } },
     "events": { "type": "array", "items": { "$ref": "#/$defs/event" } },

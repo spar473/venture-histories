@@ -671,6 +671,7 @@
     {"id": "facts_as_of", "field": "facts_as_of", "was": "2026-12-24", "now": "2026-12-25", "why": "Every older fact was compared with public reports again on this day"}
   ],
   "added": [
+    "drum-bd",
     "crimson-r7",
     "crimson-r8",
     "q-ctrl-r7",

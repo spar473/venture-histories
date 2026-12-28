@@ -4,7 +4,7 @@ import { Correction, SourceLinks, Total } from "../parts/Facts";
 import { MoneyChart } from "../parts/MoneyChart";
 import { RoundGaps } from "../parts/RoundGaps";
 import { links } from "../route";
-import type { Venture } from "../types";
+import type { Round, Venture } from "../types";
 
 export function OneVenture({ venture: v }: { venture: Venture }) {
   const others = site.ventures.filter((o) => o.id !== v.id && !o.early_rounds_missing);
@@ -26,10 +26,12 @@ export function OneVenture({ venture: v }: { venture: Venture }) {
           {v.stopped ? " and" : ", status and"} description have no report of their own. <Correction />
         </p>
         {v.founded !== null && <div className="inline">Founding year from: <SourceLinks ids={v.founded_sources} /></div>}
+        {v.ai_source && <div className="inline">Uses AI, from: <SourceLinks ids={[v.ai_source]} /></div>}
+        {v.overseas && <div className="inline">{v.overseas.text}, from: <SourceLinks ids={[v.overseas.source]} /></div>}
       </div>
 
       <dl className="kf">
-        <Figure name="Total raised" value={<Total venture={v} />} more={v.total_note} />
+        <Figure name="Total raised" value={<Total venture={v} />} more={[v.total_reported && `As reported: ${v.total_reported}`, v.total_note].filter(Boolean).join(". ")} />
         <Figure name="Latest round" value={v.latest_round.label} more={`${v.latest_round.amount}, ${v.latest_round.date}`} />
         <Figure name="Latest known valuation" value={v.value?.text ?? "Not known"} more={v.value?.date} />
         <Figure name={v.closing?.figure ?? "Since first known round"} value={v.followed} more={v.closing?.text} />
@@ -95,6 +97,7 @@ export function OneVenture({ venture: v }: { venture: Venture }) {
           {v.rounds.some((r) => r.usd?.startsWith("about")) && " “About” means this site converted the amount, at a central bank’s rate."}
           {v.value && " Reports don’t always say whether a valuation includes the new money."}
         </p>
+        <Rates rounds={v.rounds} />
       </section>
 
       <section className={steps ? "two" : "stacked"}>
@@ -118,6 +121,31 @@ export function OneVenture({ venture: v }: { venture: Venture }) {
         </div>
       </section>
     </>
+  );
+}
+
+/** The original amount, the US dollars and the rate between them, for every round reported in another currency. */
+function Rates({ rounds }: { rounds: Round[] }) {
+  const converted = rounds.filter((r) => r.rate).toReversed();
+  return converted.length > 0 && (
+    <details>
+      <summary>How the US dollar amounts were worked out</summary>
+      <table className="stack rates" role="table">
+        <thead role="rowgroup"><tr role="row">
+          {["Round", "As reported", "In US dollars", "How"].map((h) => <th key={h} role="columnheader" scope="col">{h}</th>)}
+        </tr></thead>
+        <tbody role="rowgroup">
+          {converted.map((r) => (
+            <tr key={r.id} role="row">
+              <th role="rowheader" scope="row">{r.label}, {r.date}</th>
+              <td role="cell" data-l="As reported">{r.amount}</td>
+              <td role="cell" data-l="In US dollars">{r.usd}</td>
+              <td role="cell" data-l="How">{r.rate}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </details>
   );
 }
 

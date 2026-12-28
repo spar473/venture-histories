@@ -37,4 +37,4 @@ export function Total({ venture: v }: { venture: Venture }) {
 }
 
 export const roundTip = (r: Round) =>
-  `${r.label}, ${r.date}. ${r.amount}.${r.counted ? "" : " Not added to the total."}`;
+  `${r.label}, ${r.date}. ${r.amount}${r.usd ? `, ${r.usd}` : ""}.${r.counted ? "" : " Not added to the total."}`;

@@ -4,6 +4,10 @@
   "country": "NZ",
   "city": "Wellington and Seattle",
   "place": "Wellington, New Zealand, and Seattle, US",
+  "overseas": {
+    "text": "Also based in Seattle, US",
+    "source": "count-1"
+  },
   "founded": 2025,
   "founded_sources": [
     "count-1"
@@ -11,6 +15,7 @@
   "group": "seeded-2024-26",
   "what": "Accounting software built around AI.",
   "industry": "Fintech",
+  "ai_source": "count-1",
   "status": "Active",
   "rounds": [
     {

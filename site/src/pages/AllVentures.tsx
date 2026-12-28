@@ -3,25 +3,28 @@ import { inOrder, site } from "../data";
 import { roundTip, Total } from "../parts/Facts";
 import { plain } from "../plain";
 import { links } from "../route";
-import type { Venture } from "../types";
+import type { Choice, Venture } from "../types";
 import { useNarrow } from "../useNarrow";
 
 export interface Filters {
   search: string;
-  group: string;
-  industry: string;
+  where: string;
+  area: string;
+  stage: string;
+  state: string;
   sort: "group" | "raised" | "recent";
   table: boolean;
 }
-export const START_FILTERS: Filters = { search: "", group: "", industry: "", sort: "group", table: false };
+export const START_FILTERS: Filters = { search: "", where: "", area: "", stage: "", state: "", sort: "group", table: false };
 
 export function AllVentures({ filters: f, onChange }: { filters: Filters; onChange: (f: Filters) => void }) {
   const set = (change: Partial<Filters>) => onChange({ ...f, ...change });
-  const shown = inOrder(f.sort).filter(
-    (v) => (!f.group || v.group === f.group) && (!f.industry || v.industry === f.industry) && v.search.includes(plain(f.search)),
-  );
+  const shown = inOrder(f.sort).filter((v) =>
+    (!f.where || v.where.includes(f.where)) && (!f.area || v.areas.includes(f.area)) && (!f.stage || v.stage === f.stage)
+    && (!f.state || v.state === f.state) && v.search.includes(plain(f.search)));
   const narrow = useNarrow();
-  const groups = [{ id: "", filter: narrow ? "All groups" : "All" }, ...site.groups];
+  const clear = () => onChange({ ...START_FILTERS, sort: f.sort, table: f.table });
+  const filtered = Boolean(f.where || f.area || f.stage || f.state || f.search);
   const asTable = (
     <button type="button" aria-pressed={f.table} aria-label="Show as a table" onClick={() => set({ table: !f.table })}>
       {narrow ? "Table" : "Show as a table"}
@@ -38,26 +41,21 @@ export function AllVentures({ filters: f, onChange }: { filters: Filters; onChan
       <div className="bar" role="group" aria-label="Filter and sort">
         <input type="search" placeholder={narrow ? "Name or lead investor" : "Search name or lead investor"} aria-label="Search name or lead investor" value={f.search}
           onChange={(e) => set({ search: e.target.value })} />
-        {narrow && asTable}
-        {narrow ? (
-          <select className="full" aria-label="Group" value={f.group} onChange={(e) => set({ group: e.target.value })}>
-            {groups.map((g) => <option key={g.id} value={g.id}>{g.filter}</option>)}
-          </select>
-        ) : groups.map((g) => (
-          <button key={g.id} type="button" aria-pressed={f.group === g.id} onClick={() => set({ group: g.id })}>{g.filter}</button>
-        ))}
-        <select aria-label="Industry" value={f.industry} onChange={(e) => set({ industry: e.target.value })}>
-          <option value="">All industries</option>
-          {site.industries.map((i) => <option key={i.name} value={i.name}>{i.name} ({i.count})</option>)}
-        </select>
-        <select aria-label="Sort" value={f.sort} onChange={(e) => set({ sort: e.target.value as Filters["sort"] })}>
+        {asTable}
+        <select className="full" aria-label="Sort" value={f.sort} onChange={(e) => set({ sort: e.target.value as Filters["sort"] })}>
           <option value="group">Sort: by group</option>
           <option value="raised">Sort: most raised</option>
           <option value="recent">Sort: latest round</option>
         </select>
-        {!narrow && asTable}
+        <Pick label="Where" all="Anywhere" choices={site.filters.where} value={f.where} onPick={(where) => set({ where })} />
+        <Pick label="Area" all="All areas" choices={site.filters.area} value={f.area} onPick={(area) => set({ area })} />
+        <Pick label="Furthest stage" all="All stages" choices={site.filters.stage} value={f.stage} onPick={(stage) => set({ stage })} />
+        <Pick label="Going or closed" all="Going or closed" choices={site.filters.state} value={f.state} onPick={(state) => set({ state })} />
       </div>
-      <p className={shown.length === site.ventures.length ? "vh" : "s m"} role="status">Showing {shown.length} of {site.ventures.length} ventures.</p>
+      <div className={filtered ? "found s m" : "vh"}>
+        <p role="status">Showing {shown.length} of {site.ventures.length} ventures.</p>
+        {filtered && shown.length > 0 && <button type="button" onClick={clear}>Clear the filters</button>}
+      </div>
       {!f.table && (
         <div className="key" aria-hidden="true">
           <span><i className="k" /> a round, a little larger for more money</span>
@@ -67,7 +65,7 @@ export function AllVentures({ filters: f, onChange }: { filters: Filters; onChan
         </div>
       )}
       {shown.length === 0 ? (
-        <p>No venture matches. <button type="button" onClick={() => onChange({ ...START_FILTERS, sort: f.sort, table: f.table })}>Clear the filters</button></p>
+        <p>No venture matches. <button type="button" onClick={clear}>Clear the filters</button></p>
       ) : (
         <div style={lines}>
           {!f.table && <Axis />}
@@ -86,6 +84,17 @@ export function AllVentures({ filters: f, onChange }: { filters: Filters; onChan
   );
 }
 
+function Pick({ label, all, choices, value, onPick }: {
+  label: string; all: string; choices: Choice[]; value: string; onPick: (id: string) => void;
+}) {
+  return (
+    <select aria-label={label} className={value ? "on" : undefined} value={value} onChange={(e) => onPick(e.target.value)}>
+      <option value="">{all}</option>
+      {choices.map((c) => <option key={c.id} value={c.id}>{c.name} ({c.count})</option>)}
+    </select>
+  );
+}
+
 function Axis() {
   return (
     <div className="row ax" aria-hidden="true">
@@ -93,7 +102,7 @@ function Axis() {
       <span className="tl">
         {site.timeline.map((t, i) => <i key={t.year} className={i % 2 ? "yr o" : "yr"} style={{ left: `${t.x}%` }}>{t.year}</i>)}
       </span>
-      <span className="n s m">Total raised</span>
+      <span className="n s m">Total raised, in US$</span>
     </div>
   );
 }
@@ -114,7 +123,7 @@ function Timeline({ ventures }: { ventures: Venture[] }) {
           </i>
         )}
       </span>
-      <span className="n s"><span className="vh">Total raised: </span><Total venture={v} /></span>
+      <span className="n s"><span className="vh">Total raised: </span><Total venture={v} />{v.total_reported && <span className="m own">{v.total_reported}</span>}</span>
     </a>
   ));
 }
@@ -133,14 +142,14 @@ function Table({ ventures }: { ventures: Venture[] }) {
             <td role="cell" data-l="Known rounds" className="s">
               <ul className="plain">{v.rounds.map((r) => (
                 <li key={r.id}>
-                  {r.label}, {r.date}: {r.amount}{!r.counted && " (not added)"}
+                  {r.label}, {r.date}: {r.amount}{r.usd && ` (${r.usd})`}{!r.counted && " (not added)"}
                 </li>
               ))}</ul>
             </td>
             <td role="cell" data-l="Closing event">
               {v.closing ? v.closing.text : "None found"}
             </td>
-            <td role="cell" data-l="Total raised">{v.total}{v.total_note && <span className="s m sub">{v.total_note}</span>}</td>
+            <td role="cell" data-l="Total raised">{v.total}{v.total_reported && <span className="s m sub">{v.total_reported}</span>}{v.total_note && <span className="s m sub">{v.total_note}</span>}</td>
           </tr>
         ))}
       </tbody>

@@ -10,6 +10,7 @@
   "group": "seeded-2024-26",
   "what": "An AI assistant for financial advisers.",
   "industry": "Fintech",
+  "ai_source": "marl-0",
   "status": "Active",
   "rounds": [
     {
