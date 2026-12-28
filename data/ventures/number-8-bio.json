@@ -1,0 +1,69 @@
+{
+  "id": "number-8-bio",
+  "name": "Number 8 Bio",
+  "country": "AU",
+  "city": "Sydney",
+  "founded": 2022,
+  "founded_sources": [
+    "number-8-bio-s2"
+  ],
+  "group": "growing",
+  "what": "Develops feed additives and slow-release capsules that reduce methane emissions from livestock.",
+  "industry": "Agritech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "number-8-bio-r1",
+      "date": "2024-09-11",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 7,
+      "currency": "AUD",
+      "usd_m": 4.7,
+      "usd_basis": "stated",
+      "lead": "Main Sequence",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Led by Main Sequence with participation from Breakthrough Victoria and The March Group.",
+      "sources": [
+        "number-8-bio-s3",
+        "number-8-bio-s4"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "number-8-bio-r2",
+      "date": "2025-11-12",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 11,
+      "currency": "AUD",
+      "usd_m": 7.2,
+      "usd_basis": "converted",
+      "usd_rate": 0.65416,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company announcement gives $11 million, while Icehouse Ventures states AU$11m in Series A funding.",
+      "sources": [
+        "number-8-bio-s1",
+        "number-8-bio-s2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [],
+  "unknown": [
+    "An earlier investment by Main Sequence in 2022 isn't listed here."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-29"
+}

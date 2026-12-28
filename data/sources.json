@@ -5592,5 +5592,138 @@
       "Authsignal: founded 2022",
       "Authsignal: Seed 2022-09-08"
     ]
+  },
+  "kitea-health-s1": {
+    "id": "kitea-health-s1",
+    "url": "https://www.kiteahealth.com/post/kitea-health-secures-6m-in-capital-raise-led-by-pacific-channel",
+    "publisher": "Kitea Health (company release)",
+    "title": "Kitea Health secures $6m in capital raise led by Pacific Channel",
+    "published": "2023-02-24",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Kitea Health: Funding round 2023-02-24"
+    ]
+  },
+  "kitea-health-s2": {
+    "id": "kitea-health-s2",
+    "url": "https://www.kiteahealth.com/post/kitea-closed-a-13m-investment-round-and-just-like-that-2025-is-complete",
+    "publisher": "Kitea Health (company release)",
+    "title": "Kitea Closed a $13M investment round, and just like that… 2025 is complete",
+    "published": "2025-12-09",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Kitea Health: Funding round 2025-12-09"
+    ]
+  },
+  "kitea-health-s3": {
+    "id": "kitea-health-s3",
+    "url": "https://www.icehouseventures.co.nz/companies/kitea-health",
+    "publisher": "Icehouse Ventures",
+    "title": "Kitea Health",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Kitea Health: founded 2022"
+    ]
+  },
+  "kitea-health-s4": {
+    "id": "kitea-health-s4",
+    "url": "https://www.medtechiq.co.nz/news/kitea-health-closes-13m-raise-lines-up-human-trials-in-the-us",
+    "publisher": "Medtech-iQ",
+    "title": "Kitea Health closes $13m raise, lines up human trials in the US",
+    "published": "2026-10-22",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Kitea Health: Funding round 2025-12-09"
+    ]
+  },
+  "leaft-foods-s1": {
+    "id": "leaft-foods-s1",
+    "url": "https://www.prnewswire.com/news-releases/leaft-foods-yields-protein-from-the-worlds-most-abundant-source-leaves-301520045.html",
+    "publisher": "PR Newswire",
+    "title": "LEAFT FOODS YIELDS PROTEIN FROM THE WORLD'S MOST ABUNDANT SOURCE: LEAVES",
+    "published": "2022-04-07",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Leaft Foods: founded 2019"
+    ]
+  },
+  "leaft-foods-s2": {
+    "id": "leaft-foods-s2",
+    "url": "https://www.nzte.govt.nz/blog/innovative-plant-protein-turning-heads-with-offshore-investors",
+    "publisher": "New Zealand Trade and Enterprise",
+    "title": "Innovative plant protein turning heads with offshore investors",
+    "published": "2022-06-16",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Leaft Foods: Series A 2022-04-07"
+    ]
+  },
+  "leaft-foods-s3": {
+    "id": "leaft-foods-s3",
+    "url": "https://www.privateequitymedia.com.au/news/investment-activity/us-venture-firm-backs-new-zealand-plant-protein/",
+    "publisher": "Private Equity Media",
+    "title": "US venture firm backs New Zealand plant protein",
+    "published": "2022-04-15",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Leaft Foods: Series A 2022-04-07"
+    ]
+  },
+  "number-8-bio-s1": {
+    "id": "number-8-bio-s1",
+    "url": "https://www.number8.bio/resources/n8b-capital-raise-mr",
+    "publisher": "Number 8 Bio (company release)",
+    "title": "Number 8 Bio secures $11 million to accelerate global methane-reducing livestock solutions",
+    "published": "2025-11-12",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Number 8 Bio: Series A 2025-11-12"
+    ]
+  },
+  "number-8-bio-s2": {
+    "id": "number-8-bio-s2",
+    "url": "https://www.icehouseventures.co.nz/companies/number-8-bio",
+    "publisher": "Icehouse Ventures",
+    "title": "Number 8 Bio",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Number 8 Bio: founded 2022",
+      "Number 8 Bio: Series A 2025-11-12"
+    ]
+  },
+  "number-8-bio-s3": {
+    "id": "number-8-bio-s3",
+    "url": "https://globalaginvesting.com/number-8-bio-raises-a7m-in-seed-round-to-reduce-methane-emissions-in-livestock/",
+    "publisher": "Global AgInvesting",
+    "title": "Number 8 Bio Raises A$7M in Seed Round to Reduce Methane Emissions in Livestock",
+    "published": "2024-09-12",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Number 8 Bio: Seed 2024-09-11"
+    ]
+  },
+  "number-8-bio-s4": {
+    "id": "number-8-bio-s4",
+    "url": "https://www.beefcentral.com/production/new-methane-feed-additive-developer-secures-7m-seed-funding/",
+    "publisher": "Beef Central",
+    "title": "New methane feed additive developer secures $7m seed funding",
+    "published": "2024-09-11",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Number 8 Bio: Seed 2024-09-11"
+    ]
   }
 }

@@ -1,0 +1,68 @@
+{
+  "id": "kitea-health",
+  "name": "Kitea Health",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2022,
+  "founded_sources": [
+    "kitea-health-s3"
+  ],
+  "group": "no-series-found",
+  "what": "Makes an implantable sensor to remotely monitor brain pressure for patients with hydrocephalus.",
+  "industry": "Health tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "kitea-health-r1",
+      "date": "2023-02-24",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 6,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Pacific Channel",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company's release calls it a capital round led by Pacific Channel, while Icehouse Ventures describes its first investment as seed.",
+      "sources": [
+        "kitea-health-s1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "kitea-health-r2",
+      "date": "2025-12-09",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 13,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company announced closing a $13M round in December 2025 and Medtech-iQ reported $13 million in October 2026, while Icehouse Ventures lists a $14 million Pre-Series A round.",
+      "sources": [
+        "kitea-health-s2",
+        "kitea-health-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "Icehouse Ventures lists a $14 million Pre-Series A round, while the company and Medtech-iQ reported a $13 million round."
+  ],
+  "unknown": [
+    "The currency of the rounds. The sources print only $."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-29"
+}
