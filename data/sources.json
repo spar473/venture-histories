@@ -5307,5 +5307,290 @@
     "supports": [
       "Sharesies: event with no date"
     ]
+  },
+  "alimetry-s1": {
+    "id": "alimetry-s1",
+    "url": "https://www.prnewswire.com/news-releases/alimetry-revolutionises-gut-health-diagnosis-by-integrating-ai-into-its-wearable-device-raises-us-18m-to-fuel-next-phase-of-growth-302289142.html",
+    "publisher": "PR Newswire (company release)",
+    "title": "Alimetry revolutionises gut health diagnosis by integrating AI into its wearable device, raises US $18m to fuel next phase of growth",
+    "published": "2024-10-28",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Alimetry: founded 2019",
+      "Alimetry: Series A extension 2024-10-28"
+    ]
+  },
+  "alimetry-s2": {
+    "id": "alimetry-s2",
+    "url": "https://www.ipgroupanz.com/news/2022/2022-03-03",
+    "publisher": "IP Group Australia and New Zealand",
+    "title": "Alimetry raises NZ$16.3M",
+    "published": "2022-03-03",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Alimetry: founded 2019",
+      "Alimetry: Series A 2022-03-03"
+    ]
+  },
+  "alimetry-s3": {
+    "id": "alimetry-s3",
+    "url": "https://www.scoop.co.nz/stories/SC2203/S00007.htm",
+    "publisher": "Scoop (company release)",
+    "title": "Alimetry Raises $16.3 Million To Launch Wearable Diagnostic Device For The Gut",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Alimetry: Series A 2022-03-03"
+    ]
+  },
+  "alimetry-s4": {
+    "id": "alimetry-s4",
+    "url": "https://www.scoop.co.nz/stories/SC2104/S00017.htm",
+    "publisher": "Scoop (company release)",
+    "title": "Alimetry Leaves Stealth Mode To Announce CE Mark On New Wearable Medical Device For Gastric Diseases And Investment",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Alimetry: Funding round 2021-04"
+    ]
+  },
+  "alimetry-s5": {
+    "id": "alimetry-s5",
+    "url": "https://www.auckland.ac.nz/en/news/2021/04/20/guts-glory-rise-biotech-start-up-alimetry.html",
+    "publisher": "University of Auckland",
+    "title": "Guts and glory – the rise of gastric biotech start-up Alimetry",
+    "published": "2021-04-20",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Alimetry: Funding round 2021-04"
+    ]
+  },
+  "alimetry-s6": {
+    "id": "alimetry-s6",
+    "url": "https://www.news-medical.net/news/20241104/Alimetry-secures-2418-million-to-advance-wearable-gut-health-monitoring.aspx",
+    "publisher": "News-Medical",
+    "title": "Alimetry secures $18 million to advance wearable gut health monitoring",
+    "published": "2024-11-04",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Alimetry: uses AI",
+      "Alimetry: Series A extension 2024-10-28"
+    ]
+  },
+  "basis-s1": {
+    "id": "basis-s1",
+    "url": "https://www.icehouseventures.co.nz/companies/basis",
+    "publisher": "Icehouse Ventures",
+    "title": "Basis",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Basis: founded 2020",
+      "Basis: Seed 2020"
+    ]
+  },
+  "basis-s2": {
+    "id": "basis-s2",
+    "url": "https://www.nbr.co.nz/tech/gd1-injects-capital-into-nz-energy-startup",
+    "publisher": "NBR",
+    "title": "GD1 injects capital into NZ energy startup in $26m Series A",
+    "published": "2024-07-16",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Basis: Series A 2024-07-16"
+    ]
+  },
+  "basis-s3": {
+    "id": "basis-s3",
+    "url": "https://nzherald.co.nz/business/basis-the-most-successful-kiwi-startup-youve-never-heard-of/7VROKOGL4VHTJJ4XV2GS2A7U4A",
+    "publisher": "NZ Herald",
+    "title": "Basis: The most successful Kiwi startup you've never heard of",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Basis: Seed 2020",
+      "Basis: Series A 2024-07-16"
+    ]
+  },
+  "caruso-s1": {
+    "id": "caruso-s1",
+    "url": "https://getcaruso.com/resources/blog/Caruso-raises-seed-capital",
+    "publisher": "Caruso",
+    "title": "Caruso raises seed capital",
+    "published": "2023-11-22",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Caruso: Seed 2023-11-22"
+    ]
+  },
+  "caruso-s2": {
+    "id": "caruso-s2",
+    "url": "https://www.startupdaily.net/topic/funding/kiwi-funds-management-platform-caruso-raises-3-million-in-seed-round-for-australian-expansion/",
+    "publisher": "Startup Daily",
+    "title": "Kiwi funds management platform Caruso raises $3 million in Seed round for Australian expansion",
+    "published": "2023-11-30",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Caruso: Seed 2023-11-22"
+    ]
+  },
+  "caruso-s3": {
+    "id": "caruso-s3",
+    "url": "https://smartcompany.com.au/startupsmart/balmain-backs-caruso-3-2-million-raise-global-expansion",
+    "publisher": "SmartCompany",
+    "title": "Balmain backs Caruso $3.2 million raise for global expansion",
+    "published": "2024-12-11",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Caruso: Funding round 2024-12-11"
+    ]
+  },
+  "caruso-s4": {
+    "id": "caruso-s4",
+    "url": "https://aapnews.aap.com.au/news/cision20260416AE36083",
+    "publisher": "AAP (company release)",
+    "title": "Caruso raises $9.3m Series A, assets under admin surge to $80bn",
+    "published": "2026-04-16",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Caruso: uses AI",
+      "Caruso: Funding round 2024-12-11",
+      "Caruso: Series A 2026-04-15"
+    ]
+  },
+  "caruso-s5": {
+    "id": "caruso-s5",
+    "url": "https://www.thesaasnews.com/news/caruso-secures-3-2-million-in-strategic-funding",
+    "publisher": "The SaaS News",
+    "title": "Caruso Secures $3.2 Million in Strategic Funding",
+    "published": "2024-12-26",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Caruso: founded 2023"
+    ]
+  },
+  "caruso-s7": {
+    "id": "caruso-s7",
+    "url": "https://www.startupdaily.net/other/kiwi-fund-administration-fintech-caruso-banks-9-3-million-series-a/",
+    "publisher": "Startup Daily",
+    "title": "Kiwi fund administration fintech Caruso banks $9.3 million Series A",
+    "published": "2026-04-15",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Caruso: Series A 2026-04-15"
+    ]
+  },
+  "starboard-maritime-intelligence-s1": {
+    "id": "starboard-maritime-intelligence-s1",
+    "url": "https://www.scoop.co.nz/stories/SC2404/S00004.htm",
+    "publisher": "Scoop (company release)",
+    "title": "New Zealand Tech Helping To Protect Our Oceans Secures Investment",
+    "published": null,
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Starboard Maritime Intelligence: Seed 2024-04-04"
+    ]
+  },
+  "starboard-maritime-intelligence-s2": {
+    "id": "starboard-maritime-intelligence-s2",
+    "url": "https://www.startupdaily.net/topic/funding/kiwi-sea-crimes-startup-starboard-maritime-intelligence-floats-4-6-million-seed-funding-round/",
+    "publisher": "Startup Daily",
+    "title": "Kiwi sea crimes startup Starboard Maritime Intelligence floats $4.6 million seed funding round",
+    "published": "2024-04-04",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Starboard Maritime Intelligence: Seed 2024-04-04"
+    ]
+  },
+  "starboard-maritime-intelligence-s4": {
+    "id": "starboard-maritime-intelligence-s4",
+    "url": "https://www.startupdaily.net/topic/funding/ai-powered-maritime-safety-startup-ships-20-7-million-series-a/",
+    "publisher": "Startup Daily",
+    "title": "AI-powered maritime safety startup ships $20.7 million Series A",
+    "published": "2025-09-08",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Starboard Maritime Intelligence: Series A 2025-09-08"
+    ]
+  },
+  "starboard-maritime-intelligence-s5": {
+    "id": "starboard-maritime-intelligence-s5",
+    "url": "https://oceannews.com/news/defense/starboard-maritime-intelligence-to-scale-global-ai-powered-maritime-intelligence-technology/",
+    "publisher": "Ocean News & Technology",
+    "title": "Starboard Maritime Intelligence to Scale Global AI-Powered Maritime Intelligence Technology",
+    "published": "2025-09-09",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Starboard Maritime Intelligence: uses AI",
+      "Starboard Maritime Intelligence: Series A 2025-09-08"
+    ]
+  },
+  "vessev-s1": {
+    "id": "vessev-s1",
+    "url": "https://www.startupdaily.net/topic/funding/kiwi-electric-ferry-startup-vessev-floats-27-million-series-a/",
+    "publisher": "Startup Daily",
+    "title": "Kiwi electric ferry startup Vessev floats $27 million Series A",
+    "published": "2026-08-21",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Vessev: Series A 2026-08-21"
+    ]
+  },
+  "vessev-s2": {
+    "id": "vessev-s2",
+    "url": "https://powerboatmagazine.co.nz/?p=104243",
+    "publisher": "Power Boat Magazine",
+    "title": "Vessev Secures $19m In Series A Funding And First Us Customer",
+    "published": "2026-09-04",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Vessev: Series A 2026-08-21"
+    ]
+  },
+  "authsignal-s1": {
+    "id": "authsignal-s1",
+    "url": "https://www.blackbird.vc/portfolio/authsignal",
+    "publisher": "Blackbird",
+    "title": "AuthSignal | Blackbird",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Authsignal: Seed 2022-09-08"
+    ]
+  },
+  "authsignal-s2": {
+    "id": "authsignal-s2",
+    "url": "https://www.aap.com.au/aapreleases/cision20220907ae65252",
+    "publisher": "AAP (company release)",
+    "title": "Ex-CTO of Laybuy launches Authsignal to help companies worldwide tackle cybercrime and save $100B+ annually",
+    "published": "2022-09-08",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Authsignal: founded 2022",
+      "Authsignal: Seed 2022-09-08"
+    ]
   }
 }

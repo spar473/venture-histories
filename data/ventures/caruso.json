@@ -1,0 +1,95 @@
+{
+  "id": "caruso",
+  "name": "Caruso",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2023,
+  "founded_sources": [
+    "caruso-s5"
+  ],
+  "group": "growing",
+  "what": "Makes software and provides administration services for managers of private investment funds.",
+  "industry": "Fintech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "caruso-r1",
+      "date": "2023-11-22",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 3,
+      "currency": "AUD",
+      "usd_m": 1.97,
+      "usd_basis": "converted",
+      "usd_rate": 0.65658,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "caruso-s1",
+        "caruso-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "caruso-r2",
+      "date": "2024-12-11",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 3.2,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Balmain",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company later dated this round to September 2024. This is the day it was reported.",
+      "sources": [
+        "caruso-s3",
+        "caruso-s4"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "caruso-r3",
+      "date": "2026-04-15",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 9.3,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Icehouse Ventures and GD1",
+      "valuation_m": 80,
+      "valuation_currency": "not stated",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "caruso-s4",
+        "caruso-s7"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "For the 2023 seed round, Caruso's own post says $3.2 million without naming a currency, and Startup Daily says A$3 million. These may be one amount in two currencies.",
+    "For the 2026 Series A, Caruso's own releases give $9.3 million at an $80 million valuation in one version and $6.5 million at $55 million in another. NBR gives $11.2 million at nearly $100 million. All print only $, so these may be one amount in three currencies.",
+    "NBR says the headquarters will stay in Auckland for now. The company's April 2026 releases are datelined from other cities, one of them Dallas, and list offices in Auckland, Sydney and Dallas."
+  ],
+  "unknown": [
+    "The currency of the 2024 and 2026 amounts"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-28",
+  "ai_source": "caruso-s4"
+}
