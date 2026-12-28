@@ -15,7 +15,7 @@ The site is finished. No new features are planned. From here only two things cha
 4. Put the date you finished in `data/facts_as_of.json`, even if you found nothing. That date shows on every page. Then take `facts_as_of` out of any startup's own file, because one date now covers them all.
 5. Run `python run_checks.py`.
 
-If you only looked at some of the startups, leave `data/facts_as_of.json` alone. Put the new date in `facts_as_of` in the files of the ones you looked at.
+If you only looked at some of the startups, leave `data/facts_as_of.json` alone. Put the new date in `facts_as_of` in the files of the ones you looked at. For a startup in the original list, that also needs a `corrected` line in `tests/reference/changes.json`, with `null` as its old value.
 
 ## Rules for a fact
 

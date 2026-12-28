@@ -124,7 +124,7 @@ EXPECTED = {
 }
 # New fields on rounds and events. They add display notes and change none of the original ones.
 ADDED = {"id", "types", *SOMETIMES}
-LEFT_OUT = {*SOMETIMES, "total_note"}
+LEFT_OUT = {*SOMETIMES, "total_note", "facts_as_of"}
 # New fields on ventures, for the filters. They can name a source added since, so they are undone too.
 ADDED_TO_VENTURES = ("ai_source", "overseas")
 # What a person recorded is not a calculation, and must be able to change.
@@ -236,6 +236,16 @@ def test_later_facts_and_ventures_can_be_added_and_taken_out():
     changes = {"corrected": [{"id": "facts_as_of", "field": "facts_as_of", "was": "2026-12-23", "now": "2027-02-01", "why": "x"}],
                "added": ["new-one", "winely-r2"], "taken_out": [("halter rounds", 2, gone, "x"), ("ventures", 9, venture, "x"), ("sources", "wine-g", source, "x")]}
     assert differences_from_reference(data, **changes) == EXPECTED
+
+
+def test_a_venture_can_have_its_own_later_date():
+    data = first_given()
+    halter = next(v for v in data["ventures"] if v["id"] == "halter")
+    assert "facts_as_of" not in halter
+    halter["facts_as_of"] = "2027-01-05"
+    assert differences_from_reference(data, **NOTHING) != EXPECTED  # it can't change without being listed
+    dated = [{"id": "halter", "field": "facts_as_of", "was": None, "now": "2027-01-05", "why": "x"}]
+    assert differences_from_reference(data, **{**NOTHING, "corrected": dated}) == EXPECTED
 
 
 def test_the_comparison_can_fail():
