@@ -1,0 +1,64 @@
+{
+  "id": "openstar-technologies",
+  "name": "OpenStar Technologies",
+  "country": "NZ",
+  "city": "Wellington",
+  "founded": null,
+  "founded_sources": [],
+  "group": "no-series-found",
+  "what": "Develops a nuclear fusion reactor based on a levitated magnet.",
+  "industry": "Clean energy",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "openstar-technologies-r1",
+      "date": "2023-08",
+      "date_precision": "month",
+      "label": "Seed",
+      "amount_m": 10,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The source says more than $10 million, so the amount is a minimum. It prints only $.",
+      "sources": [
+        "openstar-technologies-s1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "openstar-technologies-e1",
+      "date": "2026-02-04",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Secured a $35 million commitment from the government's Regional Infrastructure Fund for a research facility. The source prints only $.",
+      "sources": [
+        "openstar-technologies-s2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "An undated NZVC newsletter puts the total raised at about NZ$24 million. The rounds behind the money after the 2023 seed were not found."
+  ],
+  "unknown": [
+    "The year it was founded",
+    "Who led the 2023 seed round, on a page that could be opened",
+    "The exact day the seed round was announced",
+    "The rounds that make up the money raised after the 2023 seed",
+    "Whether the convertible round in the undated NZVC newsletter closed",
+    "How much of the Regional Infrastructure Fund commitment has been paid"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-28"
+}

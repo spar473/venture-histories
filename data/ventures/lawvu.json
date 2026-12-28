@@ -1,0 +1,122 @@
+{
+  "id": "lawvu",
+  "name": "LawVu",
+  "country": "NZ",
+  "city": "Tauranga",
+  "founded": 2015,
+  "founded_sources": [
+    "lawvu-s1"
+  ],
+  "group": "growing",
+  "what": "Makes software that in-house legal teams use to manage their matters, contracts and spending.",
+  "industry": "Legal tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "lawvu-r1",
+      "date": "2021-08-09",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 17,
+      "currency": "NZD",
+      "usd_m": 11.93,
+      "usd_basis": "converted",
+      "usd_rate": 0.7016,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Insight Partners",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "lawvu-s1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "lawvu-r2",
+      "date": "2022-04-12",
+      "date_precision": "day",
+      "label": "Series A extension",
+      "amount_m": 20,
+      "currency": "NZD",
+      "usd_m": 13.5,
+      "usd_basis": "stated",
+      "lead": "Insight Partners",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "This is new money on top of the NZ$17 million Series A.",
+      "sources": [
+        "lawvu-s2",
+        "lawvu-s3"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "lawvu-r3",
+      "date": "2023-09-21",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 15,
+      "currency": "NZD",
+      "usd_m": 8.86,
+      "usd_basis": "converted",
+      "usd_rate": 0.5907,
+      "usd_rate_from": "European Central Bank",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "lawvu-s4",
+        "lawvu-s5"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "lawvu-e1",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Announced it had bought ClauseBase, a contract drafting and review company.",
+      "sources": [
+        "lawvu-s6"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "lawvu-e2",
+      "date": "2025-12-17",
+      "date_precision": "day",
+      "types": [
+        "valuation"
+      ],
+      "text": "LawFuel reported a valuation of NZ$400 million, without naming a round or an investor.",
+      "sources": [
+        "lawvu-s7"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "NZ Herald put the total raised at some $45m in April 2022. RNZ put it at around $55 million in September 2023, after another $15 million. The rounds listed here add up to less, because the earlier money is left out."
+  ],
+  "unknown": [
+    "The date and size of the money AirTree put in before the Series A. The sources disagree on the year and the amount, so it is left out of the rounds",
+    "Whether any money was raised between 2015 and 2020",
+    "Whether new money came in with the NZ$400 million valuation"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-28"
+}
