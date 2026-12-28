@@ -1,0 +1,71 @@
+{
+  "id": "basis",
+  "name": "Basis",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2020,
+  "founded_sources": [
+    "basis-s1"
+  ],
+  "group": "growing",
+  "what": "Makes a smart electrical panel that replaces a building's fuse box and can be managed from an app.",
+  "industry": "Energy software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "basis-r1",
+      "date": "2020",
+      "date_precision": "year",
+      "label": "Seed",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The sources give no amount.",
+      "sources": [
+        "basis-s1",
+        "basis-s3"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "basis-r2",
+      "date": "2024-07-16",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 16,
+      "currency": "USD",
+      "usd_m": 16,
+      "usd_basis": "stated",
+      "lead": "GD1",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "NZ Herald reported that an Icehouse Ventures presentation promoting the raise gave an $85 million valuation. No source says the round closed at it.",
+      "sources": [
+        "basis-s2",
+        "basis-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "NZ Herald says an Icehouse Ventures presentation described the July 2024 round as $35 million, not $26 million.",
+    "NZ Herald put the total raised at $38 million after the Series A. Icehouse Ventures' undated page says $59 million. The rounds listed here add up to less than either."
+  ],
+  "unknown": [
+    "The amount and lead investor of the 2020 seed round",
+    "What other money makes up the $59 million total that Icehouse Ventures gives, and when it came in"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-28"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "starboard-maritime-intelligence",
+  "name": "Starboard Maritime Intelligence",
+  "country": "NZ",
+  "city": "Wellington",
+  "founded": null,
+  "founded_sources": [],
+  "group": "growing",
+  "what": "Makes software that tracks vessels to help spot illegal fishing and other risks at sea.",
+  "industry": "Business software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "starboard-maritime-intelligence-r1",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 5,
+      "currency": "NZD",
+      "usd_m": 3.01,
+      "usd_basis": "converted",
+      "usd_rate": 0.60296,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Altered Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "starboard-maritime-intelligence-s1",
+        "starboard-maritime-intelligence-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "starboard-maritime-intelligence-r2",
+      "date": "2025-09-08",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 23,
+      "currency": "NZD",
+      "usd_m": 13.65,
+      "usd_basis": "converted",
+      "usd_rate": 0.59349,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Altered Capital, OIF Ventures and King River Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The three investors led the round together. Startup Daily also gives the amount as A$20.7 million.",
+      "sources": [
+        "starboard-maritime-intelligence-s4",
+        "starboard-maritime-intelligence-s5"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [],
+  "unknown": [
+    "The date and exact size of an earlier raise through the crowdfunding platform Snowball Effect. NZ Herald says the 2024 seed round took total funding to $6.2 million following that raise"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-28",
+  "ai_source": "starboard-maritime-intelligence-s5"
+}

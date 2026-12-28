@@ -1,6 +1,6 @@
 # Venture Histories
 
-How 56 real New Zealand and Australian startups raised their money, on one timeline, with a link to the report behind every round. Some are still growing, some raised once and carried on, and some closed or were sold.
+How 61 real New Zealand and Australian startups raised their money, on one timeline, with a link to the report behind every round. Some are still growing, some raised once and carried on, and some closed or were sold.
 
 **[Open the site](https://spar473.github.io/venture-histories/)**
 

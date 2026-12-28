@@ -1,0 +1,94 @@
+{
+  "id": "alimetry",
+  "name": "Alimetry",
+  "country": "NZ",
+  "city": "New Zealand",
+  "founded": 2019,
+  "founded_sources": [
+    "alimetry-s1",
+    "alimetry-s2"
+  ],
+  "group": "growing",
+  "what": "Makes a wearable device that reads the stomach's electrical signals to help diagnose gut disorders.",
+  "industry": "Health tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "alimetry-r1",
+      "date": "2021-04",
+      "date_precision": "month",
+      "label": "Funding round",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "IP Group",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The sources call it the first institutional investment round and give no amount.",
+      "sources": [
+        "alimetry-s4",
+        "alimetry-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "alimetry-r2",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 16.3,
+      "currency": "NZD",
+      "usd_m": 11.06,
+      "usd_basis": "converted",
+      "usd_rate": 0.6783,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Movac",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "alimetry-s2",
+        "alimetry-s3"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "alimetry-r3",
+      "date": "2024-10-28",
+      "date_precision": "day",
+      "label": "Series A extension",
+      "amount_m": 18,
+      "currency": "USD",
+      "usd_m": 18,
+      "usd_basis": "stated",
+      "lead": "GD1",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company calls it an A2 round.",
+      "sources": [
+        "alimetry-s1",
+        "alimetry-s6"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [],
+  "unknown": [
+    "The city it is based in. The pages that were opened say only New Zealand, and that it came out of the University of Auckland",
+    "The amount of the first institutional round in 2021",
+    "Whether it has raised more money since October 2024"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-28",
+  "ai_source": "alimetry-s6"
+}

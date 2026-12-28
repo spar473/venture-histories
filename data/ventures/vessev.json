@@ -1,0 +1,49 @@
+{
+  "id": "vessev",
+  "name": "Vessev",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": null,
+  "founded_sources": [],
+  "group": "growing",
+  "what": "Makes electric hydrofoiling boats that carry passengers.",
+  "industry": "Electric vehicles",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "vessev-r1",
+      "date": "2026-08-21",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 27,
+      "currency": "AUD",
+      "usd_m": 19.35,
+      "usd_basis": "converted",
+      "usd_rate": 0.71681,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Blackbird",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Power Boat Magazine calls it Series A and follow-on financing.",
+      "sources": [
+        "vessev-s1",
+        "vessev-s2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "Startup Daily gives A$27 million, Power Boat Magazine $19 million and 1News $32.6 million for the August 2026 round. The last two print only $, so these may be one amount in three currencies."
+  ],
+  "unknown": [
+    "The date, size and lead investor of any earlier round",
+    "How much of the August 2026 money was follow-on financing"
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-28"
+}
