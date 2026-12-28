@@ -8,6 +8,7 @@ export interface Round {
   usd: string | null;
   rate: string | null; // how the US dollars were worked out, when the report used another currency
   lead: string | null;
+  lead_parts: { text: string; investor: string | null }[]; // a clear lead cut into names, which link, and the words between
   value: string | null;
   note: string | null;
   sources: string[];
@@ -96,6 +97,25 @@ export interface Venture {
   search: string;
 }
 
+/** An investor that a report says led a round, and every such round in date order. */
+export interface Investor {
+  id: string;
+  name: string;
+  ventures: number;
+  ventures_text: string; // "12 ventures"
+  rounds_text: string;
+  rounds: LedRound[];
+  search: string;
+}
+
+/** Points to a round of a venture. Its amount is the whole round's, never this investor's. */
+export interface LedRound {
+  venture: string;
+  round: string;
+  also: { id: string; name: string }[]; // who led it too
+  tip: string;
+}
+
 export interface Source {
   url: string;
   publisher: string;
@@ -135,6 +155,9 @@ export interface Site {
   orders: { group: string[]; raised: string[]; recent: string[] };
   steps: Step[];
   ventures: Venture[];
+  investors: Investor[];
+  who_led: string; // how many rounds have a reported lead, and how many don't
+  who_led_caution: string;
   sources: Record<string, Source | undefined>;
   source_counts: { all: number; read: number; headline: number; vee: number };
   venture_firms: { firm: string; url: string; note: string; read: boolean }[];

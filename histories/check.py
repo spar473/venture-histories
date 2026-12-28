@@ -10,6 +10,7 @@ from jsonschema import Draft202012Validator
 from . import dates
 from .calculate import STAGES, stage
 from .files import ROOT, BadFile, load, read_json
+from .investors import clear_lead, investor_id, names_in
 
 # Events that end a venture's history here, as opposed to news about it. A person checks every one of them before
 # the site goes public.
@@ -34,7 +35,7 @@ def problems(data, root=ROOT):
             if fact["id"] in seen:
                 out.append(f"{fact['id']}: this id is used twice")
             seen.add(fact["id"])
-    return out
+    return out + _investors(data)
 
 
 def _schema(data, root):
@@ -90,6 +91,24 @@ def _sources(data):
             out.append(f"source {key}: was retrieved after the facts-as-of date")
         elif source["published"] and _later(source["published"], source["retrieved"]):
             out.append(f"source {key}: was published after it was retrieved")
+    return out
+
+
+def _investors(data):
+    """Each investor needs a link of its own."""
+    joined, out, links = data["investor_names"], [], {}
+    for spelling, name in joined.items():
+        if name in joined:
+            out.append(f"investor_names: '{spelling}' is shown as '{name}', which is itself listed as another spelling")
+    leads = [clear_lead(r) for v in data["ventures"] for r in v["rounds"] if clear_lead(r)]
+    for name in sorted({joined.get(n, n) for lead in leads for n in names_in(lead)}):
+        links.setdefault(investor_id(name), []).append(name)
+    for link, names in links.items():
+        if not link:
+            out += [f"investors: '{name}' has no letter from a to z or number to make a link from" for name in names]
+        elif len(names) > 1:
+            out.append(f"investors: {' and '.join(repr(n) for n in names)} would share the link '{link}'. In "
+                       "data/investor_names.json, join them if they are one investor, or give one a clearer name")
     return out
 
 

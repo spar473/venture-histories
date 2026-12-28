@@ -9,6 +9,7 @@
     "industries",
     "areas",
     "venture_firms",
+    "investor_names",
     "corrections"
   ],
   "properties": {
@@ -148,6 +149,17 @@
             "type": "boolean"
           }
         }
+      }
+    },
+    "investor_names": {
+      "description": "Each other spelling of an investor, and the name to show for it",
+      "type": "object",
+      "propertyNames": {
+        "minLength": 1
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
       }
     },
     "corrections": {

@@ -151,7 +151,7 @@ The new ventures changed these results for the ones already here. No amount, dat
 ## The polish
 
 90. **Each caution is said once on a page, where it matters.** A venture's page says how its facts were gathered beside the facts, so its foot no longer repeats it. The other pages say it at the foot. The rules behind the numbers are on Sources.
-91. **A test keeps the words from creeping back.** It counts the sentences we wrote on seven pages, not names or facts, and fails if a page grows by more than a tenth. If a page needs more words, change the count on purpose.
+91. **A test keeps the words from creeping back.** It counts the sentences we wrote on each kind of page, not names or facts, and fails if a page grows by more than a tenth. If a page needs more words, change the count on purpose.
 
 | Words we wrote | Before | After |
 |---|---|---|
@@ -199,3 +199,14 @@ Seven or more words on each page are the new link for reporting a mistake.
 114. **Every total also shows the original amounts,** each currency added up on its own. The rate behind each converted round is on the venture's page, under the rounds. Amounts printed only as "$" are still not converted.
 115. **The sentence about how the list was picked now counts.** It said "All 7 Australian ones", and would have vanished once one did not fit.
 116. **A closing or sale can also be confirmed in a message.** The owner chose this on 29 December 2026, to check sources from a phone. He opens the source and replies with the venture's name. Only then is the check recorded for him, with a note that says it came in a message. An agent's own check never counts.
+
+## Investors
+
+117. **The Investors tab was the owner's choice, on 29 December 2026.** It adds no facts. It lists the leads already stored with each round.
+118. **Only a clear, reported lead counts.** A round with no lead is left out, and so is one with a `lead_note`, for the reason in decision 45. The page says how many of each there are. Taking part in a round isn't leading it.
+119. **An investor never gets a sum of money.** Reports give the size of a round, not what each investor put in. So an amount is always called the whole round's, and there is no total, average or share.
+120. **The page doesn't rate investors.** It has no success rate and no count of closed ventures, because a hand-picked list can't show who invests well. The order is by number of ventures, then rounds, then name.
+121. **Two spellings of one investor are joined in `data/investor_names.json`, not in the facts.** A venture's page keeps the words stored with the round, so no confirmation lapses. Airtree and Main Sequence are joined. Nuance Capital with Nuance Connected Capital, and TPK Holdings with Jubilee Glory (TPK), stay apart until the owner decides.
+122. **An investor's link is made from its name,** without accents or signs, such as `#/investors/matu-karihi`. The data check fails if two names would get the same link.
+123. **The largest dots in an investor's row are drawn first.** Two rounds can be weeks apart, and a large dot would otherwise hide a small one.
+124. **The menu's words are smaller on a phone.** Five tabs then fit on one line at 360 px, and `npm run screens` fails if they don't.

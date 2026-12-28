@@ -85,7 +85,7 @@ export function OneVenture({ venture: v }: { venture: Venture }) {
                   {r.amount}{r.usd && <span className="s m sub">{r.usd}</span>}
                   {!r.counted && <span className="s sub">Not added to the total</span>}
                 </td>
-                <td role="cell" data-l="Led by">{r.lead ?? "Not found"}</td>
+                <td role="cell" data-l="Led by"><Lead round={r} /></td>
                 <td role="cell" data-l="Valuation">{r.value ?? "Not found"}</td>
                 <td role="cell" data-l="Sources" className="s"><SourceLinks ids={r.sources} /></td>
               </tr>
@@ -122,6 +122,12 @@ export function OneVenture({ venture: v }: { venture: Venture }) {
       </section>
     </>
   );
+}
+
+/** Each name in a clear lead links to its investor. A doubtful lead stays as plain text, with its note. */
+function Lead({ round: r }: { round: Round }) {
+  if (r.lead_parts.length === 0) return r.lead ?? "Not found";
+  return r.lead_parts.map((p, i) => (p.investor === null ? p.text : <a key={i} href={links.investor(p.investor)}>{p.text}</a>));
 }
 
 /** The original amount, the US dollars and the rate between them, for every round reported in another currency. */

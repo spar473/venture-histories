@@ -34,7 +34,7 @@ This guide is for someone who has to explain the project aloud. It needs no codi
   site.json         one file with everything the site needs
                     |
                     v
-  site/             draws the five pages. It does no sums on the facts.
+  site/             draws the pages. It does no sums on the facts.
 
   Beside all this:  spot_check.py, where a person compares facts with their sources
 ```
@@ -256,6 +256,31 @@ So Partly's three are Heidi, Ideally and Supie. Carepatron is the next closest. 
 
 **Limits:** ten good rounds don't prove the others. They only make a high error rate unlikely. For example, if 30% of all rounds were wrong, you'd still see one or none wrong out of ten about 15% of the time.
 
+### 2.12 How many rounds an investor led
+
+**Why:** the Investors tab shows who was reported to lead which rounds.
+
+**Rule:**
+
+1. Take every round with a lead. Leave out one with a note that the lead is doubtful.
+2. Split a joint lead into names. Each of them led the round.
+3. Show two spellings of one investor under one name. `data/investor_names.json` lists them.
+4. Count the rounds, and count each venture once.
+
+**Worked example:** Main Sequence.
+
+| Round | Lead, as stored |
+|---|---|
+| Morse Micro, Seed, 30 Oct 2017 | Main Sequence and Pan Group Australia |
+| Morse Micro, Series A, 28 May 2019 | Main Sequence and Ray Stata |
+| Advanced Navigation, Series A, 26 Nov 2019 | Main Sequence (CSIRO Innovation Fund) |
+
+That is three rounds in two ventures: **2 ventures, 3 rounds**.
+
+**Code and test:** `led` in `investors.py`. Tests: `test_investors.py`.
+
+**Limits:** it counts only rounds on this site whose lead was reported. The list was picked by hand, so a higher count doesn't mean a better or busier investor. The amount beside a round is the whole round's. Nothing here says how much one investor put in.
+
 ## 3. Every screen
 
 ### 3.1 All ventures
@@ -316,7 +341,24 @@ A source marked "Headline only" was not opened.
 **Someone might ask: "Halter's valuation is 9.7 billion and Partly's is 500 million. So Halter is worth 19 times more?"**
 "Careful. Halter's is in NZ dollars and Partly's is in US dollars. The site shows each as it was reported, and warns about this under the table."
 
-### 3.4 Payoff
+### 3.4 Investors
+
+![The Investors tab: a dot for each round an investor led](screens/investors.png)
+
+![Blackbird's page, with every round it led](screens/investor.png)
+
+| Part | What it means | Where it comes from |
+|---|---|---|
+| The lines under the heading | How many rounds have a reported lead, and why the rest are left out | `_who_led` in `present.py` |
+| Led in two or more ventures | One row each. A dot is a round it led, sized by the whole round | Calculations 2.9 and 2.12 |
+| Led in one venture | The investor, the venture and the round | Calculation 2.12 |
+| Search | Finds an investor, or everyone who led a round of a venture | `_investor_view` in `present.py` |
+| One investor | Every round it led, newest first, with who else led and the sources | The same file |
+
+**Someone might ask: "Blackbird led the most rounds here. So is it the best investor?"**
+"This can't tell you. The ventures were picked by hand, and many leads were never reported. It shows who led these rounds, not who invests well."
+
+### 3.5 Payoff
 
 ![Payoff, with its example numbers](screens/payoff.png)
 
@@ -332,7 +374,7 @@ A source marked "Headline only" was not opened.
 **Someone might ask: "Why can't I pick Halter and see its return?"**
 "Because that would read as advice about a real company. This page only uses what you type."
 
-### 3.5 Sources
+### 3.6 Sources
 
 ![Sources](screens/sources.png)
 
@@ -364,6 +406,7 @@ A source marked "Headline only" was not opened.
 | 10 | A second round of AI research, which corrected and filled in many facts |
 | 11 | Sixteen more ventures, the Payoff page, and fewer words on every page |
 | 12 | A second ten rounds to check, and closings compared with the official register |
+| 13 | Filters, original currencies, and the Investors tab |
 
 ### The main decisions
 

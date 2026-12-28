@@ -1,6 +1,6 @@
-import type { CSSProperties } from "react";
 import { inOrder, site } from "../data";
 import { roundTip, Total } from "../parts/Facts";
+import { Axis, yearLines } from "../parts/Timeline";
 import { plain } from "../plain";
 import { links } from "../route";
 import type { Choice, Venture } from "../types";
@@ -30,8 +30,6 @@ export function AllVentures({ filters: f, onChange }: { filters: Filters; onChan
       {narrow ? "Table" : "Show as a table"}
     </button>
   );
-  const [first, second] = site.timeline;
-  const lines = { "--step": `${(second?.x ?? 0) - (first?.x ?? 0)}%` } as CSSProperties; // a line at each year shown
   const draw = (list: Venture[]) => (f.table ? <Table ventures={list} /> : <Timeline ventures={list} />);
   return (
     <>
@@ -67,8 +65,8 @@ export function AllVentures({ filters: f, onChange }: { filters: Filters; onChan
       {shown.length === 0 ? (
         <p>No venture matches. <button type="button" onClick={clear}>Clear the filters</button></p>
       ) : (
-        <div style={lines}>
-          {!f.table && <Axis />}
+        <div style={yearLines}>
+          {!f.table && <Axis last="Total raised, in US$" />}
           {f.sort !== "group" ? draw(shown) : site.groups.map((g) => {
             const members = shown.filter((v) => v.group === g.id);
             return members.length > 0 && (
@@ -92,18 +90,6 @@ function Pick({ label, all, choices, value, onPick }: {
       <option value="">{all}</option>
       {choices.map((c) => <option key={c.id} value={c.id}>{c.name} ({c.count})</option>)}
     </select>
-  );
-}
-
-function Axis() {
-  return (
-    <div className="row ax" aria-hidden="true">
-      <span />
-      <span className="tl">
-        {site.timeline.map((t, i) => <i key={t.year} className={i % 2 ? "yr o" : "yr"} style={{ left: `${t.x}%` }}>{t.year}</i>)}
-      </span>
-      <span className="n s m">Total raised, in US$</span>
-    </div>
   );
 }
 

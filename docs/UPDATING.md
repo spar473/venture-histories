@@ -1,6 +1,6 @@
 # Keeping the facts up to date
 
-The site is finished. No new features are planned. From here only two things change: new facts, and corrections to old ones.
+Most changes from here are new facts, and corrections to old ones. The owner decides on any new feature, and [DECISIONS.md](DECISIONS.md) records it.
 
 ## When
 
@@ -41,6 +41,18 @@ If you only looked at some of the startups, leave `data/facts_as_of.json` alone.
 - **AI:** put the id of a source that says the product uses AI in `ai_source`.
 - **Overseas:** put where it moved, or is also based, in `overseas`, with the id of the source that says so.
 - **Stage, and going or closed:** worked out from the rounds and the closing date.
+
+### Investors
+
+The Investors tab is made from each round's `lead`, so a new round appears there without extra work. Write a joint lead as "Kea Fund, Tui Capital and Moa". If a report leaves doubt about who led, say why in `lead_note`. That round then stays out of the tab.
+
+If reports spell one investor in two ways, add a line to `data/investor_names.json`, with the other spelling first and the name to show second:
+
+```json
+"AirTree Ventures": "Airtree"
+```
+
+Leave the round's `lead` as it is. Its venture's page keeps those words. Join two names only if you are sure they are one investor. If the data check says two investors would share a link, join them here, or give one a clearer name here.
 
 ### Amounts in other currencies
 

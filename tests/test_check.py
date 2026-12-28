@@ -54,6 +54,8 @@ def test_source_that_does_not_exist(good, kind):
 def test_badly_formed_round_date(good, bad):
     first(good)["date"] = bad
     fails(good, "kite-r1", "badly formed")
+    first(good)["lead"] = "Kea Fund"  # a lead must not turn the sentence into a crash
+    fails(good, "kite-r1", "badly formed")
 
 
 def test_badly_formed_event_date(good):
@@ -347,10 +349,38 @@ def test_group_fits_the_rounds(good, group, label, fits):
     (lambda d: d["corrections"].pop("address"), "'address' is a required property"),
     (lambda d: d["currency_rates"]["NZD"].update({"2020": 0.65}), "currency_rates > NZD > 2020"),
     (lambda d: d["venture_firms"].append({"firm": "Kea Fund", "url": "", "read": True}), "'note' is a required property"),
+    (lambda d: d.pop("investor_names"), "'investor_names' is a required property"),
+    (lambda d: d["investor_names"].update({"Kea Ventures": ""}), "investor_names > Kea Ventures"),
 ])
 def test_the_other_files_have_a_shape_too(good, break_it, words):
     break_it(good)
     fails(good, words)
+
+
+def test_two_investors_cannot_share_a_link(good):
+    first(good)["lead"], good["ventures"][1]["rounds"][0]["lead"] = "Kea Fund", "KEA fund"
+    fails(good, "'KEA fund' and 'Kea Fund' would share the link 'kea-fund'")
+    good["investor_names"] = {"KEA fund": "Kea Fund"}  # one investor after all
+    assert check.problems(good) == []
+    good["investor_names"] = {"KEA fund": "Kea Fund of Perth"}  # or two, told apart
+    assert check.problems(good) == []
+
+
+def test_a_doubtful_lead_has_no_page_so_it_shares_no_link(good):
+    first(good).update(lead="Kea Fund", lead_note="not as lead")
+    good["ventures"][1]["rounds"][0]["lead"] = "KEA fund"
+    assert check.problems(good) == []
+
+
+@pytest.mark.parametrize("lead", ["鸟", "Kea and "])
+def test_an_investor_needs_a_link(good, lead):
+    first(good)["lead"] = lead
+    fails(good, "no letter from a to z or number")
+
+
+def test_a_spelling_leads_straight_to_the_name_to_show(good):
+    good["investor_names"] = {"Kea Ventures": "Kea Fund", "Kea Fund": "Kea"}
+    fails(good, "'Kea Ventures' is shown as 'Kea Fund', which is itself listed as another spelling")
 
 
 def test_undated_event_must_say_so(good):
