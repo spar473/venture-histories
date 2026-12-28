@@ -1,0 +1,50 @@
+{
+  "id": "authsignal",
+  "name": "Authsignal",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2022,
+  "founded_sources": [
+    "authsignal-s2"
+  ],
+  "group": "no-series-found",
+  "what": "Develops customer authentication and fraud prevention orchestration software.",
+  "industry": "Business software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "authsignal-r1",
+      "date": "2022-09-08",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 1.5,
+      "currency": "NZD",
+      "usd_m": 0.91,
+      "usd_basis": "converted",
+      "usd_rate": 0.60694,
+      "usd_rate_from": "European Central Bank",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Blackbird notes its initial seed investment was in 2022.",
+      "sources": [
+        "authsignal-s1",
+        "authsignal-s2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "Two profile pages say it was founded in 2021. The company's own release says 2022, which is used here."
+  ],
+  "unknown": [
+    "Whether earlier capital was raised before the September 2022 seed round"
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-29"
+}
