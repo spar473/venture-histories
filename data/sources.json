@@ -5567,5 +5567,29 @@
     "supports": [
       "Vessev: Series A 2026-08-21"
     ]
+  },
+  "authsignal-s1": {
+    "id": "authsignal-s1",
+    "url": "https://www.blackbird.vc/portfolio/authsignal",
+    "publisher": "Blackbird",
+    "title": "AuthSignal | Blackbird",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Authsignal: Seed 2022-09"
+    ]
+  },
+  "authsignal-s2": {
+    "id": "authsignal-s2",
+    "url": "https://cyberdefensegenius.com/company/authsignal/",
+    "publisher": "Cyber Defense Genius",
+    "title": "Authsignal",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Authsignal: Seed 2022-09"
+    ]
   }
 }
