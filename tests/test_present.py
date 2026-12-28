@@ -3,8 +3,8 @@ import pytest
 
 from histories.dates import in_words
 from histories.files import load
-from histories.present import (across, dot_size, hedge, millions, money, months_in_words, phone_name, place, plain, short_name,
-                               site, timeline_end, total)
+from histories.present import (across, as_reported, dot_size, exchange, furthest_stage, hedge, millions, money,
+                               months_in_words, phone_name, place, plain, short_name, site, timeline_end, total)
 from tests.invented import dataset, event, round_, venture
 from tests.test_reference import first_given
 
@@ -262,13 +262,63 @@ def test_a_closed_ventures_line_ends_when_it_closed():
     assert v["line"]["to"] == across("2021-01-01", timeline_end("2024-01-01"))  # the date these invented facts are from
 
 
-def test_the_introduction_says_the_list_was_picked_only_while_the_pattern_is_true():
+def test_the_introduction_says_how_the_list_was_picked_with_the_true_counts():
     data = first_given()
     s = site(data)
     assert s["introduction"] == "35 real New Zealand and Australian ventures, picked by hand."
     assert s["selection"].startswith("All 7 Australian ones reached Series C, and all 10 that closed")
     next(v for v in data["ventures"] if v["id"] == "heidi")["group"] = "growing"
-    assert site(data)["selection"] == "So this can’t show success rates."
+    next(v for v in data["ventures"] if v["id"] == "winely")["country"] = "AU"
+    assert site(data)["selection"].startswith("6 of the 8 Australian ones reached Series C, and 9 of the 10 that closed")
+    assert site(dataset(venture("kite", [round_("a", "2020-01-01", "Seed", 1)])))["selection"] == "So this can’t show success rates."
+
+
+# What the list can be filtered by -------------------------------------------------------------------
+
+@pytest.mark.parametrize("labels, stage", [
+    (["Pre-seed"], "Pre-seed"), (["Pre-seed", "Seed extension"], "Seed"), (["Seed", "Series A extension"], "Series A"),
+    (["Series B first money", "Series A"], "Series B"), (["Series C"], "Series C or later"), (["Series H"], "Series C or later"),
+    (["Seed", "Pre-Series A"], "Seed"), (["Post-seed", "Funding round"], "No stage named"),
+])
+def test_the_furthest_stage_named(labels, stage):
+    assert furthest_stage([{"label": x} for x in labels]) == stage
+
+
+def test_filters_count_what_they_leave():
+    going = venture("kite", [round_("a", "2020-01-01", "Seed", 1)], ai_source="s1", overseas={"text": "Based in Paris", "source": "s1"})
+    closed = venture("reel", [round_("b", "2020-01-01", "Series A", 1)], [event("e", "2021-01-01", ["liquidation"])],
+                     group="stopped", stopped_on="2021-01-01", country="AU")
+    s = site(dataset(going, closed))
+    assert [(c["name"], c["count"]) for c in s["filters"]["where"]] == [
+        ("New Zealand", 1), ("Australia", 1), ("Moved or based overseas", 1)]
+    assert [(c["name"], c["count"]) for c in s["filters"]["area"]] == [("AI", 1), ("Things", 2)]
+    assert [(c["name"], c["count"]) for c in s["filters"]["stage"]] == [("Seed", 1), ("Series A", 1)]
+    assert [c["count"] for c in s["filters"]["state"]] == [1, 1]
+    for name, field in (("where", "where"), ("area", "areas"), ("stage", "stage"), ("state", "state")):
+        for c in s["filters"][name]:
+            assert sum(c["id"] in v[field] if isinstance(v[field], list) else c["id"] == v[field] for v in s["ventures"]) == c["count"]
+
+
+# The original amounts beside the US dollars ---------------------------------------------------------
+
+def test_the_total_in_the_currencies_the_reports_gave():
+    a = round_("a", "2020-01-01", "Seed", 1.5, "NZD", 1, "converted")
+    b = round_("b", "2020-01-02", "Series A", 2, "NZD", 1.3, "converted")
+    usd, bare = round_("c", "2020-01-03", "Series B", 10), round_("d", "2020-01-04", "Series C", 4, "not stated")
+    again = round_("e", "2020-01-05", "Series C", 99, counts_in_total=False)
+    assert as_reported([a, b, usd, bare, again]) == "NZ$3.5m + US$10m + $4m, currency not stated"
+    assert as_reported([usd]) is None  # it would only repeat the total
+    assert as_reported([round_("f", "2020-01-01", "Seed")]) is None
+
+
+def test_how_the_us_dollars_were_worked_out():
+    yearly = {"NZD": {"2020": {"rate": 0.65, "basis": "average of the year"}}}
+    converted = round_("a", "2020-01-01", "Seed", 1, "NZD", 0.67, "converted", usd_rate=0.67, usd_rate_from="European Central Bank")
+    assert exchange(converted, yearly) == "NZ$1 = US$0.6700, European Central Bank, latest rate by that day"
+    assert exchange(round_("a", "2020", "Seed", 1, "NZD", 0.65, "converted"), yearly) == "NZ$1 = US$0.6500, average of the year 2020"
+    assert exchange(round_("a", "2020", "Seed", 1, "NZD", 0.65), yearly) == "US dollars given in a report"
+    assert exchange(round_("a", "2020", "Seed", 1), yearly) is None
+    assert exchange(round_("a", "2020", "Seed", 1, "not stated"), yearly) is None
 
 
 def test_the_timeline_still_fits_after_new_year():

@@ -20,8 +20,12 @@ ACCESS = {
     "search result title only": ("headline", "Headline only"),
     "already in VEE's evidence": ("vee", "From earlier evidence"),
 }
-FILTERS = {"series-c-plus": "Series C or later", "growing": "Series A or B", "seeded-2024-26": "NZ seeds",
-           "no-series-found": "No Series A found"}
+AI = "AI"  # an area of its own, on top of the area of the venture's industry
+OVERSEAS = "overseas"
+WHERE = {**COUNTRY, OVERSEAS: "Moved or based overseas"}
+FURTHEST = ["Pre-seed", "Seed", "Series A", "Series B", "Series C or later"]
+NO_STAGE = "No stage named"
+GOING, ENDED = "Still going", "Closed, sold or in administration"
 UNCONFIRMED_ACTIVE = "Active when last checked"
 CLOSING_WORDS = {"closure": "closing", "receivership": "receivership", "administration": "administration",
                  "liquidation": "liquidation", "sale": "sale"}
@@ -53,6 +57,33 @@ def money(amount, currency):
 
 def three_figures(n):
     return float(f"{n:.3g}")
+
+
+def as_reported(rounds):
+    """The counted amounts in the currencies the reports gave, each currency added up on its own.
+
+    None when that would only repeat the total, or when no amount is known.
+    """
+    sums = {}
+    for r in rounds:
+        if r["counts_in_total"] and r["amount_m"] is not None:
+            sums[r["currency"]] = sums.get(r["currency"], 0) + r["amount_m"]
+    if not sums.keys() - {"USD"}:
+        return None
+    return " + ".join(money(sums[c], c) for c in ("NZD", "AUD", "GBP", "USD", NOT_STATED) if c in sums)
+
+
+def exchange(r, yearly):
+    """How a round's US dollars were worked out, in one line."""
+    if r["currency"] in (None, "USD", NOT_STATED):
+        return None
+    if r["usd_basis"] == "stated":
+        return "US dollars given in a report"
+    one = f"{SYMBOL[r['currency']]}1 = US$"
+    if r.get("usd_rate"):
+        return f"{one}{r['usd_rate']:.4f}, {r['usd_rate_from']}, latest rate by that day"
+    year = r["date"][:4]
+    return f"{one}{yearly[r['currency']][year]['rate']:.4f}, {yearly[r['currency']][year]['basis']} {year}"
 
 
 def hedge(is_minimum, converted, may_count_twice=False):
@@ -90,6 +121,16 @@ def plain(text):
     """For searching: lower case, without accents, so 'matu' finds Matū."""
     split = unicodedata.normalize("NFKD", text)
     return "".join(c for c in split if not unicodedata.combining(c)).lower()
+
+
+def furthest_stage(rounds):
+    """The furthest stage any round was named after. A pre-Series A round is not a Series A."""
+    reached = []
+    for r in rounds:
+        found = re.match(r"(Pre-seed|Seed|Series [A-Z])\b", r["label"])
+        if found:
+            reached.append(FURTHEST.index(found[1]) if found[1] in FURTHEST else len(FURTHEST) - 1)
+    return FURTHEST[max(reached)] if reached else NO_STAGE
 
 
 # Places on the timeline -----------------------------------------------------------------------------
@@ -173,7 +214,7 @@ def _lead(r):
     return f"{r['lead']} ({r['lead_note']})" if r.get("lead_note") else r["lead"]
 
 
-def _round_view(r, point, v, end):
+def _round_view(r, point, v, end, yearly):
     months, running = point
     words = _sum_words(v, r["months"])  # the last running total is the venture's total, so it says the same
     usd_text = None
@@ -184,7 +225,7 @@ def _round_view(r, point, v, end):
         value = _value(r)
     return {
         "id": r["id"], "label": r["label"], "date": in_words(r["date"]),
-        "amount": money(r["amount_m"], r["currency"]), "usd": usd_text,
+        "amount": money(r["amount_m"], r["currency"]), "usd": usd_text, "rate": exchange(r, yearly),
         "lead": _lead(r), "value": value, "note": r["note"], "sources": r["sources"],
         "disclosed": r["usd_m"] is not None, "counted": r["counts_in_total"], "checked": r["human_checked"],
         "months": months, "years": roughly(r["date"], v["rounds"][0]["date"]) + _round(months / 12, 1) if months else "0",
@@ -259,13 +300,25 @@ def _total_view(v, facts):
         note = "Leaves out money reported only as $, because it doesn’t say which dollars."
     known = bool(v["total_usd_m"])
     return {"total": total(v["total_usd_m"], words), "total_words": _capital(words) if known and words else None,
-            "total_amount": total(v["total_usd_m"], ""), "total_note": note}
+            "total_amount": total(v["total_usd_m"], ""), "total_note": note,
+            "total_reported": as_reported(v["rounds"])}
+
+
+def _filters(facts, areas):
+    """What the list can be filtered by. A venture can be in two areas, and in both its own country and overseas."""
+    area = next(a["name"] for a in areas if facts["industry"] in a["industries"])
+    return {
+        "areas": [area] + [AI] * ("ai_source" in facts),
+        "where": [facts["country"]] + [OVERSEAS] * ("overseas" in facts),
+        "stage": furthest_stage(facts["rounds"]),
+        "state": ENDED if facts["stopped_on"] else GOING,
+    }
 
 
 def _venture_view(v, by_id, facts, group_names, data):
     facts_as_of = facts_date(facts, data)
     end = timeline_end(data["facts_as_of"])
-    rounds = [_round_view(r, p, v, end) for r, p in zip(v["rounds"], v["curve"])]
+    rounds = [_round_view(r, p, v, end, data["currency_rates"]) for r, p in zip(v["rounds"], v["curve"])]
     first, last, stopped = rounds[0], rounds[-1], bool(v["stop"])
     value, status = v["value"], status_in_words(v, data["sources"])
     leads = list(dict.fromkeys(r["lead"] for r in v["rounds"] if r["lead"]))
@@ -273,6 +326,8 @@ def _venture_view(v, by_id, facts, group_names, data):
     return {
         "id": v["id"], "name": v["name"], "short_name": short_name(v["name"]),
         "phone_name": phone_name(v["name"]), "what": v["what"],
+        **_filters(facts, data["areas"]),
+        "ai_source": facts.get("ai_source"), "overseas": facts.get("overseas"),
         "place": place(facts), "industry": v["industry"], "group": v["group"], "group_name": group_names[v["group"]],
         "status": status, "stopped": stopped, "closing": closing(v),
         "founded": v["founded"], "founded_sources": facts["founded_sources"],
@@ -292,7 +347,7 @@ def _venture_view(v, by_id, facts, group_names, data):
         "look_alikes": _look_alikes(v, by_id),
         "line": {"from": first["x"], "to": across(v["stop"] or facts_as_of, end)},
         "facts_as_of": in_words(facts_as_of, long=True), "no_line": _no_line(v),
-        "search": plain(" ".join([v["name"], v["what"], v["city"], v["industry"], *leads])),
+        "search": plain(" ".join([v["name"], v["what"], v["city"], v["industry"], *leads, facts.get("overseas", {}).get("text", "")])),
     }
 
 
@@ -309,7 +364,7 @@ def _orders(ventures):
 def _sources(data):
     used = {}
     for v in data["ventures"]:
-        ids = list(v["founded_sources"])
+        ids = [*v["founded_sources"], *filter(None, [v.get("ai_source"), v.get("overseas", {}).get("source")])]
         for fact in v["rounds"] + v["events"]:
             ids += fact["sources"]
         for i in ids:
@@ -333,10 +388,17 @@ def _introduction(data):
     au = [v for v in ventures if v["country"] == "AU"]
     closed = [v for v in ventures if v["group"] == "stopped"]
     text = f"{len(ventures)} real New Zealand and Australian ventures, picked by hand."
-    if au and closed and all(v["group"] == "series-c-plus" for v in au) and all(v["country"] == "NZ" for v in closed):
-        return text, (f"All {len(au)} Australian ones reached Series C, and all {len(closed)} that closed, were sold or went "
-                      "into administration are from New Zealand. So this can’t show success rates or compare the two countries.")
-    return text, "So this can’t show success rates."
+    late = sum(v["group"] == "series-c-plus" for v in au)
+    from_nz = sum(v["country"] == "NZ" for v in closed)
+    if not (late and from_nz):
+        return text, "So this can’t show success rates."
+    return text, (f"{_capital(_share(late, len(au)))} Australian ones reached Series C, and {_share(from_nz, len(closed))} that "
+                  "closed, were sold or went into administration are from New Zealand. So this can’t show success rates or "
+                  "compare the two countries.")
+
+
+def _share(some, everyone):
+    return f"all {everyone}" if some == everyone else f"{some} of the {everyone}"
 
 
 def _dates(data):
@@ -357,6 +419,13 @@ def _sourced(data):
     return f"All {len(facts)} rounds and events link to the public reports behind them."
 
 
+def _choices(names, ventures, field):
+    """Each choice in a filter with how many ventures it leaves, without the empty ones."""
+    counts = [(id, name, sum(id in v[field] if isinstance(v[field], list) else id == v[field] for v in ventures))
+              for id, name in names]
+    return [{"id": id, "name": name, "count": n} for id, name, n in counts if n]
+
+
 def site(data):
     """The one file the site reads."""
     worked = work_out(data)
@@ -364,7 +433,8 @@ def site(data):
     raw = {v["id"]: v for v in data["ventures"]}
     groups = data["collection"]["groups"]
     group_names = {g["id"]: g["name"] for g in groups}
-    industries = [v["industry"] for v in data["ventures"]]
+    ventures = [_venture_view(v, by_id, raw[v["id"]], group_names, data) for v in worked["ventures"]]
+    same = lambda names: [(n, n) for n in names]  # noqa: E731
     sources = _sources(data)
     end = timeline_end(data["facts_as_of"])
     introduction, selection = _introduction(data)
@@ -378,13 +448,17 @@ def site(data):
         "corrections": data["corrections"]["address"],
         "caveats": data["collection"]["caveats"],
         "timeline": [{"year": y, "x": across(f"{y}-01-01", end)} for y in range(TIMELINE_START, end, 2)],
-        "groups": [{**g, "filter": FILTERS.get(g["id"], g["name"])} for g in groups],
-        "industries": [{"name": i, "count": industries.count(i)} for i in data["industries"] if i in industries],
+        "groups": groups,
+        "filters": {
+            "where": _choices(WHERE.items(), ventures, "where"),
+            "area": _choices(same([AI, *(a["name"] for a in data["areas"])]), ventures, "areas"),
+            "stage": _choices(same([*FURTHEST, NO_STAGE]), ventures, "stage"),
+            "state": _choices(same([GOING, ENDED]), ventures, "state"),
+        },
         "orders": _orders(worked["ventures"]),
         "steps": [{"name": s, "middle_months": worked["medians"][s]["median"],
                    "ventures": worked["medians"][s]["n"]} for s in STEPS],
-        "ventures": [_venture_view(v, by_id, raw[v["id"]], group_names, data)
-                     for v in worked["ventures"]],
+        "ventures": ventures,
         "sources": sources,
         "source_counts": {"all": len(sources), **{c: count(c) for c in ("read", "headline", "vee")}},
         "venture_firms": data["venture_firms"],

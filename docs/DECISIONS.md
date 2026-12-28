@@ -189,3 +189,13 @@ Seven or more words on each page are the new link for reporting a mistake.
 107. **The code is under the MIT License, and the facts and wording are under CC BY 4.0.** Anyone can reuse either. The second asks them to credit Venture Histories and say what they changed.
 108. **The first person's check found one of the twenty drawn rounds wrong.** Seascape's lead is now Icehouse Ventures, not its chief executive, and the round is dated July 2026, when it was completed. Crimson's 2022 round no longer says its dollars are assumed, because the article shows they are NZ dollars. Nyriad's 2020 round now names Guy Haddleton, whom NZ Herald says led it. No lead had been found before. Each changed round needs a person to confirm it.
 109. **"Checked by a person" no longer appears beside a fact.** The owner asked for this. It marked 40 facts and made the other 188 look doubtful, when all of them link to their sources. What was confirmed, and when, is still recorded in `checks/results.json`.
+
+## Filters and currencies
+
+110. **The list has four filters instead of group buttons and an industry dropdown:** where, area, furthest stage, and going or closed. Of the 26 industries, most hold one or two ventures, so `data/areas.json` puts each into one of eight broad areas. A venture's own page still names its industry. This replaces decision 20.
+111. **AI is an area of its own, on top of a venture's area.** It needs a source that says the product uses AI, in `ai_source`. Leaving it out means that no such source was found. It doesn't mean there is no AI in the product.
+112. **"Moved or based overseas" needs a source too,** in `overseas`. It covers a venture that moved, one that is also based abroad and one that is setting up its headquarters there. Its own page says which. It still counts as a New Zealand or Australian venture.
+113. **Furthest stage is the furthest one a round was named after.** A pre-Series A round is not a Series A. A venture with no such name says "No stage named".
+114. **Every total also shows the original amounts,** each currency added up on its own. The rate behind each converted round is on the venture's page, under the rounds. Amounts printed only as "$" are still not converted.
+115. **The sentence about how the list was picked now counts.** It said "All 7 Australian ones", and would have vanished once one did not fit.
+116. **A closing or sale can also be confirmed in a message.** The owner chose this on 29 December 2026, to check sources from a phone. He opens the source and replies with the venture's name. Only then is the check recorded for him, with a note that says it came in a message. An agent's own check never counts.

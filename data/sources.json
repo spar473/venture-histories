@@ -4487,6 +4487,18 @@
       "Drumbeat: Seed 2026-09-01"
     ]
   },
+  "drum-bd": {
+    "id": "drum-bd",
+    "url": "https://www.businessdesk.co.nz/companies/startups/ai-comms-platform-drumbeat-raises-2m-in-seed-round/M2VUJVWLWZO3TLCXQNXTYYWRCA/",
+    "publisher": "BusinessDesk",
+    "title": "AI comms platform Drumbeat raises $2m in seed round",
+    "published": "2026-08-31",
+    "retrieved": "2026-12-28",
+    "access": "page read",
+    "supports": [
+      "Drumbeat: built on AI"
+    ]
+  },
   "cont-odt": {
     "id": "cont-odt",
     "url": "https://www.odt.co.nz/business/growth-from-incredible-word-of-mouth-itqiflhr",

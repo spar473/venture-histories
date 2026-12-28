@@ -15,20 +15,43 @@ test("lists every venture, with the facts date and how they were gathered", () =
   expect(site.selection).toContain("can’t show success rates");
 });
 
-test("filters by group and industry together, and says when nothing matches", async () => {
+const pick = (label: string, id: string) => userEvent.selectOptions(screen.getByLabelText(label), id);
+const CLOSED = "Closed, sold or in administration";
+
+test("filters work together, and it says when nothing matches", async () => {
   open("#/");
-  await userEvent.click(screen.getByRole("button", { name: "Closed, sold or in administration" }));
+  await pick("Going or closed", CLOSED);
   const closed = site.ventures.filter((v) => v.group === "stopped");
   expect(rows()).toHaveLength(closed.length);
-  await userEvent.selectOptions(screen.getByLabelText("Industry"), "Food tech");
-  const both = closed.filter((v) => v.industry === "Food tech").map((v) => v.name);
+  await pick("Area", "Farming and food");
+  const both = closed.filter((v) => v.areas.includes("Farming and food")).map((v) => v.name);
   expect(both).toContain("Sunfed Meats");
   expect(rows()).toEqual(both);
   expect(screen.getByRole("status").textContent).toBe(`Showing ${both.length} of ${site.ventures.length} ventures.`);
-  await userEvent.click(screen.getByRole("button", { name: "NZ seeds" }));
+  await pick("Where", "overseas");
   expect(rows()).toEqual([]);
   await userEvent.click(screen.getByRole("button", { name: "Clear the filters" }));
   expect(rows()).toHaveLength(site.ventures.length);
+  expect(screen.queryByRole("button", { name: "Clear the filters" })).toBeNull();
+});
+
+test("every choice leaves as many ventures as it says", async () => {
+  open("#/");
+  for (const [label, choices] of [["Where", site.filters.where], ["Area", site.filters.area],
+    ["Furthest stage", site.filters.stage], ["Going or closed", site.filters.state]] as const) {
+    for (const c of choices) {
+      await pick(label, c.id);
+      expect(rows(), `${label}: ${c.name}`).toHaveLength(c.count);
+    }
+    await pick(label, "");
+  }
+});
+
+test("shows the original amounts under the total, and only when they add something", () => {
+  open("#/");
+  const text = (id: string) => document.querySelector(`a.row[href="#/venture/${id}"] .n`)!.textContent;
+  expect(text("halter")).toContain("NZ$760m + US$220m");
+  expect(text("airwallex")).toBe(`Total raised: ${ventureById("airwallex")!.total}`);
 });
 
 test("searches by investor, whatever the capitals", async () => {
@@ -52,7 +75,8 @@ test("the table alternative carries every round", async () => {
   await userEvent.click(screen.getByRole("button", { name: "Show as a table" }));
   const halter = screen.getByRole("row", { name: /^Halter/ });
   expect(within(halter).getAllByRole("listitem").map((li) => li.textContent))
-    .toEqual(ventureById("halter")!.rounds.map((r) => `${r.label}, ${r.date}: ${r.amount}`));
+    .toEqual(ventureById("halter")!.rounds.map((r) => `${r.label}, ${r.date}: ${r.amount}${r.usd ? ` (${r.usd})` : ""}`));
+  expect(halter.textContent).toContain("NZ$8m (about US$5.52m)");
   expect(within(halter).getByText("None found")).toBeTruthy(); // no hint that a live venture may have closed
   const lines = [...document.querySelectorAll("table.all tbody tr")];
   expect(lines).toHaveLength(site.ventures.length);
@@ -68,7 +92,7 @@ test("the table alternative carries every round", async () => {
 
 test("keeps the filters after opening a venture and coming back", async () => {
   open("#/");
-  await userEvent.click(screen.getByRole("button", { name: "Closed, sold or in administration" }));
+  await pick("Going or closed", CLOSED);
   await goTo("#/venture/winely");
   await goTo("#/");
   expect(rows()).toHaveLength(site.ventures.filter((v) => v.group === "stopped").length);

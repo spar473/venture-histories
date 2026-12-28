@@ -33,7 +33,14 @@ If you only looked at some of the startups, leave `data/facts_as_of.json` alone.
 3. **List the change, with its reason,** in `tests/reference/changes.json`. A corrected amount, date or label goes in `corrected`. The id of a new round, event, startup or source goes in `added`. If an old round uses a new source, its `sources` line also goes in `corrected`. Something you removed goes in `TAKEN_OUT` in `tests/test_reference.py`.
 4. **Run** `python -m histories.tables`, which updates the spreadsheet copies.
 5. **Run** `python run_checks.py`. A few site tests hold real figures on purpose. If you changed one, the failing test shows the old and new text. Check the new one against the source, then update the test.
-6. **Have a person compare the new fact with its source,** then run `python -m histories.spot_check confirm halter-r2`. It asks them to type the id again, so a script can't do it.
+6. **Have a person compare the new fact with its source,** then run `python -m histories.spot_check confirm halter-r2`. It asks them to type the id again, so a script can't do it by accident. Decision 116 in [DECISIONS.md](DECISIONS.md) gives the one other way.
+
+### What the filters use
+
+- **Area:** each industry in `data/industries.json` must be in exactly one area in `data/areas.json`.
+- **AI:** put the id of a source that says the product uses AI in `ai_source`.
+- **Overseas:** put where it moved, or is also based, in `overseas`, with the id of the source that says so.
+- **Stage, and going or closed:** worked out from the rounds and the closing date.
 
 ### Amounts in other currencies
 

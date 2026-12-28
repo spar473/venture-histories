@@ -3,6 +3,10 @@
   "name": "Ivo",
   "country": "NZ",
   "city": "Founded in NZ, San Francisco since 2023",
+  "overseas": {
+    "text": "Based in San Francisco, US",
+    "source": "ivo-nbr26"
+  },
   "founded": 2021,
   "founded_sources": [
     "ivo"
@@ -10,6 +14,7 @@
   "group": "growing",
   "what": "AI that reviews contracts for in-house lawyers.",
   "industry": "Legal tech",
+  "ai_source": "ivo-al",
   "status": "Active, moved to the US",
   "rounds": [
     {

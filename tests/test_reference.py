@@ -125,6 +125,8 @@ EXPECTED = {
 # New fields on rounds and events. They add display notes and change none of the original ones.
 ADDED = {"id", "types", *SOMETIMES}
 LEFT_OUT = {*SOMETIMES, "total_note"}
+# New fields on ventures, for the filters. They can name a source added since, so they are undone too.
+ADDED_TO_VENTURES = ("ai_source", "overseas")
 # What a person recorded is not a calculation, and must be able to change.
 RECORDED = {"human_checked"}
 
@@ -154,6 +156,8 @@ def as_first_given(data, corrected=None, added=None, taken_out=None):
     data["ventures"] = [v for v in data["ventures"] if v["id"] not in added]
     data["sources"] = {k: s for k, s in data["sources"].items() if k not in added}
     for v in data["ventures"]:
+        for field in ADDED_TO_VENTURES:
+            v.pop(field, None)
         for part in ("rounds", "events"):
             v[part] = [f for f in v[part] if f["id"] not in added]
     for where, place, entry, _why in reversed(taken_out):

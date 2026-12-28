@@ -11,6 +11,7 @@
   "group": "series-c-plus",
   "what": "An AI scribe that writes clinical notes for doctors.",
   "industry": "Health tech",
+  "ai_source": "heidi-a2",
   "status": "Active",
   "rounds": [
     {

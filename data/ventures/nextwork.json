@@ -3,6 +3,10 @@
   "name": "NextWork",
   "country": "NZ",
   "city": "Founded in NZ, moving to Austin",
+  "overseas": {
+    "text": "Setting up its headquarters in Austin, US",
+    "source": "next-1"
+  },
   "founded": 2021,
   "founded_sources": [
     "next-ice"

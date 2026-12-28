@@ -71,6 +71,8 @@ def _collection(data):
             if "facts_as_of" in v and dates.precision(v["facts_as_of"]) != "day"]
     if len(set(data["industries"])) != len(data["industries"]):
         out.append("industries: an industry is listed twice")
+    placed = [i for area in data["areas"] for i in area["industries"]]
+    out += [f"areas: '{i}' must be in exactly one area" for i in data["industries"] if placed.count(i) != 1]
     return out
 
 
@@ -113,6 +115,9 @@ def _venture(v, data):
     for source in v["founded_sources"]:
         if source not in data["sources"]:
             out.append(f"{name}: founding year uses source '{source}', which does not exist")
+    for field, source in (("ai_source", v.get("ai_source")), ("overseas", v.get("overseas", {}).get("source"))):
+        if source is not None and not _supports(source, v, data):
+            out.append(f"{name}: {field} uses source '{source}', which does not exist or is not listed as supporting {v['name']}")
     for fact in v["rounds"] + v["events"]:
         out += _fact(fact, v, data)
     seen = set()
@@ -141,6 +146,10 @@ def _venture(v, data):
     return out
 
 
+def _supports(source, v, data):
+    return source in data["sources"] and any(x.split(":")[0] == v["name"] for x in data["sources"][source]["supports"])
+
+
 def _fact(fact, v, data):
     out = []
     kind = "r" if "label" in fact else "e"
@@ -149,7 +158,7 @@ def _fact(fact, v, data):
     for source in fact["sources"]:
         if source not in data["sources"]:
             out.append(f"{fact['id']}: source '{source}' does not exist")
-        elif not any(x.split(":")[0] == v["name"] for x in data["sources"][source]["supports"]):
+        elif not _supports(source, v, data):
             out.append(f"{fact['id']}: source '{source}' is not listed as supporting {v['name']}")
     if fact["date"] is None:
         if fact["date_precision"] != "unknown":

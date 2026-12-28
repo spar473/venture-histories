@@ -6,6 +6,7 @@ export interface Round {
   date: string | null;
   amount: string;
   usd: string | null;
+  rate: string | null; // how the US dollars were worked out, when the report used another currency
   lead: string | null;
   value: string | null;
   note: string | null;
@@ -54,6 +55,12 @@ export interface Venture {
   short_name: string;
   phone_name: string;
   what: string;
+  areas: string[]; // the area of its industry, and AI if a source says so
+  where: string[]; // its country, and "overseas" if a source says so
+  stage: string;
+  state: string;
+  ai_source: string | null;
+  overseas: { text: string; source: string } | null;
   place: string;
   industry: string;
   group: string;
@@ -67,6 +74,7 @@ export interface Venture {
   total_words: string | null; // "At least about"
   total_amount: string;
   total_note: string | null;
+  total_reported: string | null; // the same money in the currencies the reports gave
   total_usd_m: number | null;
   latest: string;
   value: { text: string; date: string | null } | null;
@@ -105,6 +113,13 @@ export interface Step {
   ventures: number;
 }
 
+/** One choice in a filter, with how many ventures it leaves. */
+export interface Choice {
+  id: string;
+  name: string;
+  count: number;
+}
+
 export interface Site {
   facts_as_of: string | null;
   facts_dates: string; // which facts have which date, in full sentences
@@ -115,8 +130,8 @@ export interface Site {
   corrections: string | null;
   caveats: string[];
   timeline: { year: number; x: number }[];
-  groups: { id: string; name: string; filter: string }[];
-  industries: { name: string; count: number }[];
+  groups: { id: string; name: string }[];
+  filters: { where: Choice[]; area: Choice[]; stage: Choice[]; state: Choice[] };
   orders: { group: string[]; raised: string[]; recent: string[] };
   steps: Step[];
   ventures: Venture[];

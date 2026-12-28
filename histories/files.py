@@ -42,6 +42,7 @@ def load(root=ROOT):
         "sources": read_json(data / "sources.json"),
         "currency_rates": read_json(data / "currency_rates.json"),
         "industries": read_json(data / "industries.json"),
+        "areas": read_json(data / "areas.json"),
         "venture_firms": read_json(data / "venture_firms.json"),
         "corrections": read_json(data / "corrections.json"),
     }

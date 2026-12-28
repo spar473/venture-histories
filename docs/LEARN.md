@@ -265,11 +265,11 @@ So Partly's three are Heidi, Ideally and Supie. Carepatron is the next closest. 
 | Part | What it means | Where it comes from |
 |---|---|---|
 | Sentence under the heading | How the list was picked, and what it can't show | `_introduction` in `present.py` |
-| Search and filters | Search looks at names and lead investors. Filters work together | The site only hides rows |
+| Search and filters | Search looks at names and lead investors. Filters work together, and each choice says how many ventures it has | `_filters` in `present.py`, and `data/areas.json` |
 | Each line | From the first known round to the facts date, or to closing or sale | Calculations 2.6 and 2.9 |
 | Filled dot, hollow dot | A round. A round with no disclosed amount | The round facts |
 | ×, or the word "sold" | × is the first step in closing. "Sold" means another company bought it, and nothing here says it closed. Only Aether has this | The event facts |
-| Total raised | Every known amount added up in US dollars | Calculations 2.4 and 2.5 |
+| Total raised | Every known amount added up in US dollars. Below it, the same money in the currencies the reports gave | Calculations 2.4 and 2.5, and `as_reported` in `present.py` |
 | Show as a table | The same facts as text, for anyone who can't use the picture | The same file |
 
 **Someone might ask: "So is Australia better at growing ventures?"**

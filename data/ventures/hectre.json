@@ -11,6 +11,7 @@
   "group": "growing",
   "what": "Orchard software and cameras that measure the size and colour of fruit.",
   "industry": "Agritech",
+  "ai_source": "hec-release",
   "status": "Active",
   "rounds": [
     {

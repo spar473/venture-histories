@@ -10,6 +10,7 @@
   "group": "growing",
   "what": "Makes software that in-house legal teams use to manage their matters, contracts and spending.",
   "industry": "Legal tech",
+  "ai_source": "lawvu-s6",
   "status": "Active",
   "rounds": [
     {

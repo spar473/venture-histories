@@ -9,7 +9,8 @@
 Two things are checked: twenty rounds drawn at random, ten at a time, and every event that says a stopped venture closed,
 went into receivership, administration or liquidation, or was sold. `confirm` is the only thing that sets
 human_checked to true. It shows the fact and asks a person at the keyboard to type its id again, so a script
-or an AI agent can't confirm something by accident.
+or an AI agent can't confirm something by accident. The one other way is decision 116 in docs/DECISIONS.md: the owner
+confirms a closing in a message, and `record` writes it down with a note that says so.
 """
 import argparse
 import hashlib

@@ -3,6 +3,10 @@
   "name": "Partly",
   "country": "NZ",
   "city": "Christchurch",
+  "overseas": {
+    "text": "Its executive team moved to Austin, US",
+    "source": "partly-b"
+  },
   "founded": 2020,
   "founded_sources": [
     "partly-ice"
@@ -10,6 +14,7 @@
   "group": "growing",
   "what": "A database that matches car parts to vehicles.",
   "industry": "Automotive data",
+  "ai_source": "partly-b",
   "status": "Active",
   "rounds": [
     {
