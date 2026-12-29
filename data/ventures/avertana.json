@@ -64,10 +64,9 @@
   ],
   "unknown": [
     "The founding year, because sources disagree.",
-    "Currency and exact closing date of the April 2016 $7 million funding push (s2 prints only $), and whether it was labelled Seed or Series A.",
+    "The currency and name of the April 2016 funding.",
     "Whether a seed investment by Enterprise Angels in November 2016, with no amount given, was part of the $7 million raised that year. It isn't shown as a round.",
-    "Individual rounds accounting for the $15 million cumulative total reported by NBR in April 2017 (s3) and the more than $30 million total reported on the undated University of Auckland profile (s7); both print only $.",
-    "Dates and amounts of investments by K1W1, ACC, Icehouse Ventures, WNT Ventures, SparkBox and Pacific Channel."
+    "The rounds behind the $15 million in total that NBR reported in April 2017."
   ],
   "total_is_minimum": true,
   "early_rounds_missing": true,

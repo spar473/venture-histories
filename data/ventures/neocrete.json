@@ -57,11 +57,10 @@
   ],
   "events": [],
   "conflicts": [
-    "Neocrete's website news card (seen on s5) labels the August 2026 US$3.5 million raise 'seed funding', whereas the release itself (s1, s3) calls it a funding round following 'Neocrete's seed round two years ago'."
+    "Neocrete's website labels the August 2026 round seed funding, whereas its release calls it a funding round and mentions a seed round two years earlier."
   ],
   "unknown": [
-    "Whether any equity funding rounds closed before the March 2024 US$4 million seed round.",
-    "Whether the March 2024 US$4 million seed round is the same round referenced in September 2023 (s5) as 'just closing'."
+    "Whether any round closed before the March 2024 seed round."
   ],
   "total_is_minimum": false,
   "early_rounds_missing": false,

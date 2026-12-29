@@ -26,7 +26,7 @@
       "valuation_currency": null,
       "valuation_is_minimum": false,
       "counts_in_total": true,
-      "note": "AirTree Ventures also notes an earlier pre-product angel round with no date or amount stated.",
+      "note": null,
       "sources": [
         "joyous-s4",
         "joyous-s6"
@@ -49,7 +49,7 @@
       "valuation_currency": null,
       "valuation_is_minimum": false,
       "counts_in_total": true,
-      "note": "People Matters also reports A$14.2m and notes AirTree Ventures and Icehouse Ventures participated.",
+      "note": "People Matters also gives A$14.2m. AirTree Ventures and Icehouse Ventures took part.",
       "sources": [
         "joyous-s1",
         "joyous-s3"
@@ -61,7 +61,7 @@
   "conflicts": [],
   "unknown": [
     "The details of an earlier seed round, reported in July 2018, and of an angel round before the product. Neither is shown here.",
-    "The exact day in November 2019 that the seed round was announced.",
+    "The exact day in November 2019 that the $4 million seed round was announced.",
     "Whether Joyous raised any funding after the September 2021 Series A."
   ],
   "total_is_minimum": true,

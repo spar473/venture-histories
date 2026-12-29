@@ -27,7 +27,7 @@
       "valuation_currency": null,
       "valuation_is_minimum": false,
       "counts_in_total": true,
-      "note": "Reported as a $30 million raise as the company emerged from stealth and opened a Christchurch lab (s2 and s3 summarize early December 2026 New Zealand news coverage). Neither source states the currency or round label, and it is unclear whether the $30m is this round alone or cumulative total raised.",
+      "note": "Dealroom calls it a $30 million raise. B2B News says $30 million of investor money, which could be the total so far.",
       "sources": [
         "ternary-kinetics-s2",
         "ternary-kinetics-s3"
@@ -55,9 +55,9 @@
     "Icehouse Ventures and Far Out place it in Auckland, whereas B2B News calls it a Christchurch startup."
   ],
   "unknown": [
-    "Currency, exact announcement date, round label and lead investor for the December 2026 $30 million raise (s2 and s3 print only $, and NZ Herald / The Press articles were not opened directly).",
-    "Whether the $30 million reported in December 2026 is a single round or cumulative funding including earlier pre-seed/seed investment.",
-    "Dates, amounts and leads for earlier investments by Outset Ventures Fund II (mentioned by May 2025 in s6), Blackbird, Icehouse Ventures, K1W1, DNX Ventures and Motion Capital."
+    "The currency, exact date, name and lead investor of the money reported in December 2026.",
+    "Whether the $30 million is one round or everything raised so far.",
+    "Dates and amounts of earlier investments."
   ],
   "total_is_minimum": true,
   "early_rounds_missing": true,
