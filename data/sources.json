@@ -5725,5 +5725,335 @@
     "supports": [
       "Number 8 Bio: Seed 2024-09-11"
     ]
+  },
+  "andfoods-s1": {
+    "id": "andfoods-s1",
+    "url": "https://www.masseyventures.co.nz/26032024",
+    "publisher": "Massey Ventures",
+    "title": "ANDFOODS creams it with $2.7m 'seed' round",
+    "published": "2024-03-26",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "AndFoods: Seed 2024-03"
+    ]
+  },
+  "andfoods-s2": {
+    "id": "andfoods-s2",
+    "url": "https://www.proteinproductiontechnology.com/post/new-zealands-andfoods-creams-it-with-nz-2-7-million-seed-round",
+    "publisher": "Protein Production Technology International",
+    "title": "New Zealand's ANDFOODS creams it with NZ$2.7 million 'seed' round",
+    "published": "2024-03-18",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "AndFoods: Seed 2024-03"
+    ]
+  },
+  "andfoods-s3": {
+    "id": "andfoods-s3",
+    "url": "https://www.massey.ac.nz/about/news/four-massey-ventures-spinouts-secure-millions-to-scale-globally/",
+    "publisher": "Massey University",
+    "title": "Four Massey Ventures spinouts secure millions to scale globally",
+    "published": "2026-03-18",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "AndFoods: Seed extension 2026-03"
+    ]
+  },
+  "andfoods-s5": {
+    "id": "andfoods-s5",
+    "url": "https://jobs.icehouseventures.co.nz/companies/andfoods-2",
+    "publisher": "Icehouse Ventures",
+    "title": "ANDFOODS | Icehouse Ventures Job Board",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "AndFoods: founded 2023"
+    ]
+  },
+  "andfoods-s6": {
+    "id": "andfoods-s6",
+    "url": "https://andfoods.co/news/",
+    "publisher": "ANDFOODS",
+    "title": "In the News",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "AndFoods: event 2026-11"
+    ]
+  },
+  "aspiring-materials-s1": {
+    "id": "aspiring-materials-s1",
+    "url": "https://www.aspiringmaterials.com/our-news",
+    "publisher": "Aspiring Materials",
+    "title": "Media Room",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Aspiring Materials: Funding round 2023-09-26",
+      "Aspiring Materials: event 2024-12-19"
+    ]
+  },
+  "aspiring-materials-s2": {
+    "id": "aspiring-materials-s2",
+    "url": "https://constructionnews.co.nz/2021/11/23/carbon-capture-tech-creates-new-building-products/",
+    "publisher": "New Zealand Construction News",
+    "title": "Carbon capture tech creates new building products",
+    "published": "2021-11-23",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Aspiring Materials: Pre-seed 2021-10-15"
+    ]
+  },
+  "aspiring-materials-s3": {
+    "id": "aspiring-materials-s3",
+    "url": "https://info.scoop.co.nz/Aspiring_Materials",
+    "publisher": "Scoop (company release summary)",
+    "title": "Aspiring Materials | Scoop InfoPages",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Aspiring Materials: Pre-seed 2021-10-15"
+    ]
+  },
+  "aspiring-materials-s4": {
+    "id": "aspiring-materials-s4",
+    "url": "https://www.beehive.govt.nz/release/rif-backs-critical-minerals-and-hydrogen-plant",
+    "publisher": "Beehive.govt.nz (New Zealand Government)",
+    "title": "RIF backs critical minerals and hydrogen plant",
+    "published": "2026-08-12",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Aspiring Materials: event 2026-08-12"
+    ]
+  },
+  "aspiring-materials-s5": {
+    "id": "aspiring-materials-s5",
+    "url": "https://www.aspiringmaterials.com/faqs",
+    "publisher": "Aspiring Materials",
+    "title": "FAQs",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Aspiring Materials: event 2025-03"
+    ]
+  },
+  "kwetta-s2": {
+    "id": "kwetta-s2",
+    "url": "https://transporttalk.co.nz/news/napier-ev-charging-startup-raises-17-5m-eyes-heavy-transport",
+    "publisher": "TransportTalk",
+    "title": "Kiwi EV charging startup raises $17.5m, eyes heavy transport",
+    "published": "2025-01-30",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Kwetta: founded 2021",
+      "Kwetta: Series A 2025-01"
+    ]
+  },
+  "kwetta-s3": {
+    "id": "kwetta-s3",
+    "url": "https://www.virescent.vc/kwetta-investment-notes/",
+    "publisher": "Virescent Ventures",
+    "title": "Kwetta: Investment Notes",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Kwetta: Series A 2025-01"
+    ]
+  },
+  "kwetta-s4": {
+    "id": "kwetta-s4",
+    "url": "https://www.pv-magazine-australia.com/press-releases/new-zealand-electric-vehicle-charger-developer-kwetta-raises-15-9-million-to-drive-global-growth/",
+    "publisher": "pv magazine Australia (press release)",
+    "title": "New Zealand electric vehicle charger developer Kwetta raises $15.9 million to drive global growth",
+    "published": "2025-02-05",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Kwetta: Series A 2025-01"
+    ]
+  },
+  "kwetta-s5": {
+    "id": "kwetta-s5",
+    "url": "https://www.kwetta.com/news/kwetta-launches-in-europe",
+    "publisher": "Kwetta",
+    "title": "Kwetta launches in Europe",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Kwetta: Series A 2025-01"
+    ]
+  },
+  "kwetta-s6": {
+    "id": "kwetta-s6",
+    "url": "https://rominwest.nl/en/news/investment-in-quetta-is-a-solution-to-network-congestion-in-electric-freight-transport/",
+    "publisher": "ROM InWest",
+    "title": "Investment in Kwetta: a solution to network congestion in electric freight transport",
+    "published": "2026-12-02",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Kwetta: Funding round 2026-12-02",
+      "Kwetta: event 2025"
+    ]
+  },
+  "kwetta-s7": {
+    "id": "kwetta-s7",
+    "url": "https://b2bnews.co.nz/news/kwettas-ampol-deal-takes-napier-ev-tech-to-australia/",
+    "publisher": "B2B News",
+    "title": "Kwetta's Ampol deal takes Napier EV tech to Australia",
+    "published": "2026-12-16",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Kwetta: event 2026-12-16"
+    ]
+  },
+  "miruku-s1": {
+    "id": "miruku-s1",
+    "url": "https://www.prnewswire.com/news-releases/miruku-a-new-zealand-animal-free-dairy-start-up-emerges-from-stealth-on-foodtech-vc-investment-301507390.html",
+    "publisher": "PR Newswire (company release)",
+    "title": "Miruku, a New Zealand animal-free dairy start-up emerges from stealth on Foodtech VC investment",
+    "published": "2022-03-22",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Miruku: founded 2020",
+      "Miruku: Seed 2022-03-22"
+    ]
+  },
+  "miruku-s2": {
+    "id": "miruku-s2",
+    "url": "https://www.proteinproductiontechnology.com/post/miruku-dairy-seed-system-start-up-raises-pre-series-a",
+    "publisher": "Protein Production Technology International",
+    "title": "Miruku dairy seed system start-up raises Pre-Series A",
+    "published": "2024-02-19",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Miruku: Pre-Series A 2024-02-19"
+    ]
+  },
+  "miruku-s3": {
+    "id": "miruku-s3",
+    "url": "https://www.motioncapital.co.nz/media/miruku-investment-notes",
+    "publisher": "Motion Capital",
+    "title": "Miruku - Investment Notes",
+    "published": null,
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Miruku: Pre-Series A 2024-02-19"
+    ]
+  },
+  "miruku-s4": {
+    "id": "miruku-s4",
+    "url": "https://techcrunch.com/2024/02/18/miruku-plant-dairy-food-tech/",
+    "publisher": "TechCrunch",
+    "title": "Miruku grabs more capital as its plant-based dairy tech reaches proof of concept",
+    "published": "2024-02-18",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Miruku: Pre-Series A 2024-02-19"
+    ]
+  },
+  "miruku-s6": {
+    "id": "miruku-s6",
+    "url": "https://movac.co.nz/article/an-agritech-and-foodtech-start-up-growing-dairy-pr/",
+    "publisher": "Movac",
+    "title": "An AgriTech and FoodTech start-up growing dairy proteins and fats in plants",
+    "published": "2022-12-09",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Miruku: Seed 2022-03-22"
+    ]
+  },
+  "onside-s2": {
+    "id": "onside-s2",
+    "url": "https://www.farmersweekly.co.nz/news/onside-secures-cash-cache/",
+    "publisher": "Farmers Weekly",
+    "title": "Onside secures cash cache",
+    "published": "2020-10-13",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Onside: founded 2015",
+      "Onside: Funding round 2020-10-13"
+    ]
+  },
+  "onside-s3": {
+    "id": "onside-s3",
+    "url": "https://www.getonside.com/nz/news-and-media/onside-announces-board-changes-and-11m-capital-raise",
+    "publisher": "Onside",
+    "title": "Onside announces board changes and $1.1m capital raise",
+    "published": "2025-03-03",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Onside: Funding round 2025-03-03"
+    ]
+  },
+  "onside-s4": {
+    "id": "onside-s4",
+    "url": "https://www.farmersweekly.co.nz/technology/onside-and-assura-form-new-agriculture-platform/",
+    "publisher": "Farmers Weekly",
+    "title": "Onside and Assura form new agriculture platform",
+    "published": "2026-09-22",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Onside: event 2026-09-22"
+    ]
+  },
+  "onside-s5": {
+    "id": "onside-s5",
+    "url": "https://itbrief.co.nz/story/onside-acquires-assura-to-expand-agriculture-software",
+    "publisher": "IT Brief New Zealand",
+    "title": "Onside acquires Assura to expand agriculture software",
+    "published": "2026-10-05",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Onside: founded 2015"
+    ]
+  },
+  "onside-s6": {
+    "id": "onside-s6",
+    "url": "https://www.getonside.com/nz/news-and-media/onsides-new-biosecurity-technology-protects-new-zealand-food-security",
+    "publisher": "Onside",
+    "title": "Onside's new biosecurity technology protects New Zealand food security",
+    "published": "2024-08-19",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Onside: event 2022"
+    ]
+  },
+  "onside-s7": {
+    "id": "onside-s7",
+    "url": "https://nzentrepreneur.co.nz/agri-app-onside-aims-for-america-after-australian-achievements/",
+    "publisher": "NZ Entrepreneur Magazine",
+    "title": "Agri-app Onside aims for America after Australian achievements",
+    "published": "2021-11-02",
+    "retrieved": "2026-12-29",
+    "access": "page read",
+    "supports": [
+      "Onside: Funding round 2020-10-13",
+      "Onside: event 2021-07"
+    ]
   }
 }

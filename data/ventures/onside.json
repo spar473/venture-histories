@@ -1,0 +1,111 @@
+{
+  "id": "onside",
+  "name": "Onside",
+  "country": "NZ",
+  "city": "Christchurch",
+  "founded": 2015,
+  "founded_sources": [
+    "onside-s2",
+    "onside-s5"
+  ],
+  "group": "no-series-found",
+  "what": "Develops rural operations, health and safety, contractor management and biosecurity traceability software for agricultural properties and agribusinesses.",
+  "industry": "Agritech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "onside-r1",
+      "date": "2020-10-13",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 2.5,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "No round label, currency, or lead investor was stated. Farmers Weekly reported investors included Compac, K1W1, NZ Growth Capital Partners, and Icehouse Ventures.",
+      "sources": [
+        "onside-s2",
+        "onside-s7"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "onside-r2",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 1.1,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Disclosed in Onside's 3 March 2025 press release announcing board changes as a recent capital raise; exact closing date, round label, currency, and investors were not stated.",
+      "sources": [
+        "onside-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "onside-e1",
+      "date": "2021-07",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Launched in Australia.",
+      "sources": [
+        "onside-s7"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "onside-e2",
+      "date": "2022",
+      "date_precision": "year",
+      "types": [
+        "company_news"
+      ],
+      "text": "Established a $9m (currency not stated) multi-year biosecurity app project co-invested with the Ministry for Primary Industries' SFF Futures fund.",
+      "sources": [
+        "onside-s6"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "onside-e3",
+      "date": "2026-09-22",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Farmers Weekly reported that Onside had acquired Christchurch-based software company Assura for an undisclosed price.",
+      "sources": [
+        "onside-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "Currency, exact closing date, round label, and lead investor for the October 2020 $2.5 million equity raise.",
+    "Currency, exact closing date, round label, and participating investors for the $1.1 million capital raise disclosed in Onside's 3 March 2025 press release.",
+    "Rounds that aren't listed here: money from friends and family before October 2020, and a bridge round in late 2021.",
+    "Exact acquisition date and price for Assura (reported by Farmers Weekly on 22 September 2026 and IT Brief on 5 October 2026).",
+    "Whether Onside received earlier equity investment before October 2020 (Farmers Weekly states it had received support from Callaghan Innovation and AGMARDT)."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-29"
+}

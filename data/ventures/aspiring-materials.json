@@ -1,0 +1,110 @@
+{
+  "id": "aspiring-materials",
+  "name": "Aspiring Materials",
+  "country": "NZ",
+  "city": "Christchurch",
+  "founded": null,
+  "founded_sources": [],
+  "group": "no-series-found",
+  "what": "Develops chemical processing technology to extract critical minerals, carbon-capturing compounds, and green hydrogen from olivine rock.",
+  "industry": "Climate tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "aspiring-materials-r1",
+      "date": "2021-10-15",
+      "date_precision": "day",
+      "label": "Pre-seed",
+      "amount_m": 1,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "With support from Outset Ventures.",
+      "sources": [
+        "aspiring-materials-s3",
+        "aspiring-materials-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "aspiring-materials-r2",
+      "date": "2023-09-26",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 1.5,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Motion Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Company media room lists a 26 September 2023 release for $1.5M led by Motion Capital without naming a round stage; Motion Capital's undated investment notes refer to leading a $4m pre-seed raise and investing $1m.",
+      "sources": [
+        "aspiring-materials-s1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "aspiring-materials-e1",
+      "date": "2024-12-19",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Selected to join the investment portfolio of US non-profit Elemental Impact.",
+      "sources": [
+        "aspiring-materials-s1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "aspiring-materials-e2",
+      "date": "2025-03",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Commissioned Stage 1 of its mineral processing pilot plant in Christchurch.",
+      "sources": [
+        "aspiring-materials-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "aspiring-materials-e3",
+      "date": "2026-08-12",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "The New Zealand Government announced a $15 million Regional Infrastructure Fund allocation (planned as a mix of loan and equity, with details to be finalised) towards a $31 million commercial-scale plant in Southland.",
+      "sources": [
+        "aspiring-materials-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Aspiring Materials' media room lists a 26 September 2023 release for a $1.5M investment led by Motion Capital, whereas Motion Capital's undated investment notes say it led a $4m pre-seed raise (investing $1m itself). It is not confirmed whether these describe the same round or separate closes."
+  ],
+  "unknown": [
+    "The currency of the $1 million (October 2021) and $1.5 million (September 2023) rounds, and of the $4m figure in Motion Capital's undated note and the $15 million Regional Infrastructure Fund allocation; sources print only $.",
+    "Whether Motion Capital's undated $4m pre-seed note is a larger close of the September 2023 round or a separate round.",
+    "Whether Elemental Impact or Impact Ventures contributed equity amounts and on what dates.",
+    "Whether any seed round closed in 2025 or 2026; a paywalled report in August 2025 noted it was raising $10m.",
+    "The founding year. A November 2021 report says only that it was co-founded two years earlier."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-29"
+}

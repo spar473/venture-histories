@@ -1,0 +1,100 @@
+{
+  "id": "kwetta",
+  "name": "Kwetta",
+  "country": "NZ",
+  "city": "Napier",
+  "founded": 2021,
+  "founded_sources": [
+    "kwetta-s2"
+  ],
+  "group": "growing",
+  "what": "Develops grid-connected high-power electric vehicle charging hardware for heavy transport fleets, bus depots and charge point operators.",
+  "industry": "Electric vehicles",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "kwetta-r1",
+      "date": "2025-01",
+      "date_precision": "month",
+      "label": "Series A",
+      "amount_m": 17.5,
+      "currency": "NZD",
+      "usd_m": 10.5,
+      "usd_basis": "stated",
+      "lead": "Blackbird Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "TransportTalk reported NZ$17.5m (US$10.5m stated) on 30 January 2025; participating investors included Virescent Ventures Fund II, Icehouse Ventures, Outset Ventures (cited by Virescent), and Z Energy (TransportTalk states Z owned 7% of the business). B2B News cites an NZ Herald report dated 27 January 2025 that was not opened.",
+      "sources": [
+        "kwetta-s2",
+        "kwetta-s3",
+        "kwetta-s4",
+        "kwetta-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "kwetta-r2",
+      "date": "2026-12-02",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "ROM InWest announced it was investing in Kwetta alongside other investors to support European expansion from Amsterdam. No round name, amount, currency, or lead investor was disclosed.",
+      "sources": [
+        "kwetta-s6"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "kwetta-e1",
+      "date": "2025",
+      "date_precision": "year",
+      "types": [
+        "company_news"
+      ],
+      "text": "Opened an office in Amsterdam in the Northern Hemisphere spring of 2025.",
+      "sources": [
+        "kwetta-s6"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "kwetta-e2",
+      "date": "2026-12-16",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "B2B News reported that Ampol had switched on Kwetta's charging technology at two AmpCharge sites at Wyong, New South Wales.",
+      "sources": [
+        "kwetta-s7"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "The January 2025 Series A round is reported in different currencies across sources, likely reflecting conversions: TransportTalk (30 January 2025) prints US$10.5 million (NZ$17.5m); Virescent Ventures prints A$16m; pv magazine Australia (5 February 2025) prints $15.9 million without stating a currency; Kwetta's European launch page prints €9.25 million."
+  ],
+  "unknown": [
+    "Whether any seed or earlier equity rounds closed before the January 2025 Series A (B2B News states Z Energy and Icehouse Ventures followed on in the Series A, and Virescent mentions Outset, suggesting earlier investment not detailed in opened sources).",
+    "Exact announcement date of the January 2025 Series A round beyond TransportTalk's 30 January 2025 report (B2B News cites a 27 January 2025 NZ Herald article that was not opened).",
+    "Amount, currency, round label, lead investor, and exact closing date of the December 2026 investment announced by ROM InWest.",
+    "Exact dates of the Z Energy pilot in 2023, the Amsterdam office opening in spring 2025, and the Ampol Wyong deployment beyond B2B News's citation of a 12 November 2026 Ampol release."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-29"
+}
