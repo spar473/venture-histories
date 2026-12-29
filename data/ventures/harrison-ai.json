@@ -79,7 +79,34 @@
       "human_checked": false
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "harrison-ai-e1",
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "types": [
+        "valuation"
+      ],
+      "text": "Founders disclosed for the first time that the February 2025 Series C was at a valuation of $789 million (currency not stated; Forbes Australia prints only $).",
+      "sources": [
+        "harrison-ai-u20261230-s1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "harrison-ai-e2",
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Reported contracted annual recurring revenue of $40 million (currency not stated), after cutting 15% of its workforce earlier in 2026.",
+      "sources": [
+        "harrison-ai-u20261230-s1"
+      ],
+      "human_checked": false
+    }
+  ],
   "conflicts": [
     "The Series B of A$129m is US$92.3m in TechCrunch, which is used here, and US$97m in Startup Daily."
   ],
@@ -88,5 +115,6 @@
   ],
   "total_is_minimum": false,
   "early_rounds_missing": false,
-  "stopped_on": null
+  "stopped_on": null,
+  "facts_as_of": "2026-12-30"
 }

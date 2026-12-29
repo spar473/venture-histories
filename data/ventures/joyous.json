@@ -1,0 +1,72 @@
+{
+  "id": "joyous",
+  "name": "Joyous",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2017,
+  "founded_sources": [
+    "joyous-s3"
+  ],
+  "group": "growing",
+  "what": "Provides conversational employee feedback software for large organisations as an alternative to anonymous annual surveys.",
+  "industry": "Business software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "joyous-r1",
+      "date": "2019-11",
+      "date_precision": "month",
+      "label": "Seed",
+      "amount_m": 4,
+      "currency": "NZD",
+      "usd_m": 2.64,
+      "usd_basis": "converted",
+      "lead": "AirTree Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "AirTree Ventures also notes an earlier pre-product angel round with no date or amount stated.",
+      "sources": [
+        "joyous-s4",
+        "joyous-s6"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "joyous-r2",
+      "date": "2021-09-28",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 15,
+      "currency": "NZD",
+      "usd_m": 10.44,
+      "usd_basis": "converted",
+      "usd_rate": 0.69591,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Square Peg",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "People Matters also reports A$14.2m and notes AirTree Ventures and Icehouse Ventures participated.",
+      "sources": [
+        "joyous-s1",
+        "joyous-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [],
+  "unknown": [
+    "The details of an earlier seed round, reported in July 2018, and of an angel round before the product. Neither is shown here.",
+    "The exact day in November 2019 that the seed round was announced.",
+    "Whether Joyous raised any funding after the September 2021 Series A."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-30",
+  "ai_source": "joyous-s5"
+}

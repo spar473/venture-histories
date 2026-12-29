@@ -6055,5 +6055,229 @@
       "Onside: Funding round 2020-10-13",
       "Onside: event 2021-07"
     ]
+  },
+  "avertana-s2": {
+    "id": "avertana-s2",
+    "url": "https://pureadvantage.org/the-greenest-white/",
+    "publisher": "Pure Advantage",
+    "title": "The Greenest White",
+    "published": "2016-07-26",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Avertana: Funding round 2016-04"
+    ]
+  },
+  "avertana-s3": {
+    "id": "avertana-s3",
+    "url": "https://www.nbr.co.nz/kiwi-startup-avertana-signs-south-african-mou-for-steel-slag-transmutation/",
+    "publisher": "NBR",
+    "title": "Kiwi startup Avertana signs South African MOU for steel slag transmutation",
+    "published": "2017-04-18",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Avertana: event 2017-04-18"
+    ]
+  },
+  "avertana-s6": {
+    "id": "avertana-s6",
+    "url": "https://www.pacificchannel.com/stories/avertana-transforming-waste-steelmaking-slag-into-value",
+    "publisher": "Pacific Channel",
+    "title": "Avertana: transforming waste steelmaking slag into value",
+    "published": "2024-07-25",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Avertana: event 2023"
+    ]
+  },
+  "joyous-s1": {
+    "id": "joyous-s1",
+    "url": "https://www.squarepeg.vc/blog/investment-notes-joyous-nzusd15m-series-a",
+    "publisher": "Square Peg",
+    "title": "Investment Notes: Joyous NZ$15m Series A",
+    "published": "2021-09-28",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Joyous: Series A 2021-09-28"
+    ]
+  },
+  "joyous-s3": {
+    "id": "joyous-s3",
+    "url": "https://sea.peoplemattersglobal.com/article/hr-technology/funding-in-the-global-hr-tech-and-work-space-july-sept-2021-31080",
+    "publisher": "People Matters",
+    "title": "Funding in the global HR tech and work space: July-Sept 2021",
+    "published": "2021-10-03",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Joyous: founded 2017",
+      "Joyous: Series A 2021-09-28"
+    ]
+  },
+  "joyous-s4": {
+    "id": "joyous-s4",
+    "url": "https://sea.peoplemattersglobal.com/article/funding-investment/top-investments-in-the-apac-hr-tech-space-in-2019-24001",
+    "publisher": "People Matters",
+    "title": "Top investments in the APAC HR Tech space in 2019",
+    "published": "2019-12-10",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Joyous: Seed 2019-11"
+    ]
+  },
+  "joyous-s5": {
+    "id": "joyous-s5",
+    "url": "https://www.bejoyous.ai/ceo-blog/qualtrics-startup-to-overbuilt",
+    "publisher": "Joyous",
+    "title": "Qualtrics: From Basement Startup to Overbuilt Monolith",
+    "published": "2025-08-06",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Joyous: uses AI"
+    ]
+  },
+  "joyous-s6": {
+    "id": "joyous-s6",
+    "url": "https://medium.com/airtree-venture/10-lessons-with-a-serial-entrepreneur-mike-carden-the-co-founder-of-joyous-f219298fbb00",
+    "publisher": "AirTree Ventures (Medium)",
+    "title": "10 lessons with a serial entrepreneur — Mike Carden, the co-founder of employee engagement startup Joyous",
+    "published": "2020-02-10",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Joyous: Seed 2019-11"
+    ]
+  },
+  "neocrete-s1": {
+    "id": "neocrete-s1",
+    "url": "https://www.neocrete.com/insights/neocrete-cuts-both-carbon-and-cost-of-concrete-at-commercial-scale-backed-by-us-3-5m-from-wavemaker-ventures-temasek-trusts-c3h-and-icehouse-ventures",
+    "publisher": "Neocrete",
+    "title": "Neocrete Cuts Both Carbon and Cost of Concrete at Commercial Scale, Backed by US$3.5m from Wavemaker Ventures, Temasek Trust's C3H and Icehouse Ventures",
+    "published": "2026-08-19",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Neocrete: founded 2018",
+      "Neocrete: Funding round 2026-08-19"
+    ]
+  },
+  "neocrete-s2": {
+    "id": "neocrete-s2",
+    "url": "https://www.globalcement.com/news/17797-neocrete-secures-us-4m-in-seed-funding",
+    "publisher": "Global Cement",
+    "title": "Neocrete raises US$4m seed round for scaling and plant",
+    "published": "2024-03-26",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Neocrete: founded 2018",
+      "Neocrete: Seed 2024-03-26"
+    ]
+  },
+  "neocrete-s3": {
+    "id": "neocrete-s3",
+    "url": "https://www.temasektrust.org.sg/newsroom/neocrete-c3h-funding-announcement",
+    "publisher": "Temasek Trust",
+    "title": "Neocrete Cuts Both the Carbon and the Cost of Concrete at Commercial Scale, Backed by US$3.5m from Wavemaker Ventures, Temasek Trust's C3H and Icehouse Ventures",
+    "published": "2026-08-19",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Neocrete: Funding round 2026-08-19"
+    ]
+  },
+  "spalk-s1": {
+    "id": "spalk-s1",
+    "url": "https://shark.com/news/greg-norman-company-leads-3mm-series-a-round-investment-in-spalk/",
+    "publisher": "Greg Norman Company",
+    "title": "Greg Norman Company Leads $3Mm Series A Round Investment in Spalk",
+    "published": "2021-07-08",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Spalk: overseas",
+      "Spalk: Seed 2018-09-25",
+      "Spalk: Series A 2021-07-08"
+    ]
+  },
+  "spalk-s2": {
+    "id": "spalk-s2",
+    "url": "https://golfbusinessnews.com/news/corporate/greg-norman-company-leads-seed-round-investment-in-spalk/",
+    "publisher": "Golf Business News",
+    "title": "Greg Norman Company Leads Seed Round Investment in Spalk",
+    "published": "2018-09-29",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Spalk: Seed 2018-09-25"
+    ]
+  },
+  "ternary-kinetics-s2": {
+    "id": "ternary-kinetics-s2",
+    "url": "https://dealroom.co/news/179404-lanzatech-founder-s-new-venture-raises-30m-to-replace-diesel/",
+    "publisher": "Dealroom News",
+    "title": "LanzaTech founder's new venture raises $30M to replace diesel",
+    "published": "2026-12-07",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Ternary Kinetics: Funding round 2026-12",
+      "Ternary Kinetics: event 2026-12"
+    ]
+  },
+  "ternary-kinetics-s3": {
+    "id": "ternary-kinetics-s3",
+    "url": "https://b2bnews.co.nz/news/ternary-energys-30m-liquid-electricity-bet-faces-2027-test/",
+    "publisher": "B2B News",
+    "title": "Ternary Energy's $30m liquid electricity bet faces 2027 test",
+    "published": "2026-12-04",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Ternary Kinetics: Funding round 2026-12",
+      "Ternary Kinetics: event 2026-12"
+    ]
+  },
+  "ternary-kinetics-s4": {
+    "id": "ternary-kinetics-s4",
+    "url": "https://jobs.icehouseventures.co.nz/companies/ternary-kinetics-2",
+    "publisher": "Icehouse Ventures",
+    "title": "Ternary Kinetics | Icehouse Ventures Job Board",
+    "published": null,
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Ternary Kinetics: founded 2023"
+    ]
+  },
+  "ternary-kinetics-s5": {
+    "id": "ternary-kinetics-s5",
+    "url": "https://40.farout.nz/company/ternary-kinetics",
+    "publisher": "Far Out",
+    "title": "Ternary Kinetics",
+    "published": null,
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Ternary Kinetics: founded 2023"
+    ]
+  },
+  "harrison-ai-u20261230-s1": {
+    "id": "harrison-ai-u20261230-s1",
+    "url": "https://www.forbes.com.au/news/entrepreneurs/790-million-medtech-harrison-ai-reveals-revenue-surge-after-restructure-culling-15-of-staff/",
+    "publisher": "Forbes Australia",
+    "title": "$790 million medtech Harrison.ai reveals revenue surge after restructure culling 15% of staff",
+    "published": "2026-09-28",
+    "retrieved": "2026-12-30",
+    "access": "page read",
+    "supports": [
+      "Harrison.ai: event 2026-09-28",
+      "Harrison.ai: event 2026-09-28"
+    ]
   }
 }

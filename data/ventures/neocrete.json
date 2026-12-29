@@ -1,0 +1,70 @@
+{
+  "id": "neocrete",
+  "name": "Neocrete",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2018,
+  "founded_sources": [
+    "neocrete-s1",
+    "neocrete-s2"
+  ],
+  "group": "no-series-found",
+  "what": "Develops chemical additives that let low-performing supplementary materials replace part of the cement in concrete.",
+  "industry": "Climate tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "neocrete-r1",
+      "date": "2024-03-26",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 4,
+      "currency": "USD",
+      "usd_m": 4,
+      "usd_basis": "stated",
+      "lead": "Wavemaker Partners",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Wavemaker Partners invested US$2.7m for a 15% stake; NZ Green Investment Finance invested US$700,000 for a 3.8% stake, alongside four other investors.",
+      "sources": [
+        "neocrete-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "neocrete-r2",
+      "date": "2026-08-19",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 3.5,
+      "currency": "USD",
+      "usd_m": 3.5,
+      "usd_basis": "stated",
+      "lead": "Wavemaker Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "With participation from Icehouse Ventures, Temasek Trust's Catalytic Capital for Climate and Health (C3H), and angel investors Doug Parker and Steve Melhuish.",
+      "sources": [
+        "neocrete-s1",
+        "neocrete-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "Neocrete's website news card (seen on s5) labels the August 2026 US$3.5 million raise 'seed funding', whereas the release itself (s1, s3) calls it a funding round following 'Neocrete's seed round two years ago'."
+  ],
+  "unknown": [
+    "Whether any equity funding rounds closed before the March 2024 US$4 million seed round.",
+    "Whether the March 2024 US$4 million seed round is the same round referenced in September 2023 (s5) as 'just closing'."
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-30"
+}
