@@ -48,7 +48,7 @@
       "valuation_currency": null,
       "valuation_is_minimum": false,
       "counts_in_total": true,
-      "note": "Disclosed in Onside's 3 March 2025 press release announcing board changes as a recent capital raise; exact closing date, round label, currency, and investors were not stated.",
+      "note": "A company release of 3 March 2025 calls it recent. The closing date isn't given.",
       "sources": [
         "onside-s3"
       ],
@@ -98,11 +98,9 @@
   ],
   "conflicts": [],
   "unknown": [
-    "Currency, exact closing date, round label, and lead investor for the October 2020 $2.5 million equity raise.",
-    "Currency, exact closing date, round label, and participating investors for the $1.1 million capital raise disclosed in Onside's 3 March 2025 press release.",
-    "Rounds that aren't listed here: money from friends and family before October 2020, and a bridge round in late 2021.",
-    "Exact acquisition date and price for Assura (reported by Farmers Weekly on 22 September 2026 and IT Brief on 5 October 2026).",
-    "Whether Onside received earlier equity investment before October 2020 (Farmers Weekly states it had received support from Callaghan Innovation and AGMARDT)."
+    "The currency, name and lead investor of the 2020 and 2025 rounds.",
+    "The closing date and investors of the $1.1 million raise.",
+    "Rounds that aren't listed here: money from friends and family before October 2020, and a bridge round in late 2021."
   ],
   "total_is_minimum": true,
   "early_rounds_missing": true,

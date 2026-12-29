@@ -26,7 +26,7 @@
       "valuation_currency": null,
       "valuation_is_minimum": false,
       "counts_in_total": true,
-      "note": "Massey Ventures prints $2.7m without currency on 26 March 2024; Protein Production Technology International specifies NZ$2.7 million on 18 March 2024.",
+      "note": null,
       "sources": [
         "andfoods-s1",
         "andfoods-s2"
@@ -72,9 +72,8 @@
   "conflicts": [],
   "unknown": [
     "The exact day in March 2024 that the seed round was announced.",
-    "The currency and exact announcement or closing date of the $1.05 million seed extension round reported on 18 March 2026.",
-    "Whether any earlier capital was raised before March 2024.",
-    "Who led the $1.05 million seed extension."
+    "The currency, lead investor and date of the $1.05 million seed extension.",
+    "Whether any money was raised before March 2024."
   ],
   "total_is_minimum": true,
   "early_rounds_missing": false,

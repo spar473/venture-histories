@@ -49,7 +49,7 @@
       "valuation_currency": null,
       "valuation_is_minimum": false,
       "counts_in_total": true,
-      "note": "Motion Capital's undated note states it invested $1.5m leading an $8m 'pre-A' round (no currency); PPTI prints NZ$8 million on 19 February 2024. Participating investors included Movac, NZGCP's Aspire NZ Seed Fund, Cultivate Ventures, Icehouse Ventures, and NZVC. TechCrunch reported $5 million (no currency printed) on 18 February 2024 PST.",
+      "note": null,
       "sources": [
         "miruku-s2",
         "miruku-s3",
@@ -60,13 +60,11 @@
   ],
   "events": [],
   "conflicts": [
-    "Miruku's March 2022 PR Newswire release states it was established in 2020 and uses an Auckland, New Zealand dateline, whereas Grain Central (23 June 2025) states it was founded in 2021 and based in Palmerston North, New Zealand.",
-    "For the February 2024 Pre-Series A round, PPTI prints NZ$8 million (and lead investor Motion Capital prints $8m without currency), while TechCrunch (18 February 2024 PST) prints $5 million without currency."
+    "The company's March 2022 release says it was established in 2020 and is datelined Auckland. Grain Central says it was founded in 2021 and is based in Palmerston North.",
+    "For the February 2024 round, Protein Production Technology International gives NZ$8 million and TechCrunch gives $5 million without a currency. These may be one amount in two currencies."
   ],
   "unknown": [
-    "Whether any equity round closed after February 2024.",
-    "Exact dates of the two rounds beyond announcement reporting dates (18 February 2024 PST / 19 February 2024 NZDT for Pre-Series A).",
-    "The dates of its Australian field trials."
+    "Whether any round closed after February 2024."
   ],
   "total_is_minimum": false,
   "early_rounds_missing": false,

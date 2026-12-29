@@ -86,7 +86,7 @@
       "types": [
         "funding"
       ],
-      "text": "The New Zealand Government announced a $15 million Regional Infrastructure Fund allocation (planned as a mix of loan and equity, with details to be finalised) towards a $31 million commercial-scale plant in Southland.",
+      "text": "The New Zealand Government announced $15 million, planned as a mix of loan and equity, towards a $31 million plant in Southland.",
       "sources": [
         "aspiring-materials-s4"
       ],
@@ -94,13 +94,11 @@
     }
   ],
   "conflicts": [
-    "Aspiring Materials' media room lists a 26 September 2023 release for a $1.5M investment led by Motion Capital, whereas Motion Capital's undated investment notes say it led a $4m pre-seed raise (investing $1m itself). It is not confirmed whether these describe the same round or separate closes."
+    "The company's news page gives $1.5M for the September 2023 investment led by Motion Capital. Motion Capital's undated notes say it led a $4m pre-seed raise. These may be one round or two."
   ],
   "unknown": [
-    "The currency of the $1 million (October 2021) and $1.5 million (September 2023) rounds, and of the $4m figure in Motion Capital's undated note and the $15 million Regional Infrastructure Fund allocation; sources print only $.",
-    "Whether Motion Capital's undated $4m pre-seed note is a larger close of the September 2023 round or a separate round.",
-    "Whether Elemental Impact or Impact Ventures contributed equity amounts and on what dates.",
-    "Whether any seed round closed in 2025 or 2026; a paywalled report in August 2025 noted it was raising $10m.",
+    "The currency of its two rounds. The sources print only $.",
+    "Whether the Elemental Impact selection came with money.",
     "The founding year. A November 2021 report says only that it was co-founded two years earlier."
   ],
   "total_is_minimum": true,

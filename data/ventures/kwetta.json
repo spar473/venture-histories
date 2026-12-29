@@ -26,7 +26,7 @@
       "valuation_currency": null,
       "valuation_is_minimum": false,
       "counts_in_total": true,
-      "note": "TransportTalk reported NZ$17.5m (US$10.5m stated) on 30 January 2025; participating investors included Virescent Ventures Fund II, Icehouse Ventures, Outset Ventures (cited by Virescent), and Z Energy (TransportTalk states Z owned 7% of the business). B2B News cites an NZ Herald report dated 27 January 2025 that was not opened.",
+      "note": null,
       "sources": [
         "kwetta-s2",
         "kwetta-s3",
@@ -49,7 +49,7 @@
       "valuation_currency": null,
       "valuation_is_minimum": false,
       "counts_in_total": true,
-      "note": "ROM InWest announced it was investing in Kwetta alongside other investors to support European expansion from Amsterdam. No round name, amount, currency, or lead investor was disclosed.",
+      "note": "ROM InWest said it was investing together with others. It gave no amount or round name.",
       "sources": [
         "kwetta-s6"
       ],
@@ -77,7 +77,7 @@
       "types": [
         "company_news"
       ],
-      "text": "B2B News reported that Ampol had switched on Kwetta's charging technology at two AmpCharge sites at Wyong, New South Wales.",
+      "text": "Ampol's use of Kwetta's charging technology at two sites in Wyong, New South Wales, reported.",
       "sources": [
         "kwetta-s7"
       ],
@@ -85,13 +85,12 @@
     }
   ],
   "conflicts": [
-    "The January 2025 Series A round is reported in different currencies across sources, likely reflecting conversions: TransportTalk (30 January 2025) prints US$10.5 million (NZ$17.5m); Virescent Ventures prints A$16m; pv magazine Australia (5 February 2025) prints $15.9 million without stating a currency; Kwetta's European launch page prints €9.25 million."
+    "The January 2025 Series A is given as NZ$17.5m and US$10.5 million, as A$16m, as $15.9 million without a currency, and as €9.25 million. These may be one amount in several currencies."
   ],
   "unknown": [
-    "Whether any seed or earlier equity rounds closed before the January 2025 Series A (B2B News states Z Energy and Icehouse Ventures followed on in the Series A, and Virescent mentions Outset, suggesting earlier investment not detailed in opened sources).",
-    "Exact announcement date of the January 2025 Series A round beyond TransportTalk's 30 January 2025 report (B2B News cites a 27 January 2025 NZ Herald article that was not opened).",
-    "Amount, currency, round label, lead investor, and exact closing date of the December 2026 investment announced by ROM InWest.",
-    "Exact dates of the Z Energy pilot in 2023, the Amsterdam office opening in spring 2025, and the Ampol Wyong deployment beyond B2B News's citation of a 12 November 2026 Ampol release."
+    "Whether any round closed before the January 2025 Series A.",
+    "The exact day in January 2025 that the Series A was announced.",
+    "The amount, name and lead investor of the round reported in December 2026."
   ],
   "total_is_minimum": true,
   "early_rounds_missing": true,
