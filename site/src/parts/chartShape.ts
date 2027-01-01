@@ -80,7 +80,14 @@ export function placeLabels(ends: End[], foot: number, margin: number): Point[] 
     };
     const heights = [0, 1, -1, 2, -2, 3, -3].map((n) => y + n * LABEL_GAP).filter((h) => h >= TOP && h <= foot - 4);
     const places = [x, margin].flatMap((px) => heights.map((h) => ({ x: px, y: h })));
-    out[i] = places.reduce((best, at) => (cost(at) < cost(best) ? at : best));
+    let best = places[0]!;
+    let least = cost(best);
+    for (const at of places.slice(1)) {
+      if (least === 0) break; // nothing can beat a clear place, and the nearest comes first
+      const c = cost(at);
+      if (c < least) [best, least] = [at, c];
+    }
+    out[i] = best;
     placed.push(i);
   }
   return out;
