@@ -1,0 +1,70 @@
+{
+  "id": "supahuman",
+  "name": "SupaHuman",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": null,
+  "founded_sources": [],
+  "group": "seeded-2024-26",
+  "what": "Builds AI software for vocational education and workplace training.",
+  "industry": "Education",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "supahuman-r1",
+      "date": "2026-10-19",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2.6,
+      "currency": "NZD",
+      "usd_m": 1.47,
+      "usd_basis": "converted",
+      "usd_rate": 0.56715,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Movac",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Movac put in $1.3 million. Ecliptic VC, K1W1, Snowball and Serge van Dam also took part.",
+      "sources": [
+        "supahuman-s1",
+        "supahuman-s3",
+        "supahuman-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "supahuman-e1",
+      "date": "2026-03",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Soft launched in Melbourne, Australia.",
+      "sources": [
+        "supahuman-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Movac, the lead investor, calls the October 2026 round a seed round. Dynamic Business and The SaaS News call it a Series A.",
+    "The founding year: SupaHuman's website says 2023, Movac says it started in early 2024, and The SaaS News says 2026."
+  ],
+  "unknown": [
+    "The founding year, because sources disagree.",
+    "Whether any round closed before October 2026."
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-01",
+  "ai_source": "supahuman-s2",
+  "overseas": {
+    "text": "Also based in Sydney and Melbourne, Australia.",
+    "source": "supahuman-s2"
+  }
+}

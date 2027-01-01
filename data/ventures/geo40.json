@@ -1,0 +1,95 @@
+{
+  "id": "geo40",
+  "name": "Geo40",
+  "country": "NZ",
+  "city": "Taupō",
+  "founded": null,
+  "founded_sources": [],
+  "group": "no-series-found",
+  "what": "Develops technology to recover silica, lithium, and other minerals from geothermal and underground fluids.",
+  "industry": "Climate tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "geo40-r1",
+      "date": "2020",
+      "date_precision": "year",
+      "label": "Funding round",
+      "amount_m": 2.5,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "From Climeon and Baseload Capital. Reported in November 2020 as recent.",
+      "sources": [
+        "geo40-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "geo40-r2",
+      "date": "2022-02-22",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 2,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "From the Government's Regional Strategic Partnership Fund, for a further share of the company.",
+      "sources": [
+        "geo40-s2",
+        "geo40-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "geo40-e1",
+      "date": "2019",
+      "date_precision": "year",
+      "types": [
+        "funding"
+      ],
+      "text": "Received $15 million in loan and equity funding from the Provincial Growth Fund. It mixes a loan with shares, so it is not counted as a round.",
+      "sources": [
+        "geo40-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "geo40-e2",
+      "date": "2021-05-18",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Secured up to $7.5 million from Pacific Channel. How much was paid is not known, so it is not counted as a round.",
+      "sources": [
+        "geo40-s7"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "The founding year.",
+    "The currency of the amounts, and the exact date of the 2020 round.",
+    "Money that isn't listed here: $5 million from private investors before November 2020, and an investment from Vision Blue.",
+    "How the $15 million from the Provincial Growth Fund was split between loan and shares.",
+    "Whether any money was raised after February 2022."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-31"
+}

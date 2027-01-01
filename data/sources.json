@@ -6279,5 +6279,527 @@
       "Harrison.ai: event 2026-09-28",
       "Harrison.ai: event 2026-09-28"
     ]
+  },
+  "ask-nicely-s2": {
+    "id": "ask-nicely-s2",
+    "url": "https://www.prnewswire.com/news-releases/customer-experience-pioneer-asknicely-raises-32m-to-empower-frontline-teams-to-delight-their-customers-301456816.html",
+    "publisher": "PR Newswire (AskNicely)",
+    "title": "Customer experience pioneer, AskNicely, raises $32M to empower frontline teams to delight their customers",
+    "published": "2022-01-10",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "AskNicely: founded 2014",
+      "AskNicely: Series B 2022-01-10"
+    ]
+  },
+  "ask-nicely-s3": {
+    "id": "ask-nicely-s3",
+    "url": "https://www.avcj.com/avcj/news/3025885/new-zealands-asknicely-raises-usd32m-series-b",
+    "publisher": "AVCJ",
+    "title": "New Zealand's AskNicely raises $32m Series B",
+    "published": "2022-01-11",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "AskNicely: Series B 2022-01-10"
+    ]
+  },
+  "ask-nicely-s4": {
+    "id": "ask-nicely-s4",
+    "url": "https://www.finsmes.com/2019/04/asknicely-raises-10m-in-series-a-funding.html",
+    "publisher": "FinSMEs",
+    "title": "AskNicely Raises $10M in Series A Funding",
+    "published": "2019-04-26",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "AskNicely: Series A 2019-04-26",
+      "AskNicely: event 2019-04"
+    ]
+  },
+  "ask-nicely-s5": {
+    "id": "ask-nicely-s5",
+    "url": "https://amcham.co.nz/Latest-News/7324034",
+    "publisher": "American Chamber of Commerce in New Zealand",
+    "title": "AskNicely scores US$10m venture funding",
+    "published": "2019-05-06",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "AskNicely: founded 2014",
+      "AskNicely: overseas",
+      "AskNicely: Angel 2015",
+      "AskNicely: Seed 2016",
+      "AskNicely: Seed 2017",
+      "AskNicely: Series A 2019-04-26",
+      "AskNicely: event 2019-04"
+    ]
+  },
+  "biolumic-s2": {
+    "id": "biolumic-s2",
+    "url": "https://www.scoop.co.nz/stories/BU1803/S00440/kiwi-agtech-company-biolumic-secures-us5m-funding.htm",
+    "publisher": "Scoop (BioLumic release)",
+    "title": "Kiwi Agtech Company Biolumic Secures US$5m Funding",
+    "published": null,
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "BioLumic: Series A 2018"
+    ]
+  },
+  "biolumic-s3": {
+    "id": "biolumic-s3",
+    "url": "https://rss.globenewswire.com/news-release/2022/06/21/2466240/0/en/BioLumic-Raises-13-5-Million-in-Series-B-Financing.html",
+    "publisher": "GlobeNewswire (BioLumic)",
+    "title": "BioLumic Raises $13.5 Million in Series B Financing",
+    "published": "2022-06-21",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "BioLumic: Series B 2022-06-21"
+    ]
+  },
+  "biolumic-s4": {
+    "id": "biolumic-s4",
+    "url": "https://www.biolumic.com/headlines/fundingpr",
+    "publisher": "BioLumic",
+    "title": "BioLumic Oversubscribed Funding Round Accelerates a New Category of Non-GMO Seed Traits",
+    "published": "2025-04-23",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "BioLumic: Series B extension 2025-04-22"
+    ]
+  },
+  "biolumic-s5": {
+    "id": "biolumic-s5",
+    "url": "https://www.agrizero.nz/news/latest-investment-to-shine-a-light-on-low-emissions-pasture-solution",
+    "publisher": "AgriZeroNZ",
+    "title": "Investment to shine a light on low emissions pasture solution",
+    "published": "2024-04-18",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "BioLumic: event 2024-04-18"
+    ]
+  },
+  "biolumic-s6": {
+    "id": "biolumic-s6",
+    "url": "https://markets.financialcontent.com/pennwell.pennenergy/article/newsdirect-2025-9-26-fonterra-and-biolumic-partner-to-bring-light-activated-seed-traits-to-new-zealand-dairy-systems",
+    "publisher": "News Direct (BioLumic)",
+    "title": "Fonterra and BioLumic Partner to Bring Light-Activated Seed Traits to New Zealand Dairy Systems",
+    "published": "2025-09-26",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "BioLumic: event 2025-09-26"
+    ]
+  },
+  "fileinvite-s1": {
+    "id": "fileinvite-s1",
+    "url": "https://www.fileinvite.com/about",
+    "publisher": "FileInvite",
+    "title": "About FileInvite | Built for Complex Lending",
+    "published": null,
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "FileInvite: founded 2015"
+    ]
+  },
+  "fileinvite-s2": {
+    "id": "fileinvite-s2",
+    "url": "https://www.fileinvite.com/blog/fileinvite-establishes-us-headquarters-in-colorado-to-support-rapid-growth",
+    "publisher": "FileInvite",
+    "title": "FileInvite Establishes US Headquarters in Colorado to Support Rapid Growth",
+    "published": "2021-06-01",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "FileInvite: founded 2015",
+      "FileInvite: overseas",
+      "FileInvite: event 2021-06-02"
+    ]
+  },
+  "fileinvite-s3": {
+    "id": "fileinvite-s3",
+    "url": "https://www.nbr.co.nz/fileinvite-raises-7m-in-series-a-founder-aiming-high/",
+    "publisher": "NBR",
+    "title": "FileInvite raising $7m in Series A, founder aiming high",
+    "published": "2022-05-26",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "FileInvite: event 2022-05-26"
+    ]
+  },
+  "fileinvite-s4": {
+    "id": "fileinvite-s4",
+    "url": "https://www.prnewswire.com/news-releases/fileinvite-launches-new-platform-making-multi-party-collaboration-and-servicing-a-core-part-of-document-collection-for-complex-lending-302926857.html",
+    "publisher": "PR Newswire (FileInvite)",
+    "title": "FileInvite Launches New Platform, Making Multi-Party Collaboration and Servicing a Core Part of Document Collection for Complex Lending",
+    "published": "2026-11-03",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "FileInvite: event 2026-11-03"
+    ]
+  },
+  "fileinvite-s5": {
+    "id": "fileinvite-s5",
+    "url": "https://itbrief.co.nz/story/nz-s-fileinvite-raises-10m-in-latest-investment-round",
+    "publisher": "IT Brief New Zealand",
+    "title": "NZ's FileInvite raises $10M in latest investment round",
+    "published": "2022-07-06",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "FileInvite: Series A 2022-07-06"
+    ]
+  },
+  "fileinvite-s6": {
+    "id": "fileinvite-s6",
+    "url": "https://www.mpamag.com/nz/news/general/proptech-start-up-raises-1-million-in-funding/305705",
+    "publisher": "NZ Adviser",
+    "title": "Proptech start-up raises $1 million in funding",
+    "published": "2019-10-14",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "FileInvite: Funding round 2019-10-14"
+    ]
+  },
+  "geo40-s2": {
+    "id": "geo40-s2",
+    "url": "https://www.beehive.govt.nz/release/government-invests-game-changing-lithium-recovery-technology",
+    "publisher": "New Zealand Government (Beehive.govt.nz)",
+    "title": "Government invests in game changing lithium recovery technology",
+    "published": "2022-02-22",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "Geo40: Funding round 2022-02-22",
+      "Geo40: event 2019"
+    ]
+  },
+  "geo40-s3": {
+    "id": "geo40-s3",
+    "url": "https://www.growregions.govt.nz/about-us/news/lithium-recovery-investment-gets-green-light-in-taupo",
+    "publisher": "Grow Regions (Kānoa – RDU)",
+    "title": "Lithium recovery investment gets green light in Taupō",
+    "published": "2022-02-22",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "Geo40: Funding round 2022-02-22"
+    ]
+  },
+  "geo40-s5": {
+    "id": "geo40-s5",
+    "url": "https://thespinoff.co.nz/business/04-11-2020/could-nzs-geothermal-resources-solve-the-worlds-lithium-mining-woes",
+    "publisher": "The Spinoff",
+    "title": "Could NZ's geothermal resources solve the world's lithium mining woes?",
+    "published": "2020-11-04",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "Geo40: Funding round 2020"
+    ]
+  },
+  "geo40-s7": {
+    "id": "geo40-s7",
+    "url": "https://m.scoop.co.nz/stories/BU2105/S00288/global-plans-to-recover-low-carbon-lithium-at-scale-accelerated-by-investment-of-up-to-75m-by-pacific-channel.htm",
+    "publisher": "Scoop (Geo40 release)",
+    "title": "Global Plans To Recover Low-carbon Lithium At Scale Accelerated By Investment Of Up To $7.5m By Pacific Channel",
+    "published": "2021-05-18",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "Geo40: event 2021-05-18"
+    ]
+  },
+  "melodics-s1": {
+    "id": "melodics-s1",
+    "url": "https://melodics.com/info/ai-info-page",
+    "publisher": "Melodics",
+    "title": "AI Info",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Melodics: founded 2014"
+    ]
+  },
+  "melodics-s2": {
+    "id": "melodics-s2",
+    "url": "https://www.audioculture.co.nz/articles/ten-new-zealand-musical-gear-innovations",
+    "publisher": "AudioCulture",
+    "title": "Ten New Zealand musical gear innovations",
+    "published": "2022-10-20",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Melodics: founded 2014"
+    ]
+  },
+  "melodics-s3": {
+    "id": "melodics-s3",
+    "url": "https://whatfounderswant.com/expert-editions/how-to-get-a-startup-off-the-ground-in-nz/new-zealand-start-a-startup-wiki/melodics",
+    "publisher": "What Founders Want",
+    "title": "Melodics",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Melodics: Seed 2017-09"
+    ]
+  },
+  "melodics-s4": {
+    "id": "melodics-s4",
+    "url": "https://thespinoff.co.nz/business/04-05-2019/melodics-is-the-duolingo-of-learning-to-play-music",
+    "publisher": "The Spinoff",
+    "title": "Melodics is the Duolingo of learning to play music",
+    "published": "2019-05-04",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Melodics: Seed 2017-09"
+    ]
+  },
+  "parrot-analytics-s1": {
+    "id": "parrot-analytics-s1",
+    "url": "https://www.parrotanalytics.com/newsroom/",
+    "publisher": "Parrot Analytics",
+    "title": "The Science Behind Smarter Media & Entertainment Investments - Newsroom",
+    "published": "2026-12-17",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "Parrot Analytics: founded 2012",
+      "Parrot Analytics: overseas"
+    ]
+  },
+  "parrot-analytics-s2": {
+    "id": "parrot-analytics-s2",
+    "url": "https://technewzealand.org.nz/2016/06/30/nz-tech-firm-parrot-analytics-secures-hollywood-backing/",
+    "publisher": "Tech New Zealand (from Variety)",
+    "title": "NZ tech firm Parrot Analytics secures Hollywood backing",
+    "published": "2016-06-30",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "Parrot Analytics: event 2016-06-30"
+    ]
+  },
+  "parrot-analytics-s3": {
+    "id": "parrot-analytics-s3",
+    "url": "https://nzvc.co.nz/blog/parrot-analytics-redefining-media-analytics",
+    "publisher": "NZVC",
+    "title": "Parrot Analytics: Redefining Media Analytics",
+    "published": "2023-02-21",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "Parrot Analytics: Series B 2023-02-21"
+    ]
+  },
+  "parrot-analytics-s5": {
+    "id": "parrot-analytics-s5",
+    "url": "https://www.preqin.com/data/profile/asset/parrot-analytics-limited/288276",
+    "publisher": "Preqin",
+    "title": "Parrot Analytics Limited Asset Profile",
+    "published": null,
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "Parrot Analytics: Series A 2019-01-15"
+    ]
+  },
+  "parrot-analytics-s6": {
+    "id": "parrot-analytics-s6",
+    "url": "https://nzvc.co.nz/press/parrot-analytics-next-narrative-africa-fund-partners-with-parrot-analytics-on-first-of",
+    "publisher": "NZVC",
+    "title": "Parrot Analytics and the Next Narrative Africa Fund began a study of African entertainment",
+    "published": "2026-02-04",
+    "retrieved": "2026-12-31",
+    "access": "page read",
+    "supports": [
+      "Parrot Analytics: event 2026-02-04"
+    ]
+  },
+  "projectworks-s1": {
+    "id": "projectworks-s1",
+    "url": "https://punakaikifund.co.nz/punakaiki-fund-leads-3-5-million-funding-round-in-projectworks/",
+    "publisher": "Punakaiki Fund",
+    "title": "Punakaiki Fund leads $3.5 million funding round in Projectworks",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Projectworks: Funding round 2022"
+    ]
+  },
+  "projectworks-s2": {
+    "id": "projectworks-s2",
+    "url": "https://www.projectworks.com/blog/projectworks-series-a",
+    "publisher": "Projectworks",
+    "title": "Growing together: Announcing our USD$5 million capital raise",
+    "published": "2024-11-01",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Projectworks: Series A 2024-11-01"
+    ]
+  },
+  "projectworks-s3": {
+    "id": "projectworks-s3",
+    "url": "https://www.globenewswire.com/news-release/2025/06/03/3092703/0/en/new-growth-investment-from-ten-coves-capital-boosts-projectworks-series-a-to-15m.html",
+    "publisher": "GlobeNewswire (Projectworks)",
+    "title": "New Growth Investment from Ten Coves Capital Boosts Projectworks Series A to $15M",
+    "published": "2025-06-03",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Projectworks: overseas",
+      "Projectworks: Series A extension 2025-06-03",
+      "Projectworks: event 2024"
+    ]
+  },
+  "projectworks-s5": {
+    "id": "projectworks-s5",
+    "url": "https://www.projectworks.com/blog/projectworks-inc-5000-announcement",
+    "publisher": "Projectworks",
+    "title": "Projectworks Named One Of The Fastest Growing Companies In The US",
+    "published": "2026-08-11",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Projectworks: event 2026-08-11"
+    ]
+  },
+  "projectworks-s6": {
+    "id": "projectworks-s6",
+    "url": "https://bridgewestgroup.com/company-news/wellington-startup-projectworks-raises-8m-at-100m-valuation-hires-silicon-valley-ceo-injects-ai",
+    "publisher": "Bridgewest Group",
+    "title": "Wellington-founded start-up Projectworks raises $8m at $100m valuation, hires Silicon Valley CEO, injects AI",
+    "published": "2024-10-17",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Projectworks: Funding round 2022",
+      "Projectworks: event 2024"
+    ]
+  },
+  "ruminant-biotech-s1": {
+    "id": "ruminant-biotech-s1",
+    "url": "https://ruminantbiotech.com/ruminant-biotech-raises-12m-to-accelerate-growth/",
+    "publisher": "Ruminant BioTech",
+    "title": "Ruminant BioTech Raises $12m to Accelerate Growth",
+    "published": "2023-05-16",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Ruminant BioTech: Funding round 2023-05-16",
+      "Ruminant BioTech: event 2022-11"
+    ]
+  },
+  "ruminant-biotech-s2": {
+    "id": "ruminant-biotech-s2",
+    "url": "https://agfundernews.com/can-a-slow-release-bolus-crack-methane-reduction-for-pasture-raised-cattle-ruminant-biotech-nets-9-5m",
+    "publisher": "AgFunderNews",
+    "title": "Can a slow-release bolus crack methane reduction for pasture raised cattle? Ruminant BioTech nets $9.5m",
+    "published": "2025-11-25",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Ruminant BioTech: Series A 2025-11-25"
+    ]
+  },
+  "ruminant-biotech-s3": {
+    "id": "ruminant-biotech-s3",
+    "url": "https://ruminantbiotech.com/nzgif-targets-agricultural-emissions-reductions/",
+    "publisher": "Ruminant BioTech (reposting NZGIF)",
+    "title": "NZGIF targets agricultural emissions reductions with investment in agri-tech start-up Ruminant BioTech",
+    "published": "2023-05-16",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Ruminant BioTech: Funding round 2023-05-16"
+    ]
+  },
+  "ruminant-biotech-s4": {
+    "id": "ruminant-biotech-s4",
+    "url": "https://www.fonterra.com/nz/en/our-stories/articles/methane-jv-now-open-for-business.html",
+    "publisher": "Fonterra",
+    "title": "Methane JV \"now open for business\"",
+    "published": "2023-04-06",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Ruminant BioTech: Funding round 2023-05-16"
+    ]
+  },
+  "supahuman-s1": {
+    "id": "supahuman-s1",
+    "url": "https://movac.co.nz/article/using-technology-to-deliver-better-outcomes-for-vocational-education/",
+    "publisher": "Movac",
+    "title": "Better vocational outcomes for a rapidly changing workforce",
+    "published": "2026-10-19",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "SupaHuman: Seed 2026-10-19"
+    ]
+  },
+  "supahuman-s2": {
+    "id": "supahuman-s2",
+    "url": "https://www.supahuman.com/brand",
+    "publisher": "SupaHuman",
+    "title": "Brand and press — logos, boilerplate and contacts",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "SupaHuman: uses AI",
+      "SupaHuman: overseas"
+    ]
+  },
+  "supahuman-s3": {
+    "id": "supahuman-s3",
+    "url": "https://dynamicbusiness.com/funding-and-investment/weekly-funding-roundup-cuttable-syncrowin-supahuman-mach9-and-baba",
+    "publisher": "Dynamic Business",
+    "title": "Weekly Funding Roundup: Cuttable, Syncrowin, SupaHuman, Mach9 and Baba",
+    "published": "2026-10-23",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "SupaHuman: Seed 2026-10-19",
+      "SupaHuman: event 2026-03"
+    ]
+  },
+  "supahuman-s4": {
+    "id": "supahuman-s4",
+    "url": "https://www.thesaasnews.com/news/supahuman-raises-nz2-6m-series-a/",
+    "publisher": "The SaaS News",
+    "title": "SupaHuman Raises NZ$2.6M Series A",
+    "published": "2026-10-19",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "SupaHuman: Seed 2026-10-19"
+    ]
+  },
+  "sterling-u20270101-s1": {
+    "id": "sterling-u20270101-s1",
+    "url": "https://b2bnews.co.nz/news/sterling-raises-4-point-2m-for-ai-accounting-export/",
+    "publisher": "B2B News",
+    "title": "Sterling raises $4.2m for AI accounting export",
+    "published": "2026-08-14",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Sterling: event 2026-08-14"
+    ]
   }
 }

@@ -1,0 +1,122 @@
+{
+  "id": "projectworks",
+  "name": "Projectworks",
+  "country": "NZ",
+  "city": "Wellington",
+  "founded": null,
+  "founded_sources": [],
+  "group": "growing",
+  "what": "Builds cloud-based professional services automation software for consulting firms, covering time tracking, resource planning, invoicing, forecasting, and reporting.",
+  "industry": "Business software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "projectworks-r1",
+      "date": "2022",
+      "date_precision": "year",
+      "label": "Funding round",
+      "amount_m": 3.5,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Punakaiki Fund",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "$2 million came from Punakaiki Fund and $1.5 million through Snowball Effect.",
+      "sources": [
+        "projectworks-s1",
+        "projectworks-s6"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "projectworks-r2",
+      "date": "2024-11-01",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 5.0,
+      "currency": "USD",
+      "usd_m": 5.0,
+      "usd_basis": "stated",
+      "lead": "Bridgewest Group",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The company also gives NZ$8.2 million, at a valuation of over NZ$100 million. Punakaiki Fund and the founders also took part.",
+      "sources": [
+        "projectworks-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "projectworks-r3",
+      "date": "2025-06-03",
+      "date_precision": "day",
+      "label": "Series A extension",
+      "amount_m": 12.0,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Ten Coves Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Bridgewest Group and Punakaiki Fund also took part.",
+      "sources": [
+        "projectworks-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "projectworks-e1",
+      "date": "2024",
+      "date_precision": "year",
+      "types": [
+        "company_news"
+      ],
+      "text": "Opened a new headquarters in Silicon Valley and shifted incorporation from New Zealand to the United States.",
+      "sources": [
+        "projectworks-s3",
+        "projectworks-s6"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "projectworks-e2",
+      "date": "2026-08-11",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Ranked No. 1032 on the 2026 Inc. 5000 list of fast-growing US companies.",
+      "sources": [
+        "projectworks-s5"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "The founding year: its website says it became a business in 2016, and its June 2025 release says it was founded in 2019.",
+    "The company announced its Series A on 1 November 2024. An article on Bridgewest Group's site is dated 17 October 2024."
+  ],
+  "unknown": [
+    "The founding year, because sources disagree.",
+    "A funding round in 2019 that its website mentions without an amount.",
+    "The exact date and currency of the 2022 round.",
+    "The currency of the June 2025 round. The release prints only $."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-01",
+  "overseas": {
+    "text": "Headquartered in Silicon Valley; opened US headquarters in 2024 and shifted incorporation from New Zealand to the US.",
+    "source": "projectworks-s3"
+  }
+}

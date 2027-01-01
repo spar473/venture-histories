@@ -1,0 +1,151 @@
+{
+  "id": "ask-nicely",
+  "name": "AskNicely",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2014,
+  "founded_sources": [
+    "ask-nicely-s2",
+    "ask-nicely-s5"
+  ],
+  "group": "growing",
+  "what": "Develops customer experience and real-time feedback software for frontline service teams based on the Net Promoter Score framework.",
+  "industry": "Business software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "ask-nicely-r1",
+      "date": "2015",
+      "date_precision": "year",
+      "label": "Angel",
+      "amount_m": 0.4,
+      "currency": "USD",
+      "usd_m": 0.4,
+      "usd_basis": "stated",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "From Enterprise Angels. Reported in 2019, with only the year.",
+      "sources": [
+        "ask-nicely-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ask-nicely-r2",
+      "date": "2016",
+      "date_precision": "year",
+      "label": "Seed",
+      "amount_m": 1.9,
+      "currency": "USD",
+      "usd_m": 1.9,
+      "usd_basis": "stated",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "From Blackbird Ventures, in the middle of the year. Reported in 2019.",
+      "sources": [
+        "ask-nicely-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ask-nicely-r3",
+      "date": "2017",
+      "date_precision": "year",
+      "label": "Seed",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "From Blackbird Ventures. The amount is left out because the sources disagree.",
+      "sources": [
+        "ask-nicely-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ask-nicely-r4",
+      "date": "2019-04-26",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 10,
+      "currency": "USD",
+      "usd_m": 10,
+      "usd_basis": "stated",
+      "lead": "Nexus Venture Partners",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Blackbird Ventures and K1W1 also took part.",
+      "sources": [
+        "ask-nicely-s4",
+        "ask-nicely-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ask-nicely-r5",
+      "date": "2022-01-10",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 32,
+      "currency": "USD",
+      "usd_m": 32,
+      "usd_basis": "stated",
+      "lead": "Five Elms Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Nexus Venture Partners and Blackbird Ventures also took part.",
+      "sources": [
+        "ask-nicely-s2",
+        "ask-nicely-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "ask-nicely-e1",
+      "date": "2019-04",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Moved its headquarters from Auckland to Portland, Oregon following its Series A round.",
+      "sources": [
+        "ask-nicely-s4",
+        "ask-nicely-s5"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "The American Chamber of Commerce in New Zealand gives US$2.9 million for the 2017 round. AskNicely's own blog calls it a $6.7 million raise, with no currency, and may count more than one round."
+  ],
+  "unknown": [
+    "The amount of the 2017 round.",
+    "The exact dates of the 2015, 2016 and 2017 rounds.",
+    "Whether any money was raised after January 2022."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-31",
+  "overseas": {
+    "text": "Headquarters moved from Auckland to Portland, Oregon, in 2019",
+    "source": "ask-nicely-s5"
+  }
+}
