@@ -18,13 +18,24 @@ test("every round and event links its sources", async () => {
   }
 }, 30000);
 
-test("shows industry beside each look-alike and says industry was not used", () => {
-  open("#/venture/winely");
-  expect(screen.getByText(/Size only, not industry/)).toBeTruthy();
-  const first = screen.getByRole("link", { name: "Upstream Medical Technologies" }).closest("li")!;
-  expect(within(first).getByText(/^Health tech\. Shareholders appointed liquidators/)).toBeTruthy();
-  expect(screen.getByText("This says nothing about how any of them will do.")).toBeTruthy();
-});
+test("shows industry beside each look-alike and says industry was not used", async () => {
+  open("#/");
+  const shown = site.ventures.filter((v) => v.look_alikes);
+  expect(shown.length).toBeGreaterThan(0);
+  for (const v of shown) {
+    await goTo(`#/venture/${v.id}`);
+    expect(screen.getByText(/Size only, not industry/)).toBeTruthy();
+    expect(screen.getByText("This says nothing about how any of them will do.")).toBeTruthy();
+    const each = [...document.querySelectorAll<HTMLElement>(".sim > li")];
+    expect(each).toHaveLength(v.look_alikes!.ventures.length);
+    v.look_alikes!.ventures.forEach((s, i) => {
+      expect(within(each[i]!).getByRole("link", { name: s.name }).getAttribute("href")).toBe(`#/venture/${s.id}`);
+      expect(within(each[i]!).getByText(`${s.industry}. ${s.outcome}.`)).toBeTruthy();
+    });
+  }
+  // One that ended says how, beside its industry.
+  expect(shown.some((v) => v.look_alikes!.ventures.some((s) => s.stopped && !s.outcome.startsWith("Latest")))).toBe(true);
+}, 30000);
 
 test("every note, disagreement, gap and founding source is on its venture's page", async () => {
   open("#/");

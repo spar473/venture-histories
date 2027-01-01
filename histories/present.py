@@ -135,6 +135,11 @@ def timeline_end(facts_as_of):
     return int(facts_as_of[:4]) + 1
 
 
+def shared_end(data):
+    """One end for every startup's timeline: the year of the latest facts date, which may be a startup's own."""
+    return timeline_end(max([data["facts_as_of"], *(facts_date(v, data) for v in data["ventures"])]))
+
+
 def across(date_text, end):
     """Percent of the way along the timeline, which ends when the year `end` begins."""
     day = as_day(date_text)
@@ -318,7 +323,7 @@ def _filters(facts, areas):
 
 def _venture_view(v, by_id, facts, group_names, data):
     facts_as_of = facts_date(facts, data)
-    end = timeline_end(data["facts_as_of"])
+    end = shared_end(data)
     rounds = [_round_view(r, p, v, end, data) for r, p in zip(v["rounds"], v["curve"])]
     first, last, stopped = rounds[0], rounds[-1], bool(v["stop"])
     value, status = v["value"], status_in_words(v, data["sources"])
@@ -476,7 +481,7 @@ def site(data):
     shown = {v["id"]: v for v in ventures}
     same = lambda names: [(n, n) for n in names]  # noqa: E731
     sources = _sources(data)
-    end = timeline_end(data["facts_as_of"])
+    end = shared_end(data)
     introduction, selection = _introduction(data)
     count = lambda code: sum(s["access"] == code for s in sources.values())  # noqa: E731
     return {
