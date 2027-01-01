@@ -45,6 +45,16 @@ def test_timeline_positions():
     assert across("2020-03", 2027) == across("2020-03-15", 2027)
 
 
+def test_the_timeline_reaches_the_latest_facts_date_of_any_venture():
+    a, b = (venture(n, [round_(f"{n}-r1", "2020-01-01", "Seed", 1)]) for n in ("a", "b"))
+    before = site(dataset(a, b))["ventures"]
+    assert before[0]["line"]["to"] < 100
+    b["facts_as_of"] = "2025-01-02"
+    after = site(dataset(a, b))["ventures"]
+    assert after[0]["line"]["to"] < after[1]["line"]["to"] < 100
+    assert after[0]["line"]["from"] < before[0]["line"]["from"]  # every startup shares the longer timeline
+
+
 def test_places():
     v = {"country": "NZ", "city": "Napier"}
     assert place(v) == "Napier, New Zealand"

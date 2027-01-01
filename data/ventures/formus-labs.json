@@ -1,0 +1,105 @@
+{
+  "id": "formus-labs",
+  "name": "Formus Labs",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": null,
+  "founded_sources": [],
+  "group": "no-series-found",
+  "what": "Develops automated 3D pre-operative planning software for joint replacement surgery.",
+  "industry": "Health tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "formus-labs-r1",
+      "date": "2019",
+      "date_precision": "year",
+      "label": "Seed",
+      "amount_m": 1.1,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Flying Kiwi Angels",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Punakaiki Fund places the round in early 2019 and prints only $.",
+      "sources": [
+        "formus-labs-s1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "formus-labs-r2",
+      "date": "2020",
+      "date_precision": "year",
+      "label": "Convertible note",
+      "amount_m": 0.8,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Bridge round in mid-2020. Formus Labs' own post (showing a publication date of 18 December 2024 on its site, though describing the round as setting it up for 2021) notes commitments exceeding NZ$500,000 from Cure Kids Ventures, Flying Kiwi Angels, NZGCP and others.",
+      "sources": [
+        "formus-labs-s1",
+        "formus-labs-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "formus-labs-r3",
+      "date": "2022-02",
+      "date_precision": "month",
+      "label": "Pre-Series A",
+      "amount_m": 5,
+      "currency": "USD",
+      "usd_m": 5,
+      "usd_basis": "stated",
+      "lead": "GD1",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "GD1 is short for Global From Day One. Punakaiki Fund, Icehouse Ventures, Pacific Channel, Flying Kiwi Angels and UniServices also participated.",
+      "sources": [
+        "formus-labs-s1",
+        "formus-labs-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "formus-labs-e1",
+      "date": "2023-04",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Received US Food and Drug Administration 510(k) clearance for Formus Hip automated radiological image processing software.",
+      "sources": [
+        "formus-labs-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "For the mid-2020 bridge round, Punakaiki Fund reports about $800,000 (currency not stated), while Formus Labs' own post describes commitments exceeding NZ$500,000."
+  ],
+  "unknown": [
+    "The founding year on an opened primary source.",
+    "The currency of the early 2019 seed round and the mid-2020 convertible note figure reported by Punakaiki Fund (prints only $).",
+    "Exact announcement days for the 2019, 2020 and February 2022 rounds.",
+    "Whether Formus Labs raised further rounds after February 2022."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-02",
+  "ai_source": "formus-labs-s3"
+}

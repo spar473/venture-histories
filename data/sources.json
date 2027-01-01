@@ -6801,5 +6801,266 @@
     "supports": [
       "Sterling: event 2026-08-14"
     ]
+  },
+  "auror-s1": {
+    "id": "auror-s1",
+    "url": "https://www.auror.co/media-center/auror-continues-global-expansion-raises-82m-to-expand-public-safety-technology-mission",
+    "publisher": "Auror",
+    "title": "Auror continues global expansion, raises $82m to expand public safety technology mission",
+    "published": "2024-11-12",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Auror: Series C 2024-11-12"
+    ]
+  },
+  "auror-s2": {
+    "id": "auror-s2",
+    "url": "https://www.auror.co/the-intel/auror-closes-30-million-capital-round",
+    "publisher": "Auror",
+    "title": "Auror closes $30 million capital round, empowering retailers and police to reduce more crime",
+    "published": "2021-12-07",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Auror: Funding round 2021-12-07"
+    ]
+  },
+  "auror-s3": {
+    "id": "auror-s3",
+    "url": "https://istart.co.nz/news/auror-secures-funding-plans-global-expansion/",
+    "publisher": "iStart",
+    "title": "Auror secures funding, plans global expansion",
+    "published": "2015-09-14",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Auror: Funding round 2015-09-14"
+    ]
+  },
+  "auror-s5": {
+    "id": "auror-s5",
+    "url": "https://www.biometricupdate.com/202411/surveillance-tech-firm-auror-raises-nz82m-for-global-expansion",
+    "publisher": "Biometric Update",
+    "title": "Surveillance tech firm Auror raises NZ$82M for global expansion",
+    "published": "2024-11-12",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Auror: Series C 2024-11-12",
+      "Auror: event 2024-02-02"
+    ]
+  },
+  "auror-s7": {
+    "id": "auror-s7",
+    "url": "https://b2bnews.co.nz/news/nz-founded-auror-grows-stores-globally-as-retailers-fight-retail-theft/",
+    "publisher": "B2B News",
+    "title": "NZ-founded Auror grows stores globally as retailers fight retail theft",
+    "published": "2026-05-11",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Auror: event 2026-05-11"
+    ]
+  },
+  "formus-labs-s1": {
+    "id": "formus-labs-s1",
+    "url": "https://punakaikifund.co.nz/capital-injection-fuels-formus-labs-for-us-launch/",
+    "publisher": "Punakaiki Fund",
+    "title": "Capital injection fuels Formus Labs for US launch",
+    "published": "2022-02-11",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Formus Labs: Seed 2019",
+      "Formus Labs: Convertible note 2020",
+      "Formus Labs: Pre-Series A 2022-02"
+    ]
+  },
+  "formus-labs-s2": {
+    "id": "formus-labs-s2",
+    "url": "https://www.formus.com/news/top-up-round-strengthens-formus-financial-position",
+    "publisher": "Formus Labs",
+    "title": "Top-up Round Strengthens Formus Financial Position",
+    "published": "2024-12-18",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Formus Labs: Convertible note 2020"
+    ]
+  },
+  "formus-labs-s3": {
+    "id": "formus-labs-s3",
+    "url": "https://aucklandeconomicdevelopment.com/invest/news/medtech-innovators",
+    "publisher": "Auckland Council (Invest Auckland)",
+    "title": "Medtech innovators",
+    "published": "2023-10-19",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Formus Labs: uses AI",
+      "Formus Labs: Pre-Series A 2022-02",
+      "Formus Labs: event 2023-04"
+    ]
+  },
+  "runn-s1": {
+    "id": "runn-s1",
+    "url": "https://www.prnewswire.com/news-releases/new-breed-of-resourcing-software-helps-modern-organizations-face-into-the-future-of-work-301443444.html",
+    "publisher": "PR Newswire (Runn.io)",
+    "title": "New breed of resourcing software helps modern organizations face into the future of work",
+    "published": "2021-12-13",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Runn: Seed 2021-12-13"
+    ]
+  },
+  "runn-s2": {
+    "id": "runn-s2",
+    "url": "https://www.runn.io/about",
+    "publisher": "Runn",
+    "title": "About Us | Runn",
+    "published": null,
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Runn: founded 2018"
+    ]
+  },
+  "runn-s5": {
+    "id": "runn-s5",
+    "url": "https://www.shearwater.co/news/our-investment-in-runn-io/",
+    "publisher": "Shearwater Capital",
+    "title": "Our Investment in Runn.io",
+    "published": "2023-01-30",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Runn: Funding round 2023-01-30"
+    ]
+  },
+  "runn-s6": {
+    "id": "runn-s6",
+    "url": "https://www.nzgcp.co.nz/about-us/news-and-media/news/gd1s-fund-3-first-close-raises-130m",
+    "publisher": "NZGCP",
+    "title": "GD1's Fund 3 first close raises $130M",
+    "published": "2021-08-18",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Runn: event 2021-08-18"
+    ]
+  },
+  "vxt-s1": {
+    "id": "vxt-s1",
+    "url": "https://ecommercenews.co.nz/story/christchurch-based-startup-hits-its-stride-with-600k-seed-funding",
+    "publisher": "eCommerceNews New Zealand",
+    "title": "Christchurch-based startup hits its stride with $600K seed funding",
+    "published": "2020-09-29",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Vxt: Seed 2020-09-29"
+    ]
+  },
+  "vxt-s2": {
+    "id": "vxt-s2",
+    "url": "https://www.legaltech-talk.com/vxts-new-ai-platform-revolutionises-communication-for-law-firms/",
+    "publisher": "LegalTechTalk",
+    "title": "VXT's new AI platform revolutionises communication for law firms",
+    "published": "2024-03-20",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Vxt: Pre-Series A 2024-03-20"
+    ]
+  },
+  "vxt-s3": {
+    "id": "vxt-s3",
+    "url": "https://www.thesaasnews.com/news/vxt-raises-a-1-65-million-in-pre-series-a/",
+    "publisher": "The SaaS News",
+    "title": "VXT Raises A$1.65 Million in Pre-Series A",
+    "published": "2024-04-15",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Vxt: uses AI",
+      "Vxt: Pre-Series A 2024-03-20"
+    ]
+  },
+  "vxt-s4": {
+    "id": "vxt-s4",
+    "url": "https://www.isvworld.com/search/news/1579721",
+    "publisher": "ISVWorld (NZ Herald summary)",
+    "title": "Legaltech firm VXT raises $2.5m at $45m value with Silicon Valley backing",
+    "published": "2025-05-01",
+    "retrieved": "2027-01-02",
+    "access": "page read",
+    "supports": [
+      "Vxt: Pre-Series A 2025-03",
+      "Vxt: event 2025-05-01"
+    ]
+  },
+  "simfuni-s1": {
+    "id": "simfuni-s1",
+    "url": "https://www.insurancebusinessmag.com/au/news/technology/insurtech-secures-funding-to-expand-life-insurance-technology-546501.aspx",
+    "publisher": "Insurance Business",
+    "title": "Insurtech secures funding to expand life insurance technology",
+    "published": "2025-08-19",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Simfuni: Funding round 2025-08-14"
+    ]
+  },
+  "simfuni-s2": {
+    "id": "simfuni-s2",
+    "url": "https://www.insurancenews.com.au/insurtech/signal-to-the-market-as-simfuni-attracts-vc-funding",
+    "publisher": "Insurance News",
+    "title": "'Signal to the market' as Simfuni attracts VC funding",
+    "published": "2025-08-18",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Simfuni: Funding round 2025-08-14"
+    ]
+  },
+  "simfuni-s3": {
+    "id": "simfuni-s3",
+    "url": "https://nzvc.co.nz/companies/simfuni",
+    "publisher": "NZVC",
+    "title": "Simfuni | NZVC Portfolio",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Simfuni: Series A 2023-07-20",
+      "Simfuni: event 2023-07-11"
+    ]
+  },
+  "simfuni-s4": {
+    "id": "simfuni-s4",
+    "url": "https://nzvc.co.nz/press/simfuni-insurtech-simfuni-closes-3m-oversubscribed-round",
+    "publisher": "NZVC",
+    "title": "Simfuni closed a $3 million oversubscribed round",
+    "published": "2025-08-14",
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Simfuni: Funding round 2025-08-14"
+    ]
+  },
+  "simfuni-s5": {
+    "id": "simfuni-s5",
+    "url": "https://jobs.icehouseventures.co.nz/companies/simfuni-2",
+    "publisher": "Icehouse Ventures Job Board",
+    "title": "Simfuni | Icehouse Ventures Job Board",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "access": "page read",
+    "supports": [
+      "Simfuni: founded 2022",
+      "Simfuni: uses AI"
+    ]
   }
 }

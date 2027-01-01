@@ -1,0 +1,107 @@
+{
+  "id": "vxt",
+  "name": "Vxt",
+  "country": "NZ",
+  "city": "Christchurch",
+  "founded": null,
+  "founded_sources": [],
+  "group": "no-series-found",
+  "what": "Provides a communications and VoIP platform with call recording, transcription and AI summaries for law firms and other professional services.",
+  "industry": "Legal tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "vxt-r1",
+      "date": "2020-09-29",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 0.6,
+      "currency": "NZD",
+      "usd_m": 0.4,
+      "usd_basis": "converted",
+      "usd_rate": 0.6593,
+      "usd_rate_from": "European Central Bank",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "First capital raise, with angel investors including Adrian Pike, Robert Rolls and James Powell.",
+      "sources": [
+        "vxt-s1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "vxt-r2",
+      "date": "2024-03-20",
+      "date_precision": "day",
+      "label": "Pre-Series A",
+      "amount_m": 1.8,
+      "currency": "NZD",
+      "usd_m": 1.09,
+      "usd_basis": "converted",
+      "usd_rate": 0.60325,
+      "usd_rate_from": "European Central Bank",
+      "lead": "GD1",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Participants included Startmate, Phase One and J Zac Stein. The SaaS News reported the same round in April 2024 as A$1.65 million (NZ$1.8M).",
+      "sources": [
+        "vxt-s2",
+        "vxt-s3"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "vxt-r3",
+      "date": "2025-03",
+      "date_precision": "month",
+      "label": "Pre-Series A",
+      "amount_m": 2.5,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": 45,
+      "valuation_currency": "not stated",
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Reported as a March 2025 pre-Series A round separate from the March 2024 pre-Series A; summary prints only $.",
+      "sources": [
+        "vxt-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "vxt-e1",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "types": [
+        "valuation"
+      ],
+      "text": "Reported a shareholder transaction after the March 2025 raise valuing the company at $57 million (currency not stated).",
+      "sources": [
+        "vxt-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "LegalTechTalk reported the NZ$1.8 million Pre-Series A round on 20 March 2024, while The SaaS News reported the same round on 15 April 2024 as A$1.65 million (NZ$1.8M)."
+  ],
+  "unknown": [
+    "The founding year on an opened primary source.",
+    "The currency of the March 2025 round, the $45 million valuation and the subsequent $57 million shareholder transaction (ISVWorld prints only $).",
+    "Exact announcement days for the March 2024 and March 2025 rounds, and whether there was an intervening round between 2020 and March 2024."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-02",
+  "ai_source": "vxt-s3"
+}
