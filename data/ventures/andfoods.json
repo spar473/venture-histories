@@ -1,0 +1,82 @@
+{
+  "id": "andfoods",
+  "name": "AndFoods",
+  "country": "NZ",
+  "city": "Palmerston North",
+  "founded": 2023,
+  "founded_sources": [
+    "andfoods-s5"
+  ],
+  "group": "seeded-2024-26",
+  "what": "Develops fermented, pulse-based dairy alternatives such as cream and milk powder for foodservice.",
+  "industry": "Food tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "andfoods-r1",
+      "date": "2024-03",
+      "date_precision": "month",
+      "label": "Seed",
+      "amount_m": 2.7,
+      "currency": "NZD",
+      "usd_m": 1.63,
+      "usd_basis": "converted",
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "andfoods-s1",
+        "andfoods-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "andfoods-r2",
+      "date": "2026-03",
+      "date_precision": "month",
+      "label": "Seed extension",
+      "amount_m": 1.05,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Reported by Massey University on 18 March 2026 without a currency, a lead investor or the date of the round.",
+      "sources": [
+        "andfoods-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "andfoods-e1",
+      "date": "2026-11",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Launched its whipped cream product in Singapore's foodservice market through distributor Lim Siang Huat.",
+      "sources": [
+        "andfoods-s6"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "The exact day in March 2024 that the seed round was announced.",
+    "The currency, lead investor and date of the $1.05 million seed extension.",
+    "Whether any money was raised before March 2024."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-29"
+}

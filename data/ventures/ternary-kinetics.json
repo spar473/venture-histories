@@ -1,0 +1,66 @@
+{
+  "id": "ternary-kinetics",
+  "name": "Ternary Kinetics",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2023,
+  "founded_sources": [
+    "ternary-kinetics-s4",
+    "ternary-kinetics-s5"
+  ],
+  "group": "no-series-found",
+  "what": "Develops an ethanol-based electrochemical liquid electricity system (also known as Ternary Energy) to store and transport renewable power through existing liquid fuel infrastructure.",
+  "industry": "Clean energy",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "ternary-kinetics-r1",
+      "date": "2026-12",
+      "date_precision": "month",
+      "label": "Funding round",
+      "amount_m": 30,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Dealroom calls it a $30 million raise. B2B News says $30 million of investor money, which could be the total so far.",
+      "sources": [
+        "ternary-kinetics-s2",
+        "ternary-kinetics-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "ternary-kinetics-e1",
+      "date": "2026-12",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Emerged from stealth and opened a laboratory and pilot production facility in Christchurch.",
+      "sources": [
+        "ternary-kinetics-s2",
+        "ternary-kinetics-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Icehouse Ventures and Far Out place it in Auckland, whereas B2B News calls it a Christchurch startup."
+  ],
+  "unknown": [
+    "The currency, exact date, name and lead investor of the money reported in December 2026.",
+    "Whether the $30 million is one round or everything raised so far.",
+    "Dates and amounts of earlier investments."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-30"
+}

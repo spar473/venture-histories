@@ -1,0 +1,112 @@
+{
+  "id": "fileinvite",
+  "name": "FileInvite",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2015,
+  "founded_sources": [
+    "fileinvite-s1",
+    "fileinvite-s2"
+  ],
+  "group": "growing",
+  "what": "Develops a secure document collection platform for commercial lending and financial services workflows.",
+  "industry": "Business software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "fileinvite-r1",
+      "date": "2019-10-14",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 1,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Flying Kiwi Angels",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Angel groups in New Zealand and Australia and a US investor also took part.",
+      "sources": [
+        "fileinvite-s6"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "fileinvite-r2",
+      "date": "2022-07-06",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 10,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Icehouse Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Forefront Venture Partners, Vulpes Ventures and existing shareholders also took part.",
+      "sources": [
+        "fileinvite-s5"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "fileinvite-e1",
+      "date": "2021-06-02",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Chose Colorado for its US headquarters, and said it had raised NZ$4.5 million so far.",
+      "sources": [
+        "fileinvite-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "fileinvite-e2",
+      "date": "2022-05-26",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "NBR reported that it was trying to raise a $7 million Series A. The round reported in July 2022 was $10 million.",
+      "sources": [
+        "fileinvite-s3"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "fileinvite-e3",
+      "date": "2026-11-03",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Launched a rebuilt platform for collecting documents in complex lending.",
+      "sources": [
+        "fileinvite-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "The currency of the 2019 and 2022 rounds.",
+    "Rounds that aren't listed here: money raised before October 2019, and a round led by Flying Kiwi Angels in late 2020.",
+    "Whether any money was raised after July 2022."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-31",
+  "overseas": {
+    "text": "US headquarters in Colorado since 2021, with an office in Auckland",
+    "source": "fileinvite-s2"
+  }
+}

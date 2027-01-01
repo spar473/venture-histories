@@ -38,12 +38,27 @@
       "human_checked": false
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "sterling-e1",
+      "date": "2026-08-14",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "B2B News also reported a $400,000 research and development loan from Callaghan Innovation, beside the seed round.",
+      "sources": [
+        "sterling-u20270101-s1"
+      ],
+      "human_checked": false
+    }
+  ],
   "conflicts": [],
   "unknown": [
     "Revenue"
   ],
   "total_is_minimum": false,
   "early_rounds_missing": false,
-  "stopped_on": null
+  "stopped_on": null,
+  "facts_as_of": "2027-01-01"
 }

@@ -1,0 +1,85 @@
+{
+  "id": "ruminant-biotech",
+  "name": "Ruminant BioTech",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": null,
+  "founded_sources": [],
+  "group": "growing",
+  "what": "Develops a slow-release, biodegradable bolus designed to reduce methane emissions from pasture-based cattle.",
+  "industry": "Agritech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "ruminant-biotech-r1",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 12.2,
+      "currency": "NZD",
+      "usd_m": 7.62,
+      "usd_basis": "converted",
+      "usd_rate": 0.62434,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Regeneration.VC and Sturgess Holdings Ltd",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Includes $2.5 million from New Zealand Green Investment Finance and $1.8 million from the Centre for Climate Action Joint Venture.",
+      "sources": [
+        "ruminant-biotech-s1",
+        "ruminant-biotech-s3",
+        "ruminant-biotech-s4"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "ruminant-biotech-r2",
+      "date": "2025-11-25",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 17,
+      "currency": "NZD",
+      "usd_m": 9.53,
+      "usd_basis": "converted",
+      "usd_rate": 0.56065,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Rosrain Investments and Cultivate Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Marex and AgriZeroNZ also took part.",
+      "sources": [
+        "ruminant-biotech-s2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "ruminant-biotech-e1",
+      "date": "2022-11",
+      "date_precision": "month",
+      "types": [
+        "funding"
+      ],
+      "text": "The New Zealand Government announced a $7.8 million grant towards its work.",
+      "sources": [
+        "ruminant-biotech-s1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "The founding year.",
+    "Whether any round closed before May 2023.",
+    "Whether the November 2025 round was announced before 25 November."
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-01"
+}

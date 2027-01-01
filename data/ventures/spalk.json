@@ -1,0 +1,73 @@
+{
+  "id": "spalk",
+  "name": "Spalk",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": null,
+  "founded_sources": [],
+  "group": "growing",
+  "what": "Provides cloud-based remote commentary software and a commentator marketplace for live sports broadcasters and leagues.",
+  "industry": "Business software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "spalk-r1",
+      "date": "2018-09-25",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 1.5,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Greg Norman Company",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Stadia Ventures, Ice Angels and Sparkbox Ventures also took part.",
+      "sources": [
+        "spalk-s1",
+        "spalk-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "spalk-r2",
+      "date": "2021-07-08",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 3,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Greg Norman Company",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Stadia Ventures, Icehouse Ventures and APEX Capital also took part.",
+      "sources": [
+        "spalk-s1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "The Icehouse gives 2017 as the founding year but says its investment support began in 2015. A 2026 event page says the company was co-founded ten years ago."
+  ],
+  "unknown": [
+    "The founding year, because sources disagree.",
+    "Dates and amounts of earlier investments from Icehouse Ventures and Ice Angels.",
+    "The currency of both rounds. The sources print only $.",
+    "Whether any round closed after July 2021."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-30",
+  "overseas": {
+    "text": "Based in New York City, US",
+    "source": "spalk-s1"
+  }
+}

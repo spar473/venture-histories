@@ -1,0 +1,50 @@
+{
+  "id": "melodics",
+  "name": "Melodics",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2014,
+  "founded_sources": [
+    "melodics-s1",
+    "melodics-s2"
+  ],
+  "group": "no-series-found",
+  "what": "Builds a gamified music practice app for learning MIDI keyboards, pad controllers, and electronic or acoustic drums.",
+  "industry": "Education",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "melodics-r1",
+      "date": "2017-09",
+      "date_precision": "month",
+      "label": "Seed",
+      "amount_m": 1.2,
+      "currency": "USD",
+      "usd_m": 1.2,
+      "usd_basis": "stated",
+      "lead": "Ableton",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "500 Startups, Tuhua Ventures, K1W1 and Alex Rigopulos also took part.",
+      "sources": [
+        "melodics-s3",
+        "melodics-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "The Spinoff describes Ableton as lead investor before the October 2015 launch, whereas What Founders Want dates the Ableton-led round to September 2017."
+  ],
+  "unknown": [
+    "Whether an earlier round closed before the October 2015 launch.",
+    "Whether any round closed after 2017. A possible later one isn't shown."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-01"
+}

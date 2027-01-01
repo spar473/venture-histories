@@ -1,0 +1,46 @@
+{
+  "id": "leaft-foods",
+  "name": "Leaft Foods",
+  "country": "NZ",
+  "city": "Christchurch",
+  "founded": 2019,
+  "founded_sources": [
+    "leaft-foods-s1"
+  ],
+  "group": "growing",
+  "what": "Extracts rubisco protein from green leaves for food ingredients and animal nutrition.",
+  "industry": "Food tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "leaft-foods-r1",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 22.0,
+      "currency": "NZD",
+      "usd_m": 15.0,
+      "usd_basis": "stated",
+      "lead": "Khosla Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "leaft-foods-s2",
+        "leaft-foods-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [],
+  "unknown": [
+    "Valuation at Series A"
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-29"
+}

@@ -443,6 +443,10 @@ def _dates(data):
     for v in data["ventures"]:
         if facts_date(v, data) != data["facts_as_of"]:
             later.setdefault(v["facts_as_of"], []).append(v["name"])
+    if len(later) > 1:
+        count = sum(len(names) for names in later.values())
+        first, last = in_words(min(later), long=True), in_words(max(later), long=True)
+        return f"{text}, or {first} to {last} for the {count} ventures added later."
     for day, names in sorted(later.items()):
         who = f"the {len(names)} ventures added later" if len(names) > 1 else f"{names[0]}, added later"
         text += f", or {in_words(day, long=True)} for {who}"

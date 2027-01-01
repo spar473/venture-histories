@@ -1,0 +1,103 @@
+{
+  "id": "parrot-analytics",
+  "name": "Parrot Analytics",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2012,
+  "founded_sources": [
+    "parrot-analytics-s1"
+  ],
+  "group": "growing",
+  "what": "Provides global audience demand measurement and streaming economics analytics software for television, film and media companies.",
+  "industry": "Business software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "parrot-analytics-r1",
+      "date": "2019-01-15",
+      "date_precision": "day",
+      "label": "Series A",
+      "amount_m": 8.67,
+      "currency": "NZD",
+      "usd_m": 5.91,
+      "usd_basis": "converted",
+      "usd_rate": 0.68174,
+      "usd_rate_from": "European Central Bank",
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "From an investment database. No release was found.",
+      "sources": [
+        "parrot-analytics-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "parrot-analytics-r2",
+      "date": "2023-02-21",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "NZVC wrote about joining the round while it was still open. The amount and lead investor weren't given.",
+      "sources": [
+        "parrot-analytics-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "parrot-analytics-e1",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "Two entertainment executives joined the board and planned to invest, during a funding round of unknown size.",
+      "sources": [
+        "parrot-analytics-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "parrot-analytics-e2",
+      "date": "2026-02-04",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Began a study of the African entertainment market with the Next Narrative Africa Fund.",
+      "sources": [
+        "parrot-analytics-s6"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Parrot Analytics says it was founded in 2012. Tech New Zealand and Preqin say 2013."
+  ],
+  "unknown": [
+    "Money raised before January 2019.",
+    "The lead investor of the Series A.",
+    "The amount, lead investor and closing date of the Series B.",
+    "Whether any money was raised after February 2023."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-31",
+  "overseas": {
+    "text": "Headquartered in Los Angeles, with an office in Auckland",
+    "source": "parrot-analytics-s1"
+  }
+}

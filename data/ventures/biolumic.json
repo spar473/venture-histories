@@ -1,0 +1,116 @@
+{
+  "id": "biolumic",
+  "name": "BioLumic",
+  "country": "NZ",
+  "city": "Palmerston North",
+  "founded": null,
+  "founded_sources": [],
+  "group": "growing",
+  "what": "Uses ultraviolet light treatments on seeds and seedlings to program plant traits and improve crop yields without altering DNA.",
+  "industry": "Agritech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "biolumic-r1",
+      "date": "2018",
+      "date_precision": "year",
+      "label": "Series A",
+      "amount_m": 5,
+      "currency": "USD",
+      "usd_m": 5,
+      "usd_basis": "stated",
+      "lead": "Finistere Ventures and Radicle Growth Acceleration Fund",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Rabobank's Food & Agri Innovation Fund and existing New Zealand investors also took part. The release has no date on its page.",
+      "sources": [
+        "biolumic-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "biolumic-r2",
+      "date": "2022-06-21",
+      "date_precision": "day",
+      "label": "Series B",
+      "amount_m": 13.5,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "OurCrowd",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "The release prints $ without saying which dollars.",
+      "sources": [
+        "biolumic-s3"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "biolumic-r3",
+      "date": "2025-04-22",
+      "date_precision": "day",
+      "label": "Series B extension",
+      "amount_m": 8.3,
+      "currency": "USD",
+      "usd_m": 8.3,
+      "usd_basis": "stated",
+      "lead": "Ki Tua Fund",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Azolla Ventures and iSelect Fund joined as new investors.",
+      "sources": [
+        "biolumic-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "biolumic-e1",
+      "date": "2024-04-18",
+      "date_precision": "day",
+      "types": [
+        "funding"
+      ],
+      "text": "AgriZeroNZ said it was investing up to $5 million (US$3 million) as part of a capital raise. It may belong to the 2025 round, so it is not counted as a round.",
+      "sources": [
+        "biolumic-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "biolumic-e2",
+      "date": "2025-09-26",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Announced a multi-year partnership with Fonterra on light-activated ryegrass seed, starting in New Zealand.",
+      "sources": [
+        "biolumic-s6"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "BioLumic's 2022 release and AgriZeroNZ say it was founded in 2013. A 2018 news report says 2012."
+  ],
+  "unknown": [
+    "The founding year.",
+    "The exact day in 2018 that the Series A was announced.",
+    "Money raised before the 2018 Series A.",
+    "The currency of the 2022 Series B.",
+    "How much of AgriZeroNZ's 2024 commitment was paid, and whether it is part of the 2025 round."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-31"
+}

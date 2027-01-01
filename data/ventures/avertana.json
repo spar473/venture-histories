@@ -1,0 +1,75 @@
+{
+  "id": "avertana",
+  "name": "Avertana",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": null,
+  "founded_sources": [],
+  "group": "no-series-found",
+  "what": "Develops chemical process technology that refines steelmaking waste slag into titanium dioxide pigment and other industrial minerals and chemicals.",
+  "industry": "Climate tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "avertana-r1",
+      "date": "2016-04",
+      "date_precision": "month",
+      "label": "Funding round",
+      "amount_m": 7,
+      "currency": "not stated",
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Second tranche of a funding push concluded in April 2016; GRC SinoGreen joined the board as a significant investor. Source prints only $.",
+      "sources": [
+        "avertana-s2"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "avertana-e1",
+      "date": "2017-04-18",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Signed a memorandum of understanding with Nyanza Light Metals for a titanium dioxide pigment plant in Richards Bay, South Africa.",
+      "sources": [
+        "avertana-s3"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "avertana-e2",
+      "date": "2023",
+      "date_precision": "year",
+      "types": [
+        "company_news"
+      ],
+      "text": "Signed a deal with Chinese steelmaker Tranvic Group to refine steel mill waste slag into titanium dioxide pigment and co-products.",
+      "sources": [
+        "avertana-s6"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "NZGCP and Invest Auckland give 2014 as the founding year, whereas NBR says it was set up in late 2012."
+  ],
+  "unknown": [
+    "The founding year, because sources disagree.",
+    "The currency and name of the April 2016 funding.",
+    "Whether a seed investment by Enterprise Angels in November 2016, with no amount given, was part of the $7 million raised that year. It isn't shown as a round.",
+    "The rounds behind the $15 million in total that NBR reported in April 2017."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-30"
+}

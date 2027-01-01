@@ -355,3 +355,5 @@ def test_the_site_says_which_facts_have_which_date():
     assert [v["facts_as_of"] for v in s["ventures"]] == ["1 January 2024", "5 January 2024", "1 January 2024"]
     c["facts_as_of"] = "2024-01-05"
     assert site(dataset(a, b, c))["facts_dates"] == "Facts as of 1 January 2024, or 5 January 2024 for the 2 ventures added later."
+    c["facts_as_of"] = "2024-01-07"
+    assert site(dataset(a, b, c))["facts_dates"] == "Facts as of 1 January 2024, or 5 January 2024 to 7 January 2024 for the 2 ventures added later."

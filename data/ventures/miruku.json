@@ -1,0 +1,73 @@
+{
+  "id": "miruku",
+  "name": "Miruku",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2020,
+  "founded_sources": [
+    "miruku-s1"
+  ],
+  "group": "no-series-found",
+  "what": "Uses molecular farming in oilseed crops to produce animal-free dairy proteins and fats for food manufacturers.",
+  "industry": "Food tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "miruku-r1",
+      "date": "2022-03-22",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 2.4,
+      "currency": "USD",
+      "usd_m": 2.4,
+      "usd_basis": "stated",
+      "lead": "Movac",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Participating investors included Better Bite Ventures, Ahimsa Foundation, and NZGCP's Aspire fund.",
+      "sources": [
+        "miruku-s1",
+        "miruku-s6"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "miruku-r2",
+      "date": "2024-02-19",
+      "date_precision": "day",
+      "label": "Pre-Series A",
+      "amount_m": 8,
+      "currency": "NZD",
+      "usd_m": 4.92,
+      "usd_basis": "converted",
+      "usd_rate": 0.61451,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Motion Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": null,
+      "sources": [
+        "miruku-s2",
+        "miruku-s3",
+        "miruku-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "The company's March 2022 release says it was established in 2020 and is datelined Auckland. Grain Central says it was founded in 2021 and is based in Palmerston North.",
+    "For the February 2024 round, Protein Production Technology International gives NZ$8 million and TechCrunch gives $5 million without a currency. These may be one amount in two currencies."
+  ],
+  "unknown": [
+    "Whether any round closed after February 2024."
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2026-12-29"
+}
