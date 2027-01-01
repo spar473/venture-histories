@@ -1,0 +1,121 @@
+{
+  "id": "auror",
+  "name": "Auror",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": null,
+  "founded_sources": [],
+  "group": "series-c-plus",
+  "what": "Provides retail crime reporting and intelligence software for retailers and law enforcement agencies.",
+  "industry": "Business software",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "auror-r1",
+      "date": "2015-09-14",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": null,
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Investors included Sam Morgan, K1W1 and Reinventure. Auror was previously named Eyedentify.",
+      "sources": [
+        "auror-s3"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "auror-r2",
+      "date": "2021-12-07",
+      "date_precision": "day",
+      "label": "Funding round",
+      "amount_m": 30,
+      "currency": "NZD",
+      "usd_m": 20.33,
+      "usd_basis": "converted",
+      "usd_rate": 0.67779,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Movac",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Supported by GD1, Shasta Ventures, K1W1, NZGCP and Folklore Ventures. Also provided early shareholders and team members with a liquidity opportunity.",
+      "sources": [
+        "auror-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "auror-r3",
+      "date": "2024-11-12",
+      "date_precision": "day",
+      "label": "Series C",
+      "amount_m": 82,
+      "currency": "NZD",
+      "usd_m": 48.78,
+      "usd_basis": "converted",
+      "usd_rate": 0.59486,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Axon Enterprise, W23 Global, and Reinventure",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Mix of primary capital and secondary transactions; NZGCP sold down part of its shareholding. Biometric Update describes NZ$82 million as roughly US$48.7 million.",
+      "sources": [
+        "auror-s1",
+        "auror-s5"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "auror-e1",
+      "date": "2024-02-02",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Australia's Information Commissioner opened a privacy investigation into the Australian Federal Police's use of Auror; the Commissioner later decided not to pursue the inquiry.",
+      "sources": [
+        "auror-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "auror-e2",
+      "date": "2026-05-11",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Reported operating in more than 85,000 stores globally with annual revenue growth of 60%.",
+      "sources": [
+        "auror-s7"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "For the November 2024 Series C, Auror's release states NZ$82 million; retailbiz prints $74 million with no currency stated.",
+    "Biometric Update cites an Australian Financial Review report estimating the November 2024 valuation at NZ$500 million (around $297 million, currency not stated); B2B News says the round pushed the valuation beyond $500 million (currency not stated). Auror's release does not state a valuation."
+  ],
+  "unknown": [
+    "The founding year on an opened primary source.",
+    "Whether any rounds occurred between September 2015 and December 2021 (Reinventure lists both Seed and Series A, without dates or amounts), or earlier than September 2015 (NZGCP notes investing since 2014).",
+    "The amount, currency and lead investor of the September 2015 round.",
+    "The split between primary capital and secondary transactions in the December 2021 and November 2024 rounds."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-02"
+}
