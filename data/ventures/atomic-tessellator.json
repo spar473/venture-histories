@@ -1,0 +1,67 @@
+{
+  "id": "atomic-tessellator",
+  "name": "Atomic Tessellator",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": null,
+  "founded_sources": [],
+  "group": "seeded-2024-26",
+  "what": "Uses atomic-scale simulation and machine learning to discover substitutes for critical minerals and rare-earth materials.",
+  "industry": "Advanced materials",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "atomic-tessellator-r1",
+      "date": "2026-04-17",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 8.1,
+      "currency": "USD",
+      "usd_m": 8.1,
+      "usd_basis": "stated",
+      "lead": "Crane Venture Partners",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Participants included In-Q-Tel, Icehouse Ventures, Outset Ventures, GD1, Salus Ventures, Side Stage Ventures, and Confluent. Murphy & Company reports the same round as A$11.3 million; Day One reports $13 million at a $50 million valuation (currencies not stated).",
+      "sources": [
+        "atomic-tessellator-s1",
+        "atomic-tessellator-s2",
+        "atomic-tessellator-s3",
+        "atomic-tessellator-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "atomic-tessellator-e1",
+      "date": "2026-04-17",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Announced synthesis of Vireon, a rare-earth-free permanent magnet.",
+      "sources": [
+        "atomic-tessellator-s1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [
+    "Sources disagree on the founding year: AusIMM calls Atomic Tessellator a '2024 start-up', while Day One says Alain Richardt started it in 2022.",
+    "The April 2026 seed round is reported as US$8.1 million (AusIMM), A$11.3 million (Murphy & Company), and $13 million with no currency stated (Day One)."
+  ],
+  "unknown": [
+    "The founding year, given conflicting figures (2022 vs 2024) across opened sources.",
+    "The date, investors, and stage of an earlier US$1 million raised prior to the April 2026 seed round (mentioned in AusIMM).",
+    "The currency of the $50 million valuation cited by Day One for the April 2026 seed round.",
+    "The exact closing date of the seed round if earlier than Outset Ventures' 17 April 2026 announcement."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-03",
+  "ai_source": "atomic-tessellator-s1"
+}
