@@ -1,0 +1,52 @@
+{
+  "id": "kura-dynamics",
+  "name": "Kura Dynamics",
+  "country": "NZ",
+  "city": "Christchurch",
+  "founded": 2026,
+  "founded_sources": [
+    "kura-dynamics-s2",
+    "kura-dynamics-s4"
+  ],
+  "group": "seeded-2024-26",
+  "what": "Develops geochemistry, geological data, and computing control systems for stimulated subsurface geologic hydrogen production.",
+  "industry": "Clean energy",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "kura-dynamics-r1",
+      "date": "2026-09-08",
+      "date_precision": "day",
+      "label": "Pre-seed",
+      "amount_m": 4.65,
+      "currency": "NZD",
+      "usd_m": 2.72,
+      "usd_basis": "converted",
+      "usd_rate": 0.58429,
+      "usd_rate_from": "European Central Bank",
+      "lead": "GD1 and Motion Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Co-led by GD1 and Motion Capital, with Outset Ventures, K1W1, and NZGCP participating. Spun out of Aspiring Materials.",
+      "sources": [
+        "kura-dynamics-s1",
+        "kura-dynamics-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "Both co-leads (GD1 and Motion Capital) state a NZ$4.65 million pre-seed round; B2B News reports $5 million (currency not stated), referencing a 7 September 2026 report."
+  ],
+  "unknown": [
+    "Valuation and individual investor commitments for the September 2026 pre-seed round.",
+    "Whether the round was first announced on 7 September 2026 (listed in B2B News's source list) or 8 September 2026 (GD1's investment note)."
+  ],
+  "total_is_minimum": false,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-03"
+}

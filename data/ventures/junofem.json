@@ -1,0 +1,50 @@
+{
+  "id": "junofem",
+  "name": "JunoFem",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": null,
+  "founded_sources": [],
+  "group": "no-series-found",
+  "what": "Develops an intra-vaginal sensor device and mobile app for pelvic floor muscle training.",
+  "industry": "Health tech",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "junofem-r1",
+      "date": "2021-10-12",
+      "date_precision": "day",
+      "label": "Seed",
+      "amount_m": 1,
+      "currency": "NZD",
+      "usd_m": 0.7,
+      "usd_basis": "converted",
+      "usd_rate": 0.69646,
+      "usd_rate_from": "European Central Bank",
+      "lead": "Global from Day One (GD1)",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Startup Daily notes prior backing from Med Tech Core, MBIE, and Callaghan Innovation; GD1 mentions over NZ$3M in research funding behind the science.",
+      "sources": [
+        "junofem-s1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [],
+  "conflicts": [
+    "Sources disagree on when JunoFem was founded: NZ Entrepreneur lists 2012, Tātaki Auckland Unlimited says it spun out in 2018, and Caffeine Daily says it was started in 2020."
+  ],
+  "unknown": [
+    "The founding year, given conflicting figures across opened sources (2012, 2018, and 2020).",
+    "Any valuation or full investor list for the round.",
+    "The date and final amount of a later Snowball Effect offer. An archive page shows NZ$1,264,000 invested and the offer closed, but gives no date, so it isn't counted here.",
+    "The dates and amounts of earlier backing from Med Tech Core, MBIE and Callaghan Innovation, which Startup Daily mentions."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": true,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-03"
+}

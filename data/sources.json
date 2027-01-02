@@ -7062,5 +7062,243 @@
       "Simfuni: founded 2022",
       "Simfuni: uses AI"
     ]
+  },
+  "atomic-tessellator-s1": {
+    "id": "atomic-tessellator-s1",
+    "url": "https://outset.ventures/blog/building-the-materials-engine-for-what-the-world-can-no-longer-mine-our-investment-in-atomic-tessellator",
+    "publisher": "Outset Ventures",
+    "title": "Building the Materials Engine for What the World Can No Longer Mine: Our Investment in Atomic Tessellator",
+    "published": "2026-04-17",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Atomic Tessellator: uses AI",
+      "Atomic Tessellator: Seed 2026-04-17",
+      "Atomic Tessellator: event 2026-04-17"
+    ]
+  },
+  "atomic-tessellator-s2": {
+    "id": "atomic-tessellator-s2",
+    "url": "https://www.ausimm.com/bulletin/bulletin-articles/new-zealand-start-up-addresses-supply-chain-gaps/",
+    "publisher": "AusIMM Bulletin",
+    "title": "New Zealand start-up addresses supply chain gaps",
+    "published": "2026-09-20",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Atomic Tessellator: Seed 2026-04-17"
+    ]
+  },
+  "atomic-tessellator-s3": {
+    "id": "atomic-tessellator-s3",
+    "url": "https://b2bnews.co.nz/news/google-and-in-q-tel-back-aucklands-rare-earth-ai-startup/",
+    "publisher": "B2B News",
+    "title": "Atomic Tessellator is the deep-tech win New Zealand must not export",
+    "published": "2026-10-03",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Atomic Tessellator: Seed 2026-04-17"
+    ]
+  },
+  "atomic-tessellator-s4": {
+    "id": "atomic-tessellator-s4",
+    "url": "https://murphyandcompany.com.au/atomic-tessellator",
+    "publisher": "Murphy & Company",
+    "title": "Atomic Tessellator case study",
+    "published": null,
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Atomic Tessellator: Seed 2026-04-17"
+    ]
+  },
+  "junofem-s1": {
+    "id": "junofem-s1",
+    "url": "https://www.junofem.com/story/startup-daily-healthtech-startup-junofem-lands-nz-1m-seed-round-to-tackle-a-massive-personal-proble",
+    "publisher": "Startup Daily (reposted by JunoFem)",
+    "title": "Startup Daily: Healthtech startup JunoFem lands NZ$1m seed round to tackle a massive personal problem 1-in-3 women face",
+    "published": "2021-10-12",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "JunoFem: Seed 2021-10-12"
+    ]
+  },
+  "kura-dynamics-s1": {
+    "id": "kura-dynamics-s1",
+    "url": "https://gd1.vc/notes/our-pre-seed-investment-in-kura-dynamics",
+    "publisher": "GD1",
+    "title": "Our Pre-Seed Investment in Kura Dynamics - Building the Intelligence Layer for Earth's Subsurface Hydrogen",
+    "published": "2026-09-08",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Kura Dynamics: Pre-seed 2026-09-08"
+    ]
+  },
+  "kura-dynamics-s2": {
+    "id": "kura-dynamics-s2",
+    "url": "https://gd1.vc/portfolio/kura-dynamics",
+    "publisher": "GD1",
+    "title": "Kura Dynamics - GD1",
+    "published": null,
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Kura Dynamics: founded 2026"
+    ]
+  },
+  "kura-dynamics-s3": {
+    "id": "kura-dynamics-s3",
+    "url": "https://www.motioncapital.co.nz/media/kura-dynamics---investment-notes",
+    "publisher": "Motion Capital",
+    "title": "Kura Dynamics - Investment Notes",
+    "published": null,
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Kura Dynamics: Pre-seed 2026-09-08"
+    ]
+  },
+  "kura-dynamics-s4": {
+    "id": "kura-dynamics-s4",
+    "url": "https://b2bnews.co.nz/news/kura-dynamics-raises-5m-for-geologic-hydrogen/",
+    "publisher": "B2B News",
+    "title": "Kura Dynamics raises $5m for geologic hydrogen",
+    "published": "2026-09-08",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Kura Dynamics: founded 2026"
+    ]
+  },
+  "syos-aerospace-s1": {
+    "id": "syos-aerospace-s1",
+    "url": "https://syos-aerospace.com/news/first-institutional-capital",
+    "publisher": "SYOS Aerospace",
+    "title": "SYOS Aerospace takes first institutional capital to accelerate R&D, production capacity and international footprint",
+    "published": "2026-09-22",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "SYOS Aerospace: founded 2021",
+      "SYOS Aerospace: overseas",
+      "SYOS Aerospace: Convertible note 2026-09-22",
+      "SYOS Aerospace: event 2025",
+      "SYOS Aerospace: event 2026-02"
+    ]
+  },
+  "syos-aerospace-s2": {
+    "id": "syos-aerospace-s2",
+    "url": "https://syos-aerospace.com/news/acquires-bay-dynamics",
+    "publisher": "SYOS Aerospace",
+    "title": "SYOS Aerospace acquires Bay Dynamics to expand into uncrewed underwater systems",
+    "published": "2025-12-22",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "SYOS Aerospace: event 2025-12-22"
+    ]
+  },
+  "syos-aerospace-s3": {
+    "id": "syos-aerospace-s3",
+    "url": "https://syos-aerospace.com/about",
+    "publisher": "SYOS Aerospace",
+    "title": "About | SYOS Aerospace",
+    "published": null,
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "SYOS Aerospace: uses AI"
+    ]
+  },
+  "syos-aerospace-s4": {
+    "id": "syos-aerospace-s4",
+    "url": "https://www.tectonicdefense.com/exclusive-syos-raises-to-scale-expand-internationally/",
+    "publisher": "Tectonic Defense",
+    "title": "Exclusive: SYOS Raises to Scale, Expand Internationally",
+    "published": "2026-09-22",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "SYOS Aerospace: Convertible note 2026-09-22",
+      "SYOS Aerospace: event 2023-11"
+    ]
+  },
+  "zenno-astronautics-s1": {
+    "id": "zenno-astronautics-s1",
+    "url": "https://www.enterpriseangels.co.nz/project/zenno-astronautics/",
+    "publisher": "Enterprise Angels",
+    "title": "Zenno Astronautics",
+    "published": null,
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Zenno Astronautics: Seed 2022"
+    ]
+  },
+  "zenno-astronautics-s2": {
+    "id": "zenno-astronautics-s2",
+    "url": "https://www.finsmes.com/2024/11/zenno-astronautics-receives-investment-from-global-brain.html?utm_source=substack&utm_medium=email",
+    "publisher": "FinSMEs",
+    "title": "Zenno Astronautics Receives Investment from Global Brain",
+    "published": "2024-11-29",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Zenno Astronautics: Seed extension 2024-11-29"
+    ]
+  },
+  "zenno-astronautics-s3": {
+    "id": "zenno-astronautics-s3",
+    "url": "https://www.mitsubishielectric.co.jp/ja/pr/2024/1129/",
+    "publisher": "Mitsubishi Electric",
+    "title": "ニュージーランド発のスタートアップZenno Astronautics Ltd.へ出資",
+    "published": "2024-11-29",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Zenno Astronautics: Seed extension 2024-11-29"
+    ]
+  },
+  "zenno-astronautics-s4": {
+    "id": "zenno-astronautics-s4",
+    "url": "https://www.auckland.ac.nz/en/news/2025/03/17/pioneering-space-tech-venture-powers-ahead.html",
+    "publisher": "University of Auckland",
+    "title": "Pioneering space tech venture powers ahead",
+    "published": "2025-03-17",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Zenno Astronautics: event 2023-12"
+    ]
+  },
+  "zenno-astronautics-s5": {
+    "id": "zenno-astronautics-s5",
+    "url": "https://www.rdworldonline.com/zenno-becomes-first-company-to-operate-a-superconducting-magnet-in-space-adds-space-veteran-andrew-rush-to-its-board/",
+    "publisher": "R&D World",
+    "title": "Zenno becomes first company to operate a superconducting magnet in space, adds space veteran Andrew Rush to its board",
+    "published": "2026-06-30",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Zenno Astronautics: event 2025-11",
+      "Zenno Astronautics: event 2026-06-30"
+    ]
+  },
+  "zenno-astronautics-s6": {
+    "id": "zenno-astronautics-s6",
+    "url": "https://www.businesswire.com/news/home/20260715656574/en/Zenno-Astronautics-Announces-U.S.-Redomicile-Establishing-Corporate-Headquarters-in-Los-Angeles",
+    "publisher": "Business Wire",
+    "title": "Zenno Astronautics Announces U.S. Redomicile, Establishing Corporate Headquarters in Los Angeles",
+    "published": "2026-07-15",
+    "retrieved": "2027-01-03",
+    "access": "page read",
+    "supports": [
+      "Zenno Astronautics: founded 2017",
+      "Zenno Astronautics: overseas",
+      "Zenno Astronautics: event 2026-07-15"
+    ]
   }
 }

@@ -1,0 +1,125 @@
+{
+  "id": "zenno-astronautics",
+  "name": "Zenno Astronautics",
+  "country": "NZ",
+  "city": "Auckland",
+  "founded": 2017,
+  "founded_sources": [
+    "zenno-astronautics-s6"
+  ],
+  "group": "seeded-2024-26",
+  "what": "Builds superconducting electromagnet hardware for fuel-free spacecraft attitude control.",
+  "industry": "Space",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "zenno-astronautics-r1",
+      "date": "2022",
+      "date_precision": "year",
+      "label": "Seed",
+      "amount_m": 10.5,
+      "currency": "NZD",
+      "usd_m": 6.67,
+      "usd_basis": "converted",
+      "lead": "GD1 and Nuance Connected Capital",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Enterprise Angels lists its initial investment date as April 2022. The company's own announcement came later in 2022. Enterprise Angels also prints ($6.585 million) without stating the currency.",
+      "sources": [
+        "zenno-astronautics-s1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "zenno-astronautics-r2",
+      "date": "2024-11-29",
+      "date_precision": "day",
+      "label": "Seed extension",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "Global From Day One",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "Called a seed expansion round in sources. Participants included Shasta Ventures, Nuance, K1W1, UniServices, NZVC, NZGCP Aspire Seed Fund, Global Brain, ANA Holdings and Mitsubishi Electric (via ME Innovation Fund). R&D World quotes the CEO saying total seed-stage funding across the seed and seed expansion was around US$16 million.",
+      "sources": [
+        "zenno-astronautics-s2",
+        "zenno-astronautics-s3"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "zenno-astronautics-e1",
+      "date": "2023-12",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Launched its first demonstration Z01 high-temperature superconducting electromagnet into orbit aboard a SpaceX Falcon 9.",
+      "sources": [
+        "zenno-astronautics-s4"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "zenno-astronautics-e2",
+      "date": "2025-11",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Commercial Z01 Supertorquer launched aboard Impulse Space's Mira spacecraft on the LEO Express 3 mission.",
+      "sources": [
+        "zenno-astronautics-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "zenno-astronautics-e3",
+      "date": "2026-06-30",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Reported operating the Z01 Supertorquer in orbit to change Mira's orientation on command, and appointing Andrew Rush to the board.",
+      "sources": [
+        "zenno-astronautics-s5"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "zenno-astronautics-e4",
+      "date": "2026-07-15",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Announced intent to redomicile to the United States and establish its headquarters in Los Angeles while maintaining a presence in New Zealand.",
+      "sources": [
+        "zenno-astronautics-s6"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "The exact date in 2022 of the initial seed round, and the currency of the parenthetical $6.585 million figure.",
+    "The amount and currency of the November 2024 seed expansion round on its own.",
+    "Whether the announced U.S. redomicile has been legally completed."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-03",
+  "overseas": {
+    "text": "Announced U.S. redomicile and headquarters in Los Angeles, US, keeping NZ presence",
+    "source": "zenno-astronautics-s6"
+  }
+}

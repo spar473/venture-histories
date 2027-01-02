@@ -1,0 +1,107 @@
+{
+  "id": "syos-aerospace",
+  "name": "SYOS Aerospace",
+  "country": "NZ",
+  "city": "Mount Maunganui",
+  "founded": 2021,
+  "founded_sources": [
+    "syos-aerospace-s1"
+  ],
+  "group": "no-series-found",
+  "what": "Designs and manufactures autonomous uncrewed vehicles and control software for air, land, sea, and subsurface defence and civil applications.",
+  "industry": "Aerospace and defence",
+  "status": "Active",
+  "rounds": [
+    {
+      "id": "syos-aerospace-r1",
+      "date": "2026-09-22",
+      "date_precision": "day",
+      "label": "Convertible note",
+      "amount_m": null,
+      "currency": null,
+      "usd_m": null,
+      "usd_basis": null,
+      "lead": "NZVC and Outset Ventures",
+      "valuation_m": null,
+      "valuation_currency": null,
+      "valuation_is_minimum": false,
+      "counts_in_total": true,
+      "note": "First institutional capital raised by the company, structured as a convertible note with undisclosed terms; Altered Capital and undisclosed strategic funds also participated. Prior five years were funded through customer contracts.",
+      "sources": [
+        "syos-aerospace-s1",
+        "syos-aerospace-s4"
+      ],
+      "human_checked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "syos-aerospace-e1",
+      "date": "2023-11",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Won its first UK Ministry of Defence contract (worth £1.25M) for an autonomous maritime theatre-lift capability.",
+      "sources": [
+        "syos-aerospace-s4"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "syos-aerospace-e2",
+      "date": "2025",
+      "date_precision": "year",
+      "types": [
+        "company_news"
+      ],
+      "text": "Secured a £30 million agreement with the UK Ministry of Defence.",
+      "sources": [
+        "syos-aerospace-s1"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "syos-aerospace-e3",
+      "date": "2025-12-22",
+      "date_precision": "day",
+      "types": [
+        "company_news"
+      ],
+      "text": "Announced acquisition of underwater robotics specialist Bay Dynamics.",
+      "sources": [
+        "syos-aerospace-s2"
+      ],
+      "human_checked": false
+    },
+    {
+      "id": "syos-aerospace-e4",
+      "date": "2026-02",
+      "date_precision": "month",
+      "types": [
+        "company_news"
+      ],
+      "text": "Secured a defence contract with the New Zealand Defence Force for uncrewed vehicles, services, and training.",
+      "sources": [
+        "syos-aerospace-s1"
+      ],
+      "human_checked": false
+    }
+  ],
+  "conflicts": [],
+  "unknown": [
+    "The amount, valuation cap, and conversion terms of the September 2026 convertible note round.",
+    "The names of the undisclosed strategic funds participating in the September 2026 round.",
+    "The exact closing date of the September 2026 convertible note if earlier than the 22 September 2026 announcement.",
+    "The purchase price and terms of the December 2025 acquisition of Bay Dynamics."
+  ],
+  "total_is_minimum": true,
+  "early_rounds_missing": false,
+  "stopped_on": null,
+  "facts_as_of": "2027-01-03",
+  "ai_source": "syos-aerospace-s3",
+  "overseas": {
+    "text": "Jointly headquartered in Fareham, UK, alongside Mount Maunganui, NZ",
+    "source": "syos-aerospace-s1"
+  }
+}
